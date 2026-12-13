@@ -103,6 +103,10 @@ namespace HazelKnight
             "swim_entry1", "swim_entry2", "swim_entry3", "swim_entry4",
             "swim_float1", "swim_float2", "swim_float3", "swim_1", "swim_2", "swim_3", "swim_4", "swim_5",
             "sd_grub1", "sd_grub2", "sd_grub3", "sd_grub4", "sd_grub_brake", "sd_crouch1", "sd_crouch2", "sd_crouch3",
+            "unn_down1", "unn_down2", "unn_down3", "unn_up1", "unn_up2", "unn_up3",
+            "unn_idle1", "unn_idle2", "unn_idle3", "unn_idle4", "unn_idle5",
+            "unn_walk1", "unn_walk2", "unn_walk3", "unn_walk4", "unn_walk5", "unn_walk6",
+            "unn_turn1", "unn_turn2", "unn_turn3", "unn_heal1", "unn_heal2", "unn_heal3",
             "scream_open", "scream_hold1", "scream_hold2", "scream_hold3", "scream_release", "scream_air",
             "shriek_burst", "shriek_draw", "shriek_left", "shriek_right", "shriek_release"
         };
@@ -234,6 +238,12 @@ namespace HazelKnight
             "sd_grub_brake", "sd_grub_brake", "jump_tuck", "jump_tuck", "jump_tuck",
             "fall_release", "fall_release", "air_fall"
         };
+        private static readonly string[][] UnnIdle = UnnVariants("unn_idle", 5);
+        private static readonly string[][] UnnWalk = UnnVariants("unn_walk", 6);
+        private static readonly string[][] UnnTurn = UnnVariants("unn_turn", 3);
+        private static readonly string[][] UnnHeal = UnnVariants("unn_heal", 3);
+        private static readonly string[] UnnDown = { "focus_bend", "unn_down1", "unn_down2", "unn_down3" };
+        private static readonly string[] UnnUp = { "unn_up1", "unn_up2", "unn_up3", "focus_bend" };
         private static readonly string[] ScreamFrames = {
             "scream_open", "scream_hold1", "scream_hold2", "scream_hold3",
             "scream_hold1", "scream_hold2", "scream_hold3"
@@ -284,6 +294,8 @@ namespace HazelKnight
         internal static bool SupportsCollection(string collection, string clip)
         {
             if (collection == "Knight" || clip == "Sprint") return true;
+            if (collection == "Knight Slug Cln")
+                return clip.StartsWith("Slug ", System.StringComparison.Ordinal);
             if (collection != "Knight Dream Gate Cln") return false;
             switch (clip)
             {
@@ -365,6 +377,25 @@ namespace HazelKnight
                     return new Motion(SuperDashCharge[Mathf.Min(frame, SuperDashCharge.Length - 1)], floor: GroundFloor);
                 case "SD Charge Ground End":
                     return new Motion(SuperDashChargeEnd[Mathf.Min(frame, SuperDashChargeEnd.Length - 1)], floor: GroundFloor);
+                case "Slug Down":
+                    return frame < UnnDown.Length ? Pickup(UnnDown, frame) : Pickup(UnnIdle[0], frame - UnnDown.Length);
+                case "Slug Up":
+                    return Pickup(UnnUp, frame);
+                case "Slug Idle": case "Slug Idle B": case "Slug Idle S": case "Slug Idle BS":
+                    return Pickup(UnnIdle[UnnStyle(clip)], frame);
+                case "Slug Walk": case "Slug Walk Quick": case "Slug Walk S": case "Slug Walk S Quick":
+                case "Slug Walk B": case "Slug Walk B Quick": case "Slug Walk BS": case "Slug Walk BS Quick":
+                    return UnnCrawl(UnnStyle(clip), frame, count);
+                case "Slug Turn": case "Slug Turn Quick": case "Slug Turn S": case "Slug Turn S Quick":
+                case "Slug Turn B": case "Slug Turn B Quick": case "Slug Turn BS": case "Slug Turn BS Quick":
+                    int style = UnnStyle(clip);
+                    var turn = UnnTurn[style];
+                    return frame < turn.Length ? Pickup(turn, frame) :
+                        UnnCrawl(style, frame - turn.Length, count - turn.Length);
+                case "Slug Burst": case "Slug Burst B": case "Slug Burst S": case "Slug Burst BS":
+                    int healStyle = UnnStyle(clip);
+                    var heal = UnnHeal[healStyle];
+                    return frame < heal.Length ? Pickup(heal, frame) : Pickup(UnnIdle[healStyle], frame - heal.Length);
                 case "Shadow Dash":
                     return new Motion(ShadeDash[Mathf.Min(frame, ShadeDash.Length - 1)], floor: GroundFloor);
                 case "Shadow Dash Sharp":
@@ -524,6 +555,40 @@ namespace HazelKnight
         private static Motion Pickup(string[] frames, int frame)
         {
             return new Motion(frames[Mathf.Min(frame, frames.Length - 1)], floor: GroundFloor);
+        }
+
+        private static string[][] UnnVariants(string prefix, int count)
+        {
+            string[] suffixes = { "", "_shell", "_spore", "_both" };
+            var poses = new string[suffixes.Length][];
+            for (int style = 0; style < suffixes.Length; style++)
+            {
+                var frames = new string[count];
+                for (int i = 0; i < count; i++)
+                    frames[i] = prefix + (i + 1) + suffixes[style];
+                poses[style] = frames;
+            }
+            return poses;
+        }
+
+        private static int UnnStyle(string clip)
+        {
+            // The native focus FSM appends B for Baldur Shell, S for Spore Shroom,
+            // and Quick for the faster turn and crawl clips.
+            int last = clip.Length - 1;
+            if (clip.EndsWith(" Quick", System.StringComparison.Ordinal))
+                last -= " Quick".Length;
+            if (clip[last] == 'S') return clip[last - 1] == 'B' ? 3 : 2;
+            return clip[last] == 'B' ? 1 : 0;
+        }
+
+        private static Motion UnnCrawl(int style, int frame, int count)
+        {
+            // Baldur Shell's clips carry five crawl frames. Spread the same
+            // stride across those frames while the original animator owns timing.
+            var walk = UnnWalk[style];
+            int beat = frame * (walk.Length - 1) / Mathf.Max(1, count - 1);
+            return Pickup(walk, beat);
         }
 
         private static Motion NailArt(string[] frames, int frame)

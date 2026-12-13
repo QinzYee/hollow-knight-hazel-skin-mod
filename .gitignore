@@ -1,0 +1,16 @@
+# 打包产物
+dist/
+
+# 本机存档 / 游戏排查快照
+save_investigation_*/
+
+# 体积较大的素材与参考文件，需要时用 git add -f 单独加入
+archive/
+art/
+result_show/
+演示素材/
+*.mp4
+
+# Python 缓存
+__pycache__/
+*.pyc

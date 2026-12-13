@@ -9,7 +9,7 @@ using UnitySceneManager = UnityEngine.SceneManagement.SceneManager;
 
 namespace HazelKnight
 {
-    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "0.5.40")]
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "0.5.44.1")]
     [BepInProcess("hollow_knight.exe")]
     [DefaultExecutionOrder(10000)]
     public sealed class HazelPlugin : BaseUnityPlugin
@@ -27,6 +27,7 @@ namespace HazelKnight
         private ScreamVfx screamVfx;
         private QuakeVfx quakeVfx;
         private AcquisitionSkin acquisition;
+        private UnnFocusBubble unnBubble;
         private HeroController hero;
         private tk2dSprite originalSprite;
         private tk2dSpriteAnimator animator;
@@ -122,6 +123,14 @@ namespace HazelKnight
             {
                 Logger.LogWarning("Could not load Hazel scene stand-ins: " + error);
             }
+            try
+            {
+                unnBubble = new UnnFocusBubble(directory);
+            }
+            catch (Exception error)
+            {
+                Logger.LogWarning("Could not load Hazel Unn focus bubble: " + error);
+            }
         }
 
         private void LateUpdate()
@@ -177,11 +186,11 @@ namespace HazelKnight
             }
 
             var frame = Mathf.Clamp(animator.CurrentFrame, 0, Math.Max(0, clip.frames.Length - 1));
-            bool mirror = WallPoseNeedsMirror(clip.name);
             bool breathing = clip.name == "Idle" || clip.name == "Idle Wind" || clip.name == "Lantern Idle";
             idleClock = breathing && clip.name == lastClip
                 ? (idleClock + Time.deltaTime) % PoseSelection.BreathPeriod : 0;
             var motion = SelectMotion(clip, frame, definition.name, breathing);
+            bool mirror = WallPoseNeedsMirror(clip.name);
             if (superDashVfx != null && SuperDashVfx.IsDeathFrame(definition.name) &&
                 (clip.name.IndexOf("Death", StringComparison.Ordinal) >= 0))
                 motion = default(Motion); // The original renderer now shows the replacement death art.
@@ -201,7 +210,13 @@ namespace HazelKnight
             if (clip.name != lastClip || (!breathing && frame != lastFrame) || motion.Name != lastPose ||
                 mirror != mirroredPose)
             {
-                SetGeometry(poses[motion.Name], motion, definition, mirror);
+                Pose pose;
+                if (!poses.TryGetValue(motion.Name, out pose))
+                {
+                    SetVisible(false);
+                    return;
+                }
+                SetGeometry(pose, motion, definition, mirror);
                 lastClip = clip.name;
                 lastPose = motion.Name;
                 lastFrame = frame;
@@ -223,6 +238,7 @@ namespace HazelKnight
                 mesh.colors32 = colors;
             }
             SetVisible(true);
+            if (unnBubble != null) unnBubble.Update(originalRenderer, clip.name, frame, color.a);
             if (!reported)
             {
                 Logger.LogInfo("Hazel skin active in " + UnitySceneManager.GetActiveScene().name + " (" + clip.name + ").");
@@ -243,7 +259,6 @@ namespace HazelKnight
             if (originalSprite == null || animator == null) return;
             originalRenderer = originalSprite.GetComponent<MeshRenderer>();
             if (originalRenderer == null) return;
-
             var costume = new GameObject("Hazel visual");
             costume.transform.SetParent(originalRenderer.transform, false);
             mesh = new Mesh { name = "Hazel pose quad" };
@@ -388,6 +403,7 @@ namespace HazelKnight
 
         private void SetVisible(bool visible)
         {
+            if (!visible && unnBubble != null) unnBubble.Reset();
             replacement.enabled = visible;
             if (visible == hidingOriginal) return;
             originalRenderer.forceRenderingOff = visible;
@@ -397,6 +413,7 @@ namespace HazelKnight
         private void ReleaseHero()
         {
             wingsVfx.Detach();
+            if (unnBubble != null) unnBubble.Detach();
             if (hidingOriginal && originalRenderer != null) originalRenderer.forceRenderingOff = false;
             hidingOriginal = false;
             if (replacement != null) Destroy(replacement.gameObject);
@@ -423,6 +440,11 @@ namespace HazelKnight
         private void OnDisable()
         {
             ReleaseHero();
+            if (unnBubble != null)
+            {
+                unnBubble.Dispose();
+                unnBubble = null;
+            }
             wingsVfx.Dispose();
             if (fireballVfx != null)
             {

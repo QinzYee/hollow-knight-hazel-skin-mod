@@ -16,6 +16,7 @@ from paint_lantern import LANTERN_STRIDE, lantern_in_hand
 from paint_shadow_dash import ink_stream, shadow_body, sharp_blade
 from paint_shriek import INK, INK_FOLD, JADE, MOSS, cloak_ribbons, curve, shade_caster, void_cloak
 from pack_superdash import grub_poses
+from pack_unn import pack_unn_bubble, unn_poses
 from pack_v2 import equip_nail
 from pack_v3 import ART as COMBAT_ART, COMBAT, COMBAT_COLUMNS, COMBAT_GRIPS, COMBAT_ROWS, COMBAT_SCALE
 from pack_v4 import BREATH_KEYS, breathe, draw_poses, finish_pose, finish_poses, smooth
@@ -1207,7 +1208,9 @@ def pack(output):
     packed.extend(shade_dash_poses({name: pose for name, *pose in packed}))
     packed.extend(shade_soul_cast_poses(poses['air_fall']))
     packed.extend(grub_poses(poses['dash_stream'], poses['spring']))
+    packed.extend(unn_poses(poses))
     write_atlas(output, packed, width=4096, max_height=4096)
+    pack_unn_bubble(output)
 
 
 if __name__ == '__main__':

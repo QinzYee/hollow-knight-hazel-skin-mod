@@ -8,9 +8,10 @@ $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $managed = Join-Path $GameDirectory 'hollow_knight_Data/Managed'
 $bep = Join-Path $BepInExDirectory 'core/BepInEx.dll'
-$staging = Join-Path $root 'dist/HazelKnight-0.5.40'
+$version = '0.5.44.1'
+$staging = Join-Path $root "dist/HazelKnight-$version"
 $payload = Join-Path $staging 'BepInEx/plugins/HazelKnight'
-$archive = Join-Path $root 'dist/HazelKnight-0.5.40-HK-1.5.12620-win64.zip'
+$archive = Join-Path $root "dist/HazelKnight-$version-HK-1.5.12620-win64.zip"
 $compiler = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
 
 $references = @('mscorlib', 'System', 'System.Core', 'netstandard', 'UnityEngine',
@@ -43,7 +44,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Dive effects atlas packing failed.' }
 if ($LASTEXITCODE -ne 0) { throw 'Scene stand-in atlas packing failed.' }
 
 $sourceFiles = @('HazelPlugin.cs', 'PoseSelection.cs', 'FireballVfx.cs', 'SuperDashVfx.cs', 'ScreamVfx.cs', 'QuakeVfx.cs',
-    'AcquisitionSkin.cs', 'WingsVfx.cs') | ForEach-Object { Join-Path $PSScriptRoot $_ }
+    'AcquisitionSkin.cs', 'WingsVfx.cs', 'UnnFocusBubble.cs') | ForEach-Object { Join-Path $PSScriptRoot $_ }
 $referenceFlags = $references | ForEach-Object { "/r:$_" }
 & $compiler /nologo /noconfig /nostdlib+ /target:library /optimize+ "/out:$payload/HazelKnight.dll" $referenceFlags $sourceFiles
 if ($LASTEXITCODE -ne 0) { throw 'Hazel Knight compilation failed.' }
