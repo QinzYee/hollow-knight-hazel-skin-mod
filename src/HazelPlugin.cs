@@ -9,7 +9,7 @@ using UnitySceneManager = UnityEngine.SceneManagement.SceneManager;
 
 namespace HazelKnight
 {
-    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "0.5.44.1")]
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "0.5.46")]
     [BepInProcess("hollow_knight.exe")]
     [DefaultExecutionOrder(10000)]
     public sealed class HazelPlugin : BaseUnityPlugin
@@ -20,6 +20,7 @@ namespace HazelKnight
         private readonly Vector2[] uv = new Vector2[4];
         private readonly Color32[] colors = new Color32[4];
         private readonly AttackRecovery recovery = new AttackRecovery();
+        private float unnCrawlPhase = -1f;
         private readonly WingsVfx wingsVfx = new WingsVfx();
         private Texture2D atlas;
         private FireballVfx fireballVfx;
@@ -289,6 +290,7 @@ namespace HazelKnight
         {
             string name = clip.name;
             float dt = Time.deltaTime;
+            unnCrawlPhase = PoseSelection.AdvanceUnnCrawl(name, frame, unnCrawlPhase, dt);
             if (name == "Scream End")
                 screamAirTime = .045f;
             else if ((name == "Airborne" || name == "Fall") && !hero.cState.onGround && screamAirTime > 0)
@@ -323,7 +325,7 @@ namespace HazelKnight
 
             recovery.Reset();
             return breathing ? PoseSelection.Breathe(idleClock, name == "Lantern Idle")
-                : PoseSelection.Select(name, frame, clip.frames.Length, sprite);
+                : PoseSelection.Select(name, frame, clip.frames.Length, sprite, unnCrawlPhase);
         }
 
         private bool IsMovingOnGround(out bool walking)
@@ -403,7 +405,11 @@ namespace HazelKnight
 
         private void SetVisible(bool visible)
         {
-            if (!visible && unnBubble != null) unnBubble.Reset();
+            if (!visible)
+            {
+                unnCrawlPhase = -1f;
+                if (unnBubble != null) unnBubble.Reset();
+            }
             replacement.enabled = visible;
             if (visible == hidingOriginal) return;
             originalRenderer.forceRenderingOff = visible;
@@ -414,6 +420,7 @@ namespace HazelKnight
         {
             wingsVfx.Detach();
             if (unnBubble != null) unnBubble.Detach();
+            unnCrawlPhase = -1f;
             if (hidingOriginal && originalRenderer != null) originalRenderer.forceRenderingOff = false;
             hidingOriginal = false;
             if (replacement != null) Destroy(replacement.gameObject);

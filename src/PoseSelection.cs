@@ -106,6 +106,7 @@ namespace HazelKnight
             "unn_down1", "unn_down2", "unn_down3", "unn_up1", "unn_up2", "unn_up3",
             "unn_idle1", "unn_idle2", "unn_idle3", "unn_idle4", "unn_idle5",
             "unn_walk1", "unn_walk2", "unn_walk3", "unn_walk4", "unn_walk5", "unn_walk6",
+            "unn_walk7", "unn_walk8", "unn_walk9", "unn_walk10",
             "unn_turn1", "unn_turn2", "unn_turn3", "unn_heal1", "unn_heal2", "unn_heal3",
             "scream_open", "scream_hold1", "scream_hold2", "scream_hold3", "scream_release", "scream_air",
             "shriek_burst", "shriek_draw", "shriek_left", "shriek_right", "shriek_release"
@@ -239,7 +240,7 @@ namespace HazelKnight
             "fall_release", "fall_release", "air_fall"
         };
         private static readonly string[][] UnnIdle = UnnVariants("unn_idle", 5);
-        private static readonly string[][] UnnWalk = UnnVariants("unn_walk", 6);
+        private static readonly string[][] UnnWalk = UnnVariants("unn_walk", 10);
         private static readonly string[][] UnnTurn = UnnVariants("unn_turn", 3);
         private static readonly string[][] UnnHeal = UnnVariants("unn_heal", 3);
         private static readonly string[] UnnDown = { "focus_bend", "unn_down1", "unn_down2", "unn_down3" };
@@ -342,7 +343,7 @@ namespace HazelKnight
             return new Motion(poses[Mathf.Min(frame, poses.Length - 1)], floor: AirFloor);
         }
 
-        public static Motion Select(string clip, int frame, int count, string sprite)
+        public static Motion Select(string clip, int frame, int count, string sprite, float unnCrawlPhase = 0f)
         {
             var phase = frame / (float)Mathf.Max(1, count - 1);
             switch (clip)
@@ -385,13 +386,13 @@ namespace HazelKnight
                     return Pickup(UnnIdle[UnnStyle(clip)], frame);
                 case "Slug Walk": case "Slug Walk Quick": case "Slug Walk S": case "Slug Walk S Quick":
                 case "Slug Walk B": case "Slug Walk B Quick": case "Slug Walk BS": case "Slug Walk BS Quick":
-                    return UnnCrawl(UnnStyle(clip), frame, count);
+                    return UnnCrawl(UnnStyle(clip), unnCrawlPhase);
                 case "Slug Turn": case "Slug Turn Quick": case "Slug Turn S": case "Slug Turn S Quick":
                 case "Slug Turn B": case "Slug Turn B Quick": case "Slug Turn BS": case "Slug Turn BS Quick":
                     int style = UnnStyle(clip);
                     var turn = UnnTurn[style];
                     return frame < turn.Length ? Pickup(turn, frame) :
-                        UnnCrawl(style, frame - turn.Length, count - turn.Length);
+                        UnnCrawl(style, unnCrawlPhase);
                 case "Slug Burst": case "Slug Burst B": case "Slug Burst S": case "Slug Burst BS":
                     int healStyle = UnnStyle(clip);
                     var heal = UnnHeal[healStyle];
@@ -582,13 +583,21 @@ namespace HazelKnight
             return clip[last] == 'B' ? 1 : 0;
         }
 
-        private static Motion UnnCrawl(int style, int frame, int count)
+        internal static float AdvanceUnnCrawl(string clip, int frame, float phase, float dt)
         {
-            // Baldur Shell's clips carry five crawl frames. Spread the same
-            // stride across those frames while the original animator owns timing.
+            if (!clip.StartsWith("Slug Walk", System.StringComparison.Ordinal) &&
+                !(frame >= UnnTurn[0].Length && clip.StartsWith("Slug Turn", System.StringComparison.Ordinal)))
+                return -1f;
+            if (phase < 0f) return 0f;
+            // Pace the artwork independently of the native five- and six-frame crawl loops.
+            float period = clip.EndsWith(" Quick", System.StringComparison.Ordinal) ? .36f : .65f;
+            return (phase + dt / period) % 1f;
+        }
+
+        private static Motion UnnCrawl(int style, float phase)
+        {
             var walk = UnnWalk[style];
-            int beat = frame * (walk.Length - 1) / Mathf.Max(1, count - 1);
-            return Pickup(walk, beat);
+            return Pickup(walk, (int)(phase * walk.Length));
         }
 
         private static Motion NailArt(string[] frames, int frame)

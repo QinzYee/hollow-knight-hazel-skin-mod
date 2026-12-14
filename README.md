@@ -1,4 +1,4 @@
-# Hazel Knight 0.5.44.1
+# Hazel Knight 0.5.46
 
 《空洞骑士》本体的灰泽满换皮，面向 Windows Steam `1.5.12620`。0.5 为入水、漂浮和划水绘制独立帧，贴墙时身体靠墙低头，离墙时用独立的蹬墙姿势。待机、走跑和普通腾空时，从侧面能看见肩后的骨钉柄，转身后能看见斜背的整把骨钉。走跑时双手收在披肩下。攻击判定、碰撞和斩击光效由原版游戏处理。
 
@@ -82,11 +82,13 @@
 
 0.5.44.1 修复持续聚集时只有第一轮显示「一几一几」气泡的问题。连续回血时每次脉冲都会重新弹出气泡。
 
+0.5.46 调整乌恩之形的爬行循环。收身时头部后移、抬起，伸展时头部向前探并略微压低，腹部随之伸长贴地。普通爬行的视觉循环约为 0.65 秒。超冲蓄力恢复到 0.5.44.1 的表现。
+
 ## 安装
 
 1. 在 Steam 库中打开《空洞骑士》的「管理 → 浏览本地文件」，找到含有 `hollow_knight.exe` 的目录。
 2. 首次安装时，将 [BepInEx 5.4.23.6 Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) 的 `BepInEx_win_x64_5.4.23.6.zip` 解压到该目录。如果已有兼容的 BepInEx 5，直接进入下一步。
-3. 解开 `HazelKnight-0.5.44.1-HK-1.5.12620-win64.zip`，在解压目录打开 `BepInEx/plugins`，复制里面的整个 `HazelKnight` 文件夹。将它粘贴到游戏目录的 `BepInEx/plugins`。升级时先把旧 `HazelKnight` 文件夹移到 `plugins` 之外。最终路径为 `Hollow Knight/BepInEx/plugins/HazelKnight/HazelKnight.dll`，同目录存放换皮和各项特效贴图。
+3. 解开 `HazelKnight-0.5.46-HK-1.5.12620-win64.zip`，在解压目录打开 `BepInEx/plugins`，复制里面的整个 `HazelKnight` 文件夹。将它粘贴到游戏目录的 `BepInEx/plugins`。升级时先把旧 `HazelKnight` 文件夹移到 `plugins` 之外。最终路径为 `Hollow Knight/BepInEx/plugins/HazelKnight/HazelKnight.dll`，同目录存放换皮和各项特效贴图。
 4. 启动游戏并进入普通存档。Hazel 自动替换小骑士的游戏内外观。初次启动后可在 `BepInEx/LogOutput.log` 搜索 `Hazel Knight` 检查加载结果。
 
 卸载时退出游戏，移除 `BepInEx/plugins/HazelKnight` 文件夹即可。换皮覆盖实时玩家外观，预渲染过场、独立暗影和 UI 图标使用游戏资源。
@@ -172,6 +174,8 @@
 `result_show/Hazel-0.5.43-shape-of-unn.gif` 展示发尾收拢后的姿势，配套 PNG 对照爬行和转身帧。
 
 `result_show/Hazel-0.5.44-shape-of-unn.gif` 展示发根、蠕动循环与聚集气泡，配套 PNG 连排展示一收一放的关键帧。
+
+`result_show/Hazel-0.5.46-shape-of-unn.gif` 对比新版和上一版的蠕动节奏，配套 PNG 对照收身、抬头和探身关键帧。
 
 ## 工程资源
 

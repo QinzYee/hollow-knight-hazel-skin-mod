@@ -75,7 +75,8 @@ def back_details(canvas, x, y, width, style):
             pen.ellipse((cx - 4, cy - 2, cx, cy + 1), fill='#c2d2aa')
 
 
-def slug_pose(head, body, width, height, nod=0, pitch=0, front=False, glow=0, lift=0, style='', arch=0):
+def slug_pose(head, body, width, height, nod=0, pitch=0, front=False, glow=0, lift=0, style='', arch=0,
+              stride=None):
     canvas = Image.new('RGBA', (294, 222))
     width = round(width * 1.15)
     height = round(height * 1.12)
@@ -83,6 +84,8 @@ def slug_pose(head, body, width, height, nod=0, pitch=0, front=False, glow=0, li
     # Match the standing sprite's ink after resampling the body at game scale.
     belly, ink_x, ink_y = match_ink(fill, 0, 0)
     body_x = CENTER - width // 2 if front else CENTER - 26 + (124 - width) // 6
+    if stride is not None:
+        body_x += stride[1]
     belly_top = GROUND - belly.height - lift
     body_top = belly_top + ink_y
     canvas.alpha_composite(belly, (body_x - ink_x, belly_top))
@@ -91,9 +94,13 @@ def slug_pose(head, body, width, height, nod=0, pitch=0, front=False, glow=0, li
     size = (124, 151) if front else (121, 151)
     head = head.resize(size, Image.Resampling.LANCZOS)
     if pitch:
-        head = head.rotate(pitch, Image.Resampling.BICUBIC, expand=False)
+        head = head.rotate(pitch, Image.Resampling.BICUBIC, expand=stride is not None)
     head_x = CENTER - size[0] // 2 if front else CENTER - 68 + (122 - width) // 5
-    canvas.alpha_composite(head, (head_x, GROUND - size[1] - 4 + nod - lift))
+    head_y = GROUND - size[1] - 4 + nod - lift
+    if stride is not None:
+        head_x += stride[0] - (head.width - size[0]) // 2
+        head_y -= (head.height - size[1]) // 2
+    canvas.alpha_composite(head, (head_x, head_y))
 
     if glow:
         # Three short mint accents follow the healing flash over the belly.
@@ -215,12 +222,22 @@ def unn_poses(poses):
         ), 1):
             yield f'unn_idle{i}{style}', *slug_pose(profile, body, width, height, nod, pitch, style=style)
 
-        for i, (width, height, nod, pitch, arch) in enumerate((
-            (106, 59, 0, 0, 3), (97, 63, -1, -.5, 16), (90, 67, -2, -.8, 25),
-            (97, 63, 0, -.2, 15), (110, 58, 2, .5, 3), (116, 55, 1, .3, 0),
+        # Pull the tail in while the head lifts. The tail stays near its
+        # contact point as the head reaches forward and the back flattens.
+        for i, (width, height, nod, pitch, arch, head_dx, body_dx) in enumerate((
+            (115, 55, 0, 3, 0, -3, 0),
+            (108, 60, -3, 0, 9, -1, 0),
+            (98, 64, -7, -4, 17, 2, 1),
+            (86, 71, -12, -8, 25, 6, 2),
+            (82, 72, -14, -9, 27, 7, 1),
+            (88, 69, -11, -6, 22, 3, -4),
+            (103, 62, -5, -1, 13, -4, -13),
+            (118, 55, 2, 4, 4, -10, -21),
+            (125, 53, 5, 7, 0, -12, -22),
+            (122, 54, 3, 5, 0, -8, -12),
         ), 1):
             yield f'unn_walk{i}{style}', *slug_pose(profile, body, width, height, nod, pitch,
-                                                    style=style, arch=arch)
+                                                    style=style, arch=arch, stride=(head_dx, body_dx))
 
         turn = slug_pose(profile, body, 98, 63, nod=-1, pitch=-.5, style=style)
         yield f'unn_turn1{style}', *turn_around(turn)
