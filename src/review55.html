@@ -1,0 +1,37 @@
+<!doctype html><meta charset=utf-8><title>三种剑技 · Test 55</title>
+<style>body{background:#141f2b;color:#eaf4ff;font:16px Microsoft YaHei;width:1150px;margin:18px auto}button{padding:6px 12px;font:inherit;color:inherit;background:#27394a;border:1px solid #697e8e;border-radius:5px}header{display:flex;align-items:center;justify-content:space-between}canvas{margin:14px 0}small{color:#9db6c7}</style>
+<header><b>剑技刀光　/　Test 55</b><div><button id="go">播放</button> <button id="speed">慢放</button> <button id="step">下一帧</button> <button id="reverse">反向</button> <button id="bg">背景</button></div></header>
+<canvas width="1150" height="720"></canvas><small>各招从首个可见帧对齐，保留原版重复帧。下方为新版全部独立帧。</small>
+<script>
+const clips=SWORDS,keys=ARTKEYS,g=document.querySelector('canvas').getContext('2d');
+let play=false,slow=false,flip=false,ms=0,last=0,b=0;
+let a=new Image(),orig=clips.flatMap(c=>c.frames);
+function load(im,p){return new Promise(ok=>{im.onload=ok;im.src=p})}
+Promise.all([load(a,'../../../dist/HazelKnight-1.0.0-test55/BepInEx/plugins/HazelKnight/NailArts.png'),...orig.map(f=>load(f.im=new Image(),'../../../art/original-vfx/'+f.file))]).then(()=>{draw();requestAnimationFrame(loop)});
+function cell(i,x,y,z){
+ g.save();g.translate(x,y);g.scale(flip?-z:z,z);g.drawImage(a,i%2*704,Math.floor(i/2)*336,704,336,-352,-168,704,336);g.restore()
+}
+function draw(){
+ g.fillStyle=['#344559','#131825','#8892a1'][b];g.fillRect(0,0,1150,720);g.font='15px Microsoft YaHei';g.textAlign='center';
+ g.fillStyle='#233247';g.fillRect(0,0,1150,40);g.fillRect(0,0,86,720);
+ g.fillStyle='#e7f0fa';g.fillText('原版',43,134);g.fillText('Test 55',43,306);
+ for(let d=0;d<3;d++){
+  const c=clips[d],fs=d===0?c.frames.slice(6):d===1?c.frames:[...c.frames,...clips[3].frames],n=Math.floor(ms*c.fps/1000)%(fs.length+3),f=fs[n];
+  let x=264+d*354,z=[.61,.49,.63][d];
+  g.fillStyle='#d2e8f1';g.fillText(['大挥砍','冲刺斩','旋风斩'][d],x,26);
+  if(f){let [l,low,r,t]=f.worldBounds;
+   g.save();g.translate(x,134);g.scale(flip?-z:z,z);g.drawImage(f.im,l*64,-t*64,(r-l)*64,(t-low)*64);g.restore();
+   cell(keys.indexOf(f.sprite),x,311,z)
+  }
+ }
+ let i=0;
+ for(let [count,y,z,label] of [[6,470,.38,'大挥砍'],[7,581,.213,'冲刺斩'],[6,670,.31,'旋风斩']]){
+  g.fillStyle='#223246';g.fillRect(86,y-(i?48:72),1064,2);g.fillStyle='#baddd5';g.fillText(label,43,y+5);
+  for(let j=0;j<count;j++)cell(i++,86+(j+.5)*1064/count,y,z);
+ }
+}
+function loop(now){if(play&&last){ms+=(now-last)/(slow?5:1);draw()}last=now;requestAnimationFrame(loop)}
+go.onclick=()=>{play=!play;go.textContent=play?'暂停':'播放'};speed.onclick=()=>{slow=!slow;speed.textContent=slow?'原速':'慢放'};
+step.onclick=()=>{play=false;go.textContent='播放';ms=Math.floor(ms/25)*25+25;draw()};
+reverse.onclick=()=>{flip=!flip;draw()};bg.onclick=()=>{b=(b+1)%3;draw()};
+</script>

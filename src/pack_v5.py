@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from scipy.interpolate import PchipInterpolator
 from scipy.ndimage import binary_fill_holes, distance_transform_edt
 
+from paint_motion import motion_poses, accessory_follow
 from pack_art import ROOT, edge_ink_width, extract_sprite, match_ink, write_atlas
 from paint_costume import paint_stowed_nail, retie_cherries
 from paint_dream_nail import clear_rear_mitten, draw_dream_nail
@@ -52,26 +53,32 @@ DOWN_STRIKES = {
 DOWN_ART = ROOT / 'art' / 'v0.5.3' / 'Hazel-down-thrust.png'
 DOWN_NAIL_LENGTH = 123
 
-# Mask lean, trailing hem lift, both knees' lift, and the extra near-knee tuck.
+# Facing left: head pitch, horizontal offset, lift, hem lift, spread,
+# front knee lift, back knee lift, foot trail and separation (source pixels).
 JUMP_POSES = {
-    'jump_push': (-6, -2, -4, 0),
-    'jump_collect': (-4, 2, 0, 5),
-    'jump_tuck': (-1, 6, 3, 12),
-    'jump_apex': (0, 9, 5, 13),
-    'fall_release': (0, 12, 2, 8),
-    'air_fall': (-2, 14, 0, 3),
+    'jump_push':    (-21, -26, -11, -10, -6,  7, -2,  18,  3),
+    'jump_collect': (-14, -19,  -6,  -4,  0, 12,  0,  15,  6),
+    'jump_tuck':    ( -7, -11,   0,   5,  6, 18,  1,  10,  9),
+    'jump_lift':    (  0,  -5,   4,  13, 11, 24,  4,   6, 11),
+    'jump_float':   (  3,  -3,   7,  21, 14, 27,  8,   3, 12),
+    'jump_apex':    (  2,  -4,   8,  28, 18, 26, 11,   1, 12),
+    'fall_tip':     ( -2,  -7,   6,  31, 19, 24, 10,   0, 11),
+    'fall_release': ( -8, -11,   2,  36, 21, 17,  7,  -4, 10),
+    'fall_sweep':   (-14, -16,  -4,  43, 22,  8,  5,  -8,  8),
+    'air_fall':     (-16, -17,  -7,  48, 20, -3,  6, -13,  6),
+    'fall_flutter': (-14, -15,  -6,  39, 23, -2,  6, -12,  6),
+    'fall_flare':   (-17, -17,  -7,  51, 18, -3,  7, -13,  6),
 }
 
-# Mask pitch and lift, trailing hem lift and spread, braid lag, near- and
-# far-knee tuck, and the distance between the feet through the wing beat.
 WING_JUMP_POSES = {
-    'wing_gather':  (-2,  0, 14,  2,  4, 14,  7,  5),
-    'wing_tuck':    (-5, -3, 21,  8,  9, 24, 17,  6),
-    'wing_kick':   (-12,  7, 34, 17, 15, 12, -1, 17),
-    'wing_extend':  (-9,  9, 38, 15, 12,  1, -4, 20),
-    'wing_float':   (-5,  5, 31, 10,  8,  8,  3, 15),
-    'wing_settle':  (-3,  2, 23,  5,  4,  7,  3, 10),
-    'wing_release': (-2,  0, 17,  2,  2,  4,  1,  3),
+    'wing_gather':  (-22, -22, -19,  49, 19, 29, 12,  14, 12),
+    'wing_tuck':    (-12, -14,  -7,  26, 22, 31, 17,  10, 14),
+    'wing_kick':    ( 18,  -4,  14, -12, -8,  2, -5,   1,  6),
+    'wing_extend':  ( 22,   3,   9,  -4,  4,  7, -2,   8, 13),
+    'wing_float':   ( 17,   5,   6,   4, 10, 11,  0,   9, 14),
+    'wing_settle':  (  8,   0,   5,  11,  8, 14,  2,   6, 11),
+    'wing_release': ( -3,  -5,   2,  20, 12, 20,  3,   7, 10),
+    'wing_return':  (-13, -14,  -4,  31, 16, 21,  7,   2,  8),
 }
 
 # The cape covers the fists in ordinary movement. Each curve joins the existing
@@ -273,54 +280,32 @@ def release(pose, pitch, kick):
     return deform(pose, source)
 
 
-def jump_poses(pose):
+def jump_poses(pose, raised):
+    # Rotate the mask around its centre. The neck follows the leading shoulder,
+    # while the hem and shoes trail independently of the direction of travel.
     ink_width = edge_ink_width(pose[0])
-    # Both shoes share the same fore-and-aft offset throughout the jump.
-    # The front knee tucks higher without crossing under the other foot.
-    foot_trail = 7
-    for name, (lean, hem_lift, tuck, near_tuck) in JUMP_POSES.items():
-        angle = radians(lean)
-        c, s = cos(angle), sin(angle)
-
-        def source(x, y):
-            neck = y + 107
-            mask = 1 - smooth((y + 121) / 34)
-            feet = smooth((y + 44) / 39)
-            near = 1 - smooth((x - foot_trail + 7) / 14)
-            cloth = smooth((y + 110) / 59) * (1 - feet)
-            tail = smooth((x + 5) / 61)
-            return (x + mask * ((c - 1) * x + s * neck)
-                    - feet * foot_trail - 0.33 * hem_lift * cloth * tail,
-                    y + mask * ((c - 1) * neck - s * x)
-                    + feet * (tuck + near_tuck * near) + hem_lift * cloth * tail)
-
-        frame = match_ink(*deform(pose, source), reference_width=ink_width)
-        yield name, *frame
-
-
-def wing_jump_poses(pose):
-    ink_width = edge_ink_width(pose[0])
-    for name, (pitch, rise, hem_lift, spread, lag, near_tuck, far_tuck, stride) in WING_JUMP_POSES.items():
+    for name, params in {**JUMP_POSES, **WING_JUMP_POSES}.items():
+        pitch, lead, lift, hem, spread, front, back, trail, split = params
         angle = radians(pitch)
         c, s = cos(angle), sin(angle)
 
         def source(x, y):
-            neck = y + 107
-            mask = 1 - smooth((y + 121) / 34)
-            feet = smooth((y + 51) / 46)
-            near = 1 - smooth(x / 24)
-            cape = smooth((y + 110) / 58) * (1 - feet)
-            trailing = smooth((x + 5) / 61)
-            braid = smooth((x - 23) / 47) * smooth((y + 181) / 51) * (1 - cape)
+            mask = 1 - smooth((y + 126 + lift) / 51)
+            feet = smooth((y + 57) / 53)
+            near = 1 - smooth((x - trail + 12) / 24)
+            tail = smooth((x + 8) / (65 + spread))
+            cloth = smooth((y + 118) / 55) * (1 - feet) * tail
+            dx, dy = x - lead, y + 167 + lift
+            shoulder = (1 - mask) * (1 - feet)
             return (
-                x + mask * ((c - 1) * x + s * neck) - cape * spread * trailing
-                + feet * (stride * (near - .5) - 7) - braid * lag * .75,
-                y + mask * ((c - 1) * neck - s * x + rise)
-                + feet * (near * near_tuck + (1 - near) * far_tuck)
-                + cape * hem_lift * trailing - braid * lag,
+                x + mask * (c*dx + s*dy - x) - shoulder*lead*.39
+                - cloth*spread + feet*(split*(near-.5) - trail),
+                y + mask * (c*dy - s*dx - 167 - y) + shoulder*lift*.38
+                + cloth*hem + feet*(front*near + back*(1-near)),
             )
 
-        yield name, *match_ink(*deform(pose, source), reference_width=ink_width)
+        base = raised if name in ('wing_kick', 'wing_extend', 'wing_float', 'wing_settle') else pose
+        yield name, *match_ink(*deform(base, source), reference_width=ink_width)
 
 
 def scream_look_up(pose):
@@ -467,12 +452,8 @@ def compact_legs(pose):
     return deform(pose, source)
 
 
-def dream_nail_poses(standing, windup, swing):
-    """Register Hazel's grip to the native hand path in 132 px per Unity unit."""
-    rear = clear_rear_mitten(windup)
-    # Position relative to the grounded pivot, projection angle/length, and
-    # the separate pitch, cloak lift and curl response of each drawing.
-    sequences = (
+def dream_keys(standing, rear):
+    return (
         (standing, False, 'dream_draw', (
             ((-15, -87), -109,  0, -1,  2,  0),
             ((-45,-100), -154,  0,  2,  4,  1),
@@ -500,6 +481,14 @@ def dream_nail_poses(standing, windup, swing):
             ((-9, -51), 74, 0, 2, 3, 2),
         )),
     )
+
+
+def dream_nail_poses(standing, windup, swing):
+    """Register Hazel's grip to the native hand path in 132 px per Unity unit."""
+    rear = clear_rear_mitten(windup)
+    # Position relative to the grounded pivot, projection angle/length, and
+    # the separate pitch, cloak lift and curl response of each drawing.
+    sequences = dream_keys(standing, rear)
 
     def shape(pose, pitch, cloth, curl, dip=0):
         c, s = cos(radians(pitch)), sin(radians(pitch))
@@ -851,6 +840,10 @@ def shade_dash_poses(poses):
         shaded = shadow_body((image, round(ax*sx), round(ay*sy)), darkness, glint, far_eye, smear)
         yield name, *(ink_stream(shaded, length, beat, downward=name == 'shade_down_open') if length else shaded)
 
+    yield from blade_poses()
+
+
+def blade_poses():
     for i, (length, thickness, bend) in enumerate(((370, 133, -.05), (492, 103, .06),
                                                    (458, 115, -.02)), 1):
         image, ax, ay = sharp_blade(length, thickness, bend)
@@ -1149,7 +1142,7 @@ def lantern_poses(raw):
                                            reference_width=edge_ink_width(pose[0]))
 
 
-def pack(output):
+def legacy_poses():
     nail = flat_nail()
     raw = {name: retie_cherries(pose, rear=name in BACK_CARRY)
            for name, *pose in draw_poses(stowed_nail=False, nail=nail)}
@@ -1182,8 +1175,8 @@ def pack(output):
     packed.append(('slash_swing', *finish_pose('slash', *combat['slash_swing'])))
     packed.extend(nail_art_poses(raw, combat_bodies, combat_grips, nail))
     packed.extend(downward_swings(nail, raw['down']))
-    packed.extend(jump_poses(armed_rise))
-    packed.extend(wing_jump_poses(armed_rise))
+    raised = paint_stowed_nail(raw['up'], SIDE_CARRY['rise'])
+    packed.extend(jump_poses(armed_rise, raised))
     packed.extend(scream_poses(raw['front'], raw['rise'], armed_rise))
     packed.extend(shriek_poses(raw['front'], raw['rise']))
     for name, key in SWIM.items():
@@ -1209,7 +1202,30 @@ def pack(output):
     packed.extend(shade_soul_cast_poses(poses['air_fall']))
     packed.extend(grub_poses(poses['dash_stream'], poses['spring']))
     packed.extend(unn_poses(poses))
-    write_atlas(output, packed, width=4096, max_height=4096)
+    packed.extend(motion_poses({name: pose for name, *pose in packed}, deform,
+                               combat_bodies, combat_grips, nail, nail_art_body))
+    # Construction drawings are still needed above for baking, but have no
+    # runtime animation. Leave their space for the new movement frames.
+    templates = {'run3', 'run4', 'slash_swing', 'slash_up', 'slash_return',
+                 'down_follow', 'wall_hold2', 'wall_hold3', 'wall_hold4'}
+    packed = accessory_follow([row for row in packed if row[0] not in templates], deform)
+    return packed
+
+
+def pack(output):
+    from paint_master import repaint
+    props = {prefix+str(i): (grip, tilt, length, behind)
+             for _, behind, prefix, keys in dream_keys(None, None)
+             for i, (grip, tilt, length, *_) in enumerate(keys, 1)}
+    # Body layers use the original dash registration. No legacy head or
+    # clothing pixels are sampled by the new character renderer.
+    blank = Image.new('RGBA', (247, 190)), 146, 186
+    bodies = {key: pose for key, *pose in unn_poses({'focus_bend': blank}, body_only=True)}
+    bodies.update({key: pose for key, *pose in grub_poses(blank, blank)})
+    packed = repaint(bodies, props, {**JUMP_POSES, **WING_JUMP_POSES}, quake_coat)
+    packed.extend(blade_poses())
+    # Bilinear sampling without mipmaps needs one transparent gutter pixel.
+    write_atlas(output, packed, width=4096, max_height=4096, spacing=1)
     pack_unn_bubble(output)
 
 

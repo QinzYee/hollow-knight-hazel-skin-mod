@@ -1,0 +1,1763 @@
+library	slot	clip	frame	sprite	result	alternate
+20600	0	Idle	0	idle_still_020000	Idle|0|idle_still_020000	
+20600	0	Idle	1	idle_still_020001	Idle|1|idle_still_020001	
+20600	0	Idle	2	idle_still_020002	Idle|2|idle_still_020002	
+20600	0	Idle	3	idle_still_020003	Idle|3|idle_still_020003	
+20600	0	Idle	4	idle_still_020004	Idle|4|idle_still_020004	
+20600	0	Idle	5	idle_still_020005	Idle|5|idle_still_020005	
+20600	0	Idle	6	idle_still_020006	Idle|6|idle_still_020006	
+20600	0	Idle	7	idle_still_020007	Idle|7|idle_still_020007	
+20600	0	Idle	8	idle_still_020008	Idle|8|idle_still_020008	
+20600	1	Dash	0	dash_v020001	Dash|0|dash_v020001	
+20600	1	Dash	1	dash_v020002	Dash|1|dash_v020002	
+20600	1	Dash	2	dash_v020003	Dash|2|dash_v020003	
+20600	1	Dash	3	dash_v020004	Dash|3|dash_v020004	
+20600	1	Dash	4	dash_v020005	Dash|4|dash_v020005	
+20600	1	Dash	5	dash_v020006	Dash|5|dash_v020006	
+20600	1	Dash	6	dash_v020007	Dash|6|dash_v020007	
+20600	1	Dash	7	dash_v020007	Dash|7|dash_v020007	
+20600	1	Dash	8	dash_v020007	Dash|8|dash_v020007	
+20600	1	Dash	9	dash_v020007	Dash|9|dash_v020007	
+20600	1	Dash	10	dash_v020007	Dash|10|dash_v020007	
+20600	1	Dash	11	dash_v020007	Dash|11|dash_v020007	
+20600	2	Airborne	0	jump_01	Airborne|0|jump_01	
+20600	2	Airborne	1	jump_02	Airborne|1|jump_02	
+20600	2	Airborne	2	jump_03	Airborne|2|jump_03	
+20600	2	Airborne	3	jump_04	Airborne|3|jump_04	
+20600	2	Airborne	4	jump_05	Airborne|4|jump_05	
+20600	2	Airborne	5	jump_06	Airborne|5|jump_06	
+20600	2	Airborne	6	fall_01	Airborne|6|fall_01	
+20600	2	Airborne	7	fall_02	Airborne|7|fall_02	
+20600	2	Airborne	8	fall_03	Airborne|8|fall_03	
+20600	2	Airborne	9	fall_04	Airborne|9|fall_04	
+20600	2	Airborne	10	fall_05	Airborne|10|fall_05	
+20600	2	Airborne	11	fall_06	Airborne|11|fall_06	
+20600	3	SlashAlt	0	slash_left_longer0006	SlashAlt|0|slash_left_longer0006	
+20600	3	SlashAlt	1	slash_left_longer0007	SlashAlt|1|slash_left_longer0007	
+20600	3	SlashAlt	2	slash_left_longer0008	SlashAlt|2|slash_left_longer0008	
+20600	3	SlashAlt	3	slash_left_longer0009	SlashAlt|3|slash_left_longer0009	
+20600	3	SlashAlt	4	slash_left_longer0009	SlashAlt|4|slash_left_longer0009	
+20600	3	SlashAlt	5	slash_left_longer0010	SlashAlt|5|slash_left_longer0010	
+20600	3	SlashAlt	6	slash_left_longer0010	SlashAlt|6|slash_left_longer0010	
+20600	3	SlashAlt	7	slash_left_longer0010	SlashAlt|7|slash_left_longer0010	
+20600	3	SlashAlt	8	slash_left_longer0010	SlashAlt|8|slash_left_longer0010	
+20600	3	SlashAlt	9	slash_left_longer0010	SlashAlt|9|slash_left_longer0010	
+20600	3	SlashAlt	10	slash_left_longer0010	SlashAlt|10|slash_left_longer0010	
+20600	3	SlashAlt	11	slash_left_longer0010	SlashAlt|11|slash_left_longer0010	
+20600	3	SlashAlt	12	slash_left_longer0010	SlashAlt|12|slash_left_longer0010	
+20600	3	SlashAlt	13	slash_left_longer0010	SlashAlt|13|slash_left_longer0010	
+20600	3	SlashAlt	14	slash_left_longer0010	SlashAlt|14|slash_left_longer0010	
+20600	4	Run	0	idle_to_run0000	Run|0|idle_to_run0000	
+20600	4	Run	1	idle_to_run0001	Run|1|idle_to_run0001	
+20600	4	Run	2	idle_to_run0002	Run|2|idle_to_run0002	
+20600	4	Run	3	idle_to_run0003	Run|3|idle_to_run0003	
+20600	4	Run	4	idle_to_run0004	Run|4|idle_to_run0004	
+20600	4	Run	5	run0000	Run|5|run0000	
+20600	4	Run	6	run0001	Run|6|run0001	
+20600	4	Run	7	run0002	Run|7|run0002	
+20600	4	Run	8	run0003	Run|8|run0003	
+20600	4	Run	9	run0004	Run|9|run0004	
+20600	4	Run	10	run0005	Run|10|run0005	
+20600	4	Run	11	run0006	Run|11|run0006	
+20600	4	Run	12	run0007	Run|12|run0007	
+20600	5	Slash	0	slash_left_longer0000	Slash|0|slash_left_longer0000	
+20600	5	Slash	1	slash_left_longer0002	Slash|1|slash_left_longer0002	
+20600	5	Slash	2	slash_left_longer0003	Slash|2|slash_left_longer0003	
+20600	5	Slash	3	slash_left_longer0004	Slash|3|slash_left_longer0004	
+20600	5	Slash	4	slash_left_longer0004	Slash|4|slash_left_longer0004	
+20600	5	Slash	5	slash_left_longer0005	Slash|5|slash_left_longer0005	
+20600	5	Slash	6	slash_left_longer0005	Slash|6|slash_left_longer0005	
+20600	5	Slash	7	slash_left_longer0005	Slash|7|slash_left_longer0005	
+20600	5	Slash	8	slash_left_longer0005	Slash|8|slash_left_longer0005	
+20600	5	Slash	9	slash_left_longer0005	Slash|9|slash_left_longer0005	
+20600	5	Slash	10	slash_left_longer0005	Slash|10|slash_left_longer0005	
+20600	5	Slash	11	slash_left_longer0005	Slash|11|slash_left_longer0005	
+20600	5	Slash	12	slash_left_longer0005	Slash|12|slash_left_longer0005	
+20600	5	Slash	13	slash_left_longer0005	Slash|13|slash_left_longer0005	
+20600	5	Slash	14	slash_left_longer0005	Slash|14|slash_left_longer0005	
+20600	6	SlashEffect	0	slashes_effect0000		
+20600	6	SlashEffect	1	slashes_effect0003		
+20600	6	SlashEffect	2	slashes_effect0001		
+20600	6	SlashEffect	3	slashes_effect0001		
+20600	6	SlashEffect	4	slashes_effect0002		
+20600	6	SlashEffect	5	slashes_effect0002		
+20600	7	SlashEffectAlt	0	slashes_effect0004		
+20600	7	SlashEffectAlt	1	slashes_effect0007		
+20600	7	SlashEffectAlt	2	slashes_effect0005		
+20600	7	SlashEffectAlt	3	slashes_effect0005		
+20600	7	SlashEffectAlt	4	slashes_effect0006		
+20600	7	SlashEffectAlt	5	slashes_effect0006		
+20600	8	UpSlash	0	up_slash0000	UpSlash|0|up_slash0000	
+20600	8	UpSlash	1	up_slash0001	UpSlash|1|up_slash0001	
+20600	8	UpSlash	2	up_slash0002	UpSlash|2|up_slash0002	
+20600	8	UpSlash	3	up_slash0003	UpSlash|3|up_slash0003	
+20600	8	UpSlash	4	up_slash0003	UpSlash|4|up_slash0003	
+20600	8	UpSlash	5	up_slash0004	UpSlash|5|up_slash0004	
+20600	8	UpSlash	6	up_slash0004	UpSlash|6|up_slash0004	
+20600	8	UpSlash	7	up_slash0004	UpSlash|7|up_slash0004	
+20600	8	UpSlash	8	up_slash0004	UpSlash|8|up_slash0004	
+20600	8	UpSlash	9	up_slash0004	UpSlash|9|up_slash0004	
+20600	8	UpSlash	10	up_slash0004	UpSlash|10|up_slash0004	
+20600	8	UpSlash	11	up_slash0004	UpSlash|11|up_slash0004	
+20600	8	UpSlash	12	up_slash0004	UpSlash|12|up_slash0004	
+20600	8	UpSlash	13	up_slash0004	UpSlash|13|up_slash0004	
+20600	8	UpSlash	14	up_slash0004	UpSlash|14|up_slash0004	
+20600	9	DownSlash	0	down_slash_v02000	DownSlash|0|down_slash_v02000	
+20600	9	DownSlash	1	down_slash_v02001	DownSlash|1|down_slash_v02001	
+20600	9	DownSlash	2	down_slash_v02002	DownSlash|2|down_slash_v02002	
+20600	9	DownSlash	3	down_slash_v02003	DownSlash|3|down_slash_v02003	
+20600	9	DownSlash	4	down_slash_v02003	DownSlash|4|down_slash_v02003	
+20600	9	DownSlash	5	down_slash_v02004	DownSlash|5|down_slash_v02004	
+20600	9	DownSlash	6	down_slash_v02004	DownSlash|6|down_slash_v02004	
+20600	9	DownSlash	7	down_slash_v02004	DownSlash|7|down_slash_v02004	
+20600	9	DownSlash	8	down_slash_v02004	DownSlash|8|down_slash_v02004	
+20600	9	DownSlash	9	down_slash_v02004	DownSlash|9|down_slash_v02004	
+20600	9	DownSlash	10	down_slash_v02004	DownSlash|10|down_slash_v02004	
+20600	9	DownSlash	11	down_slash_v02004	DownSlash|11|down_slash_v02004	
+20600	9	DownSlash	12	down_slash_v02004	DownSlash|12|down_slash_v02004	
+20600	9	DownSlash	13	down_slash_v02004	DownSlash|13|down_slash_v02004	
+20600	9	DownSlash	14	down_slash_v02004	DownSlash|14|down_slash_v02004	
+20600	10	Land	0	land0000	Land|0|land0000	
+20600	10	Land	1	land0001	Land|1|land0001	
+20600	10	Land	2	land0002	Land|2|land0002	
+20600	11	HardLand	0	hard_land0000	HardLand|0|hard_land0000	
+20600	11	HardLand	1	hard_land0000	HardLand|1|hard_land0000	
+20600	11	HardLand	2	hard_land0001	HardLand|2|hard_land0001	
+20600	11	HardLand	3	hard_land0001	HardLand|3|hard_land0001	
+20600	11	HardLand	4	hard_land0002	HardLand|4|hard_land0002	
+20600	11	HardLand	5	hard_land0002	HardLand|5|hard_land0002	
+20600	11	HardLand	6	hard_land0002	HardLand|6|hard_land0002	
+20600	11	HardLand	7	hard_land0003	HardLand|7|hard_land0003	
+20600	11	HardLand	8	hard_land0003	HardLand|8|hard_land0003	
+20600	11	HardLand	9	hard_land0004	HardLand|9|hard_land0004	
+20600	12	LookDown	0	look_down0000	LookDown|0|look_down0000	
+20600	12	LookDown	1	look_down0001	LookDown|1|look_down0001	
+20600	12	LookDown	2	look_down0002	LookDown|2|look_down0002	
+20600	12	LookDown	3	look_down0003	LookDown|3|look_down0003	
+20600	12	LookDown	4	look_down0004	LookDown|4|look_down0004	
+20600	12	LookDown	5	look_down0005	LookDown|5|look_down0005	
+20600	13	LookUp	0	look_up0000	LookUp|0|look_up0000	
+20600	13	LookUp	1	look_up0001	LookUp|1|look_up0001	
+20600	13	LookUp	2	look_up0002	LookUp|2|look_up0002	
+20600	13	LookUp	3	look_up0003	LookUp|3|look_up0003	
+20600	13	LookUp	4	look_up0004	LookUp|4|look_up0004	
+20600	13	LookUp	5	look_up0005	LookUp|5|look_up0005	
+20600	14	UpSlashEffect	0	up_slash_effect0000_0		
+20600	14	UpSlashEffect	1	up_slash_effect0002		
+20600	14	UpSlashEffect	2	up_slash_effect0000		
+20600	14	UpSlashEffect	3	up_slash_effect0000		
+20600	14	UpSlashEffect	4	up_slash_effect0001		
+20600	14	UpSlashEffect	5	up_slash_effect0001		
+20600	15	DownSlashEffect	0	down_slash_effect0000		
+20600	15	DownSlashEffect	1	down_slash_effect0003		
+20600	15	DownSlashEffect	2	down_slash_effect0001		
+20600	15	DownSlashEffect	3	down_slash_effect0001		
+20600	15	DownSlashEffect	4	down_slash_effect0002		
+20600	15	DownSlashEffect	5	down_slash_effect0002		
+20600	16	Death	0	death_anim0001	Death|0|death_anim0001	
+20600	16	Death	1	death_anim0002	Death|1|death_anim0002	
+20600	16	Death	2	death_anim0003	Death|2|death_anim0003	
+20600	16	Death	3	death_anim0004	Death|3|death_anim0004	
+20600	16	Death	4	death_anim0005	Death|4|death_anim0005	
+20600	16	Death	5	death_anim0006	Death|5|death_anim0006	
+20600	16	Death	6	death_anim0007	Death|6|death_anim0007	
+20600	16	Death	7	death_anim0007	Death|7|death_anim0007	
+20600	16	Death	8	death_anim0008	Death|8|death_anim0008	
+20600	16	Death	9	death_anim0008	Death|9|death_anim0008	
+20600	16	Death	10	death_anim0009	Death|10|death_anim0009	
+20600	16	Death	11	death_anim0009	Death|11|death_anim0009	
+20600	16	Death	12	death_anim0010	Death|12|death_anim0010	
+20600	16	Death	13	death_anim0010	Death|13|death_anim0010	
+20600	16	Death	14	death_anim0011	Death|14|death_anim0011	
+20600	16	Death	15	death_anim0011	Death|15|death_anim0011	
+20600	16	Death	16	death_anim0012	Death|16|death_anim0012	
+20600	16	Death	17	death_anim0012	Death|17|death_anim0012	
+20600	17	SD Crys Grow	0	superdash_crystal0000		
+20600	17	SD Crys Grow	1	superdash_crystal0001		
+20600	17	SD Crys Grow	2	superdash_crystal0002		
+20600	18	Death Head Normal	0	head_clean_option	Death Head Normal|0|head_clean_option	
+20600	19	Death Head Cracked	0	head_cracked_option	Death Head Cracked|0|head_cracked_option	
+20600	20	Recoil	0	stun0000	Recoil|0|stun0000	
+20600	20	Recoil	1	stun0000	Recoil|1|stun0000	
+20600	20	Recoil	2	stun0001	Recoil|2|stun0001	
+20600	20	Recoil	3	stun0001	Recoil|3|stun0001	
+20600	20	Recoil	4	stun0002	Recoil|4|stun0002	
+20600	20	Recoil	5	stun0003	Recoil|5|stun0003	
+20600	20	Recoil	6	stun0004	Recoil|6|stun0004	
+20600	20	Recoil	7	stun0004	Recoil|7|stun0004	
+20600	21	DN Charge	0	nail_slash0004	DN Charge|0|nail_slash0004	
+20600	21	DN Charge	1	nail_slash0005	DN Charge|1|nail_slash0005	
+20600	21	DN Charge	2	nail_slash0006	DN Charge|2|nail_slash0006	
+20600	21	DN Charge	3	nail_slash0007	DN Charge|3|nail_slash0007	
+20600	21	DN Charge	4	nail_slash0008	DN Charge|4|nail_slash0008	
+20600	21	DN Charge	5	nail_slash0009	DN Charge|5|nail_slash0009	
+20600	21	DN Charge	6	nail_slash0010	DN Charge|6|nail_slash0010	
+20600	22	Lantern Idle	0	lantern_idle0000	Lantern Idle|0|lantern_idle0000	
+20600	22	Lantern Idle	1	lantern_idle0001	Lantern Idle|1|lantern_idle0001	
+20600	22	Lantern Idle	2	lantern_idle0002	Lantern Idle|2|lantern_idle0002	
+20600	22	Lantern Idle	3	lantern_idle0003	Lantern Idle|3|lantern_idle0003	
+20600	22	Lantern Idle	4	lantern_idle0004	Lantern Idle|4|lantern_idle0004	
+20600	22	Lantern Idle	5	lantern_idle0005	Lantern Idle|5|lantern_idle0005	
+20600	22	Lantern Idle	6	lantern_idle0006	Lantern Idle|6|lantern_idle0006	
+20600	22	Lantern Idle	7	lantern_idle0007	Lantern Idle|7|lantern_idle0007	
+20600	22	Lantern Idle	8	lantern_idle0008	Lantern Idle|8|lantern_idle0008	
+20600	22	Lantern Idle	9	lantern_idle0009	Lantern Idle|9|lantern_idle0009	
+20600	22	Lantern Idle	10	lantern_idle0010	Lantern Idle|10|lantern_idle0010	
+20600	22	Lantern Idle	11	lantern_idle0011	Lantern Idle|11|lantern_idle0011	
+20600	23	Acid Death	0	acid_death000	Acid Death|0|acid_death000	
+20600	23	Acid Death	1	acid_death001	Acid Death|1|acid_death001	
+20600	23	Acid Death	2	acid_death002	Acid Death|2|acid_death002	
+20600	23	Acid Death	3	acid_death003	Acid Death|3|acid_death003	
+20600	23	Acid Death	4	acid_death004	Acid Death|4|acid_death004	
+20600	23	Acid Death	5	acid_death005	Acid Death|5|acid_death005	
+20600	24	Spike Death	0	spike_death000	Spike Death|0|spike_death000	
+20600	24	Spike Death	1	spike_death001	Spike Death|1|spike_death001	
+20600	24	Spike Death	2	spike_death002	Spike Death|2|spike_death002	
+20600	24	Spike Death	3	spike_death003	Spike Death|3|spike_death003	
+20600	24	Spike Death	4	spike_death004	Spike Death|4|spike_death004	
+20600	24	Spike Death	5	spike_death005	Spike Death|5|spike_death005	
+20600	24	Spike Death	6	spike_death006	Spike Death|6|spike_death006	
+20600	24	Spike Death	7	spike_death007	Spike Death|7|spike_death007	
+20600	25	Hit Crack Appear	0	slash_left_longer0004		
+20600	25	Hit Crack Appear	1	superdash_crystal0006		
+20600	25	Hit Crack Appear	2	slash_left_longer0005		
+20600	25	Hit Crack Appear	3	slash_left_longer0010		
+20600	25	Hit Crack Appear	4	slash_left_longer0006		
+20600	25	Hit Crack Appear	5	superdash_crystal0004		
+20600	26	DN Cancel	0	dream_nail_cancel0000	DN Cancel|0|dream_nail_cancel0000	
+20600	26	DN Cancel	1	dream_nail_cancel0001	DN Cancel|1|dream_nail_cancel0001	
+20600	26	DN Cancel	2	dream_nail_cancel0002	DN Cancel|2|dream_nail_cancel0002	
+20600	27	Collect Magical 1	0	collect_magical0000	Collect Magical 1|0|collect_magical0000	
+20600	27	Collect Magical 1	1	collect_magical0001	Collect Magical 1|1|collect_magical0001	
+20600	27	Collect Magical 1	2	collect_magical0002	Collect Magical 1|2|collect_magical0002	
+20600	27	Collect Magical 1	3	collect_magical0003	Collect Magical 1|3|collect_magical0003	
+20600	27	Collect Magical 1	4	collect_magical0004	Collect Magical 1|4|collect_magical0004	
+20600	27	Collect Magical 1	5	collect_magical0005	Collect Magical 1|5|collect_magical0005	
+20600	28	Collect Magical 2	0	v020006	Collect Magical 2|0|v020006	
+20600	28	Collect Magical 2	1	v020007	Collect Magical 2|1|v020007	
+20600	28	Collect Magical 2	2	v020008	Collect Magical 2|2|v020008	
+20600	28	Collect Magical 2	3	v020009	Collect Magical 2|3|v020009	
+20600	28	Collect Magical 2	4	v020010	Collect Magical 2|4|v020010	
+20600	28	Collect Magical 2	5	v020011	Collect Magical 2|5|v020011	
+20600	28	Collect Magical 2	6	v020012	Collect Magical 2|6|v020012	
+20600	28	Collect Magical 2	7	v020013	Collect Magical 2|7|v020013	
+20600	28	Collect Magical 2	8	v020014	Collect Magical 2|8|v020014	
+20600	28	Collect Magical 2	9	v020015	Collect Magical 2|9|v020015	
+20600	28	Collect Magical 2	10	v020016	Collect Magical 2|10|v020016	
+20600	29	Collect Magical 3	0	v020018	Collect Magical 3|0|v020018	
+20600	29	Collect Magical 3	1	v020019	Collect Magical 3|1|v020019	
+20600	29	Collect Magical 3	2	v020020	Collect Magical 3|2|v020020	
+20600	29	Collect Magical 3	3	v020021	Collect Magical 3|3|v020021	
+20600	29	Collect Magical 3	4	v020022	Collect Magical 3|4|v020022	
+20600	29	Collect Magical 3	5	v020023	Collect Magical 3|5|v020023	
+20600	29	Collect Magical 3	6	v020024	Collect Magical 3|6|v020024	
+20600	29	Collect Magical 3	7	v020025	Collect Magical 3|7|v020025	
+20600	29	Collect Magical 3	8	v020026	Collect Magical 3|8|v020026	
+20600	30	Collect Normal 1	0	collect_normal0000	Collect Normal 1|0|collect_normal0000	
+20600	30	Collect Normal 1	1	collect_normal0001	Collect Normal 1|1|collect_normal0001	
+20600	30	Collect Normal 1	2	collect_normal0002	Collect Normal 1|2|collect_normal0002	
+20600	30	Collect Normal 1	3	collect_normal0003	Collect Normal 1|3|collect_normal0003	
+20600	30	Collect Normal 1	4	collect_normal0004	Collect Normal 1|4|collect_normal0004	
+20600	30	Collect Normal 1	5	collect_normal0005	Collect Normal 1|5|collect_normal0005	
+20600	30	Collect Normal 1	6	collect_normal0006	Collect Normal 1|6|collect_normal0006	
+20600	30	Collect Normal 1	7	collect_normal0007	Collect Normal 1|7|collect_normal0007	
+20600	31	Collect Normal 2	0	collect_normal0011	Collect Normal 2|0|collect_normal0011	
+20600	31	Collect Normal 2	1	collect_normal0012	Collect Normal 2|1|collect_normal0012	
+20600	31	Collect Normal 2	2	collect_normal0013	Collect Normal 2|2|collect_normal0013	
+20600	31	Collect Normal 2	3	collect_normal0007	Collect Normal 2|3|collect_normal0007	
+20600	32	Collect Normal 3	0	collect_normal0021	Collect Normal 3|0|collect_normal0021	
+20600	32	Collect Normal 3	1	collect_normal0022	Collect Normal 3|1|collect_normal0022	
+20600	32	Collect Normal 3	2	collect_normal0023	Collect Normal 3|2|collect_normal0023	
+20600	32	Collect Normal 3	3	collect_normal0024	Collect Normal 3|3|collect_normal0024	
+20600	32	Collect Normal 3	4	collect_normal0025	Collect Normal 3|4|collect_normal0025	
+20600	33	NA Charge	0	first_charge_effect0000		
+20600	33	NA Charge	1	first_charge_effect0001		
+20600	33	NA Charge	2	first_charge_effect0002		
+20600	33	NA Charge	3	first_charge_effect0003		
+20600	33	NA Charge	4	first_charge_effect0004		
+20600	33	NA Charge	5	first_charge_effect0005		
+20600	33	NA Charge	6	first_charge_effect0006		
+20600	33	NA Charge	7	first_charge_effect0007		
+20600	33	NA Charge	8	first_charge_effect0008		
+20600	35	Idle Wind	0	hungry knight_side0000	Idle Wind|0|hungry knight_side0000	
+20600	35	Idle Wind	1	hungry knight_side0001	Idle Wind|1|hungry knight_side0001	
+20600	35	Idle Wind	2	hungry knight_side0002	Idle Wind|2|hungry knight_side0002	
+20600	35	Idle Wind	3	hungry knight_side0003	Idle Wind|3|hungry knight_side0003	
+20600	35	Idle Wind	4	hungry knight_side0004	Idle Wind|4|hungry knight_side0004	
+20600	36	Enter	0	into_door0000	Enter|0|into_door0000	
+20600	36	Enter	1	into_door0001	Enter|1|into_door0001	
+20600	36	Enter	2	into_door0002	Enter|2|into_door0002	
+20600	36	Enter	3	into_door0003	Enter|3|into_door0003	
+20600	36	Enter	4	into_door0004	Enter|4|into_door0004	
+20600	36	Enter	5	into_door0005	Enter|5|into_door0005	
+20600	36	Enter	6	into_door0006	Enter|6|into_door0006	
+20600	36	Enter	7	into_door0007	Enter|7|into_door0007	
+20600	36	Enter	8	into_door0008	Enter|8|into_door0008	
+20600	36	Enter	9	into_door0009	Enter|9|into_door0009	
+20600	37	Roar Lock	0	roar_lock0003	Roar Lock|0|roar_lock0003	
+20600	37	Roar Lock	1	roar_lock0004	Roar Lock|1|roar_lock0004	
+20600	37	Roar Lock	2	roar_lock0005	Roar Lock|2|roar_lock0005	
+20600	37	Roar Lock	3	roar_lock0006	Roar Lock|3|roar_lock0006	
+20600	37	Roar Lock	4	roar_lock0007	Roar Lock|4|roar_lock0007	
+20600	37	Roar Lock	5	roar_lock0008	Roar Lock|5|roar_lock0008	
+20600	38	Sit	0	sit0000	Sit|0|sit0000	
+20600	38	Sit	1	sit0001	Sit|1|sit0001	
+20600	38	Sit	2	sit0002	Sit|2|sit0002	
+20600	39	Sit Lean	0	sit_lean0000	Sit Lean|0|sit_lean0000	
+20600	39	Sit Lean	1	sit_lean0001	Sit Lean|1|sit_lean0001	
+20600	39	Sit Lean	2	sit_lean0002	Sit Lean|2|sit_lean0002	
+20600	41	Wake	0	wake0001	Wake|0|wake0001	
+20600	41	Wake	1	wake0002	Wake|1|wake0002	
+20600	41	Wake	2	wake0003	Wake|2|wake0003	
+20600	41	Wake	3	wake0004	Wake|3|wake0004	
+20600	41	Wake	4	wake0004	Wake|4|wake0004	
+20600	41	Wake	5	wake0004	Wake|5|wake0004	
+20600	41	Wake	6	wake0004	Wake|6|wake0004	
+20600	41	Wake	7	wake0004	Wake|7|wake0004	
+20600	41	Wake	8	wake0004	Wake|8|wake0004	
+20600	41	Wake	9	sit0003	Wake|9|sit0003	
+20600	41	Wake	10	sit0004	Wake|10|sit0004	
+20600	41	Wake	11	land0000	Wake|11|land0000	
+20600	41	Wake	12	land0001	Wake|12|land0001	
+20600	41	Wake	13	land0002	Wake|13|land0002	
+20600	42	Get Off	0	sit0003	Get Off|0|sit0003	
+20600	42	Get Off	1	sit0004	Get Off|1|sit0004	
+20600	42	Get Off	2	land0000	Get Off|2|land0000	
+20600	42	Get Off	3	land0001	Get Off|3|land0001	
+20600	42	Get Off	4	land0002	Get Off|4|land0002	
+20600	43	Sitting Asleep	0	wake0000	Sitting Asleep|0|wake0000	
+20600	44	Prostrate	0	wake_up_ground0000	Prostrate|0|wake_up_ground0000	
+20600	45	Prostrate Rise	0	wake_up_ground0003	Prostrate Rise|0|wake_up_ground0003	
+20600	45	Prostrate Rise	1	wake_up_ground0004	Prostrate Rise|1|wake_up_ground0004	
+20600	45	Prostrate Rise	2	wake_up_ground0005	Prostrate Rise|2|wake_up_ground0005	
+20600	45	Prostrate Rise	3	wake_up_ground0006	Prostrate Rise|3|wake_up_ground0006	
+20600	45	Prostrate Rise	4	wake_up_ground0007	Prostrate Rise|4|wake_up_ground0007	
+20600	45	Prostrate Rise	5	wake_up_ground0008	Prostrate Rise|5|wake_up_ground0008	
+20600	45	Prostrate Rise	6	wake_up_ground0009	Prostrate Rise|6|wake_up_ground0009	
+20600	45	Prostrate Rise	7	wake_up_ground0010	Prostrate Rise|7|wake_up_ground0010	
+20600	45	Prostrate Rise	8	wake_up_ground0011	Prostrate Rise|8|wake_up_ground0011	
+20600	45	Prostrate Rise	9	wake_up_ground0011	Prostrate Rise|9|wake_up_ground0011	
+20600	45	Prostrate Rise	10	wake_up_ground0011	Prostrate Rise|10|wake_up_ground0011	
+20600	45	Prostrate Rise	11	wake_up_ground0011	Prostrate Rise|11|wake_up_ground0011	
+20600	45	Prostrate Rise	12	wake_up_ground0012	Prostrate Rise|12|wake_up_ground0012	
+20600	45	Prostrate Rise	13	wake_up_ground0013	Prostrate Rise|13|wake_up_ground0013	
+20600	45	Prostrate Rise	14	wake_up_ground0014	Prostrate Rise|14|wake_up_ground0014	
+20600	45	Prostrate Rise	15	wake_up_ground0015	Prostrate Rise|15|wake_up_ground0015	
+20600	45	Prostrate Rise	16	wake_up_ground0016	Prostrate Rise|16|wake_up_ground0016	
+20600	45	Prostrate Rise	17	wake_up_ground0017	Prostrate Rise|17|wake_up_ground0017	
+20600	45	Prostrate Rise	18	wake_up_ground0018	Prostrate Rise|18|wake_up_ground0018	
+20600	45	Prostrate Rise	19	wake_up_ground0019	Prostrate Rise|19|wake_up_ground0019	
+20600	45	Prostrate Rise	20	wake_up_ground0020	Prostrate Rise|20|wake_up_ground0020	
+20600	46	Stun	0	stun0000	Stun|0|stun0000	
+20600	47	Turn	0	turn001	Turn|0|turn001	
+20600	47	Turn	1	turn000	Turn|1|turn000	
+20600	48	Run To Idle	0	run_to_idle000	Run To Idle|0|run_to_idle000	
+20600	48	Run To Idle	1	run_to_idle001	Run To Idle|1|run_to_idle001	
+20600	48	Run To Idle	2	run_to_idle002	Run To Idle|2|run_to_idle002	
+20600	48	Run To Idle	3	run_to_idle003	Run To Idle|3|run_to_idle003	
+20600	48	Run To Idle	4	run_to_idle004	Run To Idle|4|run_to_idle004	
+20600	48	Run To Idle	5	run_to_idle005	Run To Idle|5|run_to_idle005	
+20600	49	Focus	0	focus_v020000	Focus|0|focus_v020000	
+20600	49	Focus	1	focus_v020001	Focus|1|focus_v020001	
+20600	49	Focus	2	focus_v020002	Focus|2|focus_v020002	
+20600	49	Focus	3	focus_v020003	Focus|3|focus_v020003	
+20600	49	Focus	4	focus_v020004	Focus|4|focus_v020004	
+20600	49	Focus	5	focus_v020005	Focus|5|focus_v020005	
+20600	49	Focus	6	focus_v020006	Focus|6|focus_v020006	
+20600	50	Focus Get	0	focus_v020007	Focus Get|0|focus_v020007	
+20600	50	Focus Get	1	focus_v020007	Focus Get|1|focus_v020007	
+20600	50	Focus Get	2	focus_v020008	Focus Get|2|focus_v020008	
+20600	50	Focus Get	3	focus_v020009	Focus Get|3|focus_v020009	
+20600	50	Focus Get	4	focus_v020010	Focus Get|4|focus_v020010	
+20600	50	Focus Get	5	focus_v020011	Focus Get|5|focus_v020011	
+20600	50	Focus Get	6	focus_v020002	Focus Get|6|focus_v020002	
+20600	50	Focus Get	7	focus_v020003	Focus Get|7|focus_v020003	
+20600	50	Focus Get	8	focus_v020004	Focus Get|8|focus_v020004	
+20600	50	Focus Get	9	focus_v020005	Focus Get|9|focus_v020005	
+20600	50	Focus Get	10	focus_v020006	Focus Get|10|focus_v020006	
+20600	51	Focus End	0	focus_v020002	Focus End|0|focus_v020002	
+20600	51	Focus End	1	focus_v020001	Focus End|1|focus_v020001	
+20600	51	Focus End	2	focus_v020000	Focus End|2|focus_v020000	
+20600	52	Wake Up Ground	0	wake_up_ground0000	Wake Up Ground|0|wake_up_ground0000	
+20600	52	Wake Up Ground	1	wake_up_ground0000	Wake Up Ground|1|wake_up_ground0000	
+20600	52	Wake Up Ground	2	wake_up_ground0000	Wake Up Ground|2|wake_up_ground0000	
+20600	52	Wake Up Ground	3	wake_up_ground0000	Wake Up Ground|3|wake_up_ground0000	
+20600	52	Wake Up Ground	4	wake_up_ground0000	Wake Up Ground|4|wake_up_ground0000	
+20600	52	Wake Up Ground	5	wake_up_ground0000	Wake Up Ground|5|wake_up_ground0000	
+20600	52	Wake Up Ground	6	wake_up_ground0000	Wake Up Ground|6|wake_up_ground0000	
+20600	52	Wake Up Ground	7	wake_up_ground0000	Wake Up Ground|7|wake_up_ground0000	
+20600	52	Wake Up Ground	8	wake_up_ground0000	Wake Up Ground|8|wake_up_ground0000	
+20600	52	Wake Up Ground	9	wake_up_ground0000	Wake Up Ground|9|wake_up_ground0000	
+20600	52	Wake Up Ground	10	wake_up_ground0000	Wake Up Ground|10|wake_up_ground0000	
+20600	52	Wake Up Ground	11	wake_up_ground0000	Wake Up Ground|11|wake_up_ground0000	
+20600	52	Wake Up Ground	12	wake_up_ground0000	Wake Up Ground|12|wake_up_ground0000	
+20600	52	Wake Up Ground	13	wake_up_ground0000	Wake Up Ground|13|wake_up_ground0000	
+20600	52	Wake Up Ground	14	wake_up_ground0000	Wake Up Ground|14|wake_up_ground0000	
+20600	52	Wake Up Ground	15	wake_up_ground0000	Wake Up Ground|15|wake_up_ground0000	
+20600	52	Wake Up Ground	16	wake_up_ground0000	Wake Up Ground|16|wake_up_ground0000	
+20600	52	Wake Up Ground	17	wake_up_ground0000	Wake Up Ground|17|wake_up_ground0000	
+20600	52	Wake Up Ground	18	wake_up_ground0000	Wake Up Ground|18|wake_up_ground0000	
+20600	52	Wake Up Ground	19	wake_up_ground0000	Wake Up Ground|19|wake_up_ground0000	
+20600	52	Wake Up Ground	20	wake_up_ground0000	Wake Up Ground|20|wake_up_ground0000	
+20600	52	Wake Up Ground	21	wake_up_ground0000	Wake Up Ground|21|wake_up_ground0000	
+20600	52	Wake Up Ground	22	wake_up_ground0000	Wake Up Ground|22|wake_up_ground0000	
+20600	52	Wake Up Ground	23	wake_up_ground0000	Wake Up Ground|23|wake_up_ground0000	
+20600	52	Wake Up Ground	24	wake_up_ground0000	Wake Up Ground|24|wake_up_ground0000	
+20600	52	Wake Up Ground	25	wake_up_ground0001	Wake Up Ground|25|wake_up_ground0001	
+20600	52	Wake Up Ground	26	wake_up_ground0002	Wake Up Ground|26|wake_up_ground0002	
+20600	52	Wake Up Ground	27	wake_up_ground0003	Wake Up Ground|27|wake_up_ground0003	
+20600	52	Wake Up Ground	28	wake_up_ground0004	Wake Up Ground|28|wake_up_ground0004	
+20600	52	Wake Up Ground	29	wake_up_ground0005	Wake Up Ground|29|wake_up_ground0005	
+20600	52	Wake Up Ground	30	wake_up_ground0006	Wake Up Ground|30|wake_up_ground0006	
+20600	52	Wake Up Ground	31	wake_up_ground0007	Wake Up Ground|31|wake_up_ground0007	
+20600	52	Wake Up Ground	32	wake_up_ground0008	Wake Up Ground|32|wake_up_ground0008	
+20600	52	Wake Up Ground	33	wake_up_ground0009	Wake Up Ground|33|wake_up_ground0009	
+20600	52	Wake Up Ground	34	wake_up_ground0009	Wake Up Ground|34|wake_up_ground0009	
+20600	52	Wake Up Ground	35	wake_up_ground0009	Wake Up Ground|35|wake_up_ground0009	
+20600	52	Wake Up Ground	36	wake_up_ground0009	Wake Up Ground|36|wake_up_ground0009	
+20600	52	Wake Up Ground	37	wake_up_ground0009	Wake Up Ground|37|wake_up_ground0009	
+20600	52	Wake Up Ground	38	wake_up_ground0013	Wake Up Ground|38|wake_up_ground0013	
+20600	52	Wake Up Ground	39	wake_up_ground0014	Wake Up Ground|39|wake_up_ground0014	
+20600	52	Wake Up Ground	40	wake_up_ground0015	Wake Up Ground|40|wake_up_ground0015	
+20600	52	Wake Up Ground	41	wake_up_ground0016	Wake Up Ground|41|wake_up_ground0016	
+20600	52	Wake Up Ground	42	wake_up_ground0017	Wake Up Ground|42|wake_up_ground0017	
+20600	52	Wake Up Ground	43	wake_up_ground0018	Wake Up Ground|43|wake_up_ground0018	
+20600	52	Wake Up Ground	44	wake_up_ground0019	Wake Up Ground|44|wake_up_ground0019	
+20600	52	Wake Up Ground	45	idle_still_020000	Wake Up Ground|45|idle_still_020000	
+20600	53	Focus Get Once	0	focus_v020007	Focus Get Once|0|focus_v020007	
+20600	53	Focus Get Once	1	focus_v020008	Focus Get Once|1|focus_v020008	
+20600	53	Focus Get Once	2	focus_v020009	Focus Get Once|2|focus_v020009	
+20600	53	Focus Get Once	3	focus_v020010	Focus Get Once|3|focus_v020010	
+20600	53	Focus Get Once	4	focus_v020011	Focus Get Once|4|focus_v020011	
+20600	54	Hazard Respawn	0	wake_up_ground0009	Hazard Respawn|0|wake_up_ground0009	
+20600	54	Hazard Respawn	1	wake_up_ground0009	Hazard Respawn|1|wake_up_ground0009	
+20600	54	Hazard Respawn	2	wake_up_ground0009	Hazard Respawn|2|wake_up_ground0009	
+20600	54	Hazard Respawn	3	wake_up_ground0009	Hazard Respawn|3|wake_up_ground0009	
+20600	54	Hazard Respawn	4	wake_up_ground0009	Hazard Respawn|4|wake_up_ground0009	
+20600	54	Hazard Respawn	5	wake_up_ground0009	Hazard Respawn|5|wake_up_ground0009	
+20600	54	Hazard Respawn	6	wake_up_ground0009	Hazard Respawn|6|wake_up_ground0009	
+20600	54	Hazard Respawn	7	wake_up_ground0009	Hazard Respawn|7|wake_up_ground0009	
+20600	54	Hazard Respawn	8	wake_up_ground0009	Hazard Respawn|8|wake_up_ground0009	
+20600	54	Hazard Respawn	9	wake_up_ground0009	Hazard Respawn|9|wake_up_ground0009	
+20600	54	Hazard Respawn	10	wake_up_ground0009	Hazard Respawn|10|wake_up_ground0009	
+20600	54	Hazard Respawn	11	wake_up_ground0009	Hazard Respawn|11|wake_up_ground0009	
+20600	54	Hazard Respawn	12	wake_up_ground0013	Hazard Respawn|12|wake_up_ground0013	
+20600	54	Hazard Respawn	13	wake_up_ground0014	Hazard Respawn|13|wake_up_ground0014	
+20600	54	Hazard Respawn	14	wake_up_ground0015	Hazard Respawn|14|wake_up_ground0015	
+20600	54	Hazard Respawn	15	wake_up_ground0016	Hazard Respawn|15|wake_up_ground0016	
+20600	54	Hazard Respawn	16	wake_up_ground0017	Hazard Respawn|16|wake_up_ground0017	
+20600	54	Hazard Respawn	17	wake_up_ground0018	Hazard Respawn|17|wake_up_ground0018	
+20600	54	Hazard Respawn	18	wake_up_ground0019	Hazard Respawn|18|wake_up_ground0019	
+20600	54	Hazard Respawn	19	idle_still_020000	Hazard Respawn|19|idle_still_020000	
+20600	55	Walk	0	walk0001	Walk|0|walk0001	
+20600	55	Walk	1	walk0002	Walk|1|walk0002	
+20600	55	Walk	2	walk0003	Walk|2|walk0003	
+20600	55	Walk	3	walk0004	Walk|3|walk0004	
+20600	55	Walk	4	walk0005	Walk|4|walk0005	
+20600	55	Walk	5	walk0006	Walk|5|walk0006	
+20600	55	Walk	6	walk0007	Walk|6|walk0007	
+20600	56	Respawn Wake	0	wake0000	Respawn Wake|0|wake0000	
+20600	56	Respawn Wake	1	wake0000	Respawn Wake|1|wake0000	
+20600	56	Respawn Wake	2	wake0000	Respawn Wake|2|wake0000	
+20600	56	Respawn Wake	3	wake0000	Respawn Wake|3|wake0000	
+20600	56	Respawn Wake	4	wake0000	Respawn Wake|4|wake0000	
+20600	56	Respawn Wake	5	wake0000	Respawn Wake|5|wake0000	
+20600	56	Respawn Wake	6	wake0000	Respawn Wake|6|wake0000	
+20600	56	Respawn Wake	7	wake0000	Respawn Wake|7|wake0000	
+20600	56	Respawn Wake	8	wake0000	Respawn Wake|8|wake0000	
+20600	56	Respawn Wake	9	wake0000	Respawn Wake|9|wake0000	
+20600	56	Respawn Wake	10	wake0001	Respawn Wake|10|wake0001	
+20600	56	Respawn Wake	11	wake0002	Respawn Wake|11|wake0002	
+20600	56	Respawn Wake	12	wake0003	Respawn Wake|12|wake0003	
+20600	56	Respawn Wake	13	wake0004	Respawn Wake|13|wake0004	
+20600	57	Sit Fall Asleep	0	wake0001	Sit Fall Asleep|0|wake0001	
+20600	57	Sit Fall Asleep	1	wake0000	Sit Fall Asleep|1|wake0000	
+20600	58	Map Idle	0	idle_map0003	Map Idle|0|idle_map0003	
+20600	58	Map Idle	1	idle_map0004	Map Idle|1|idle_map0004	
+20600	58	Map Idle	2	idle_map0005	Map Idle|2|idle_map0005	
+20600	58	Map Idle	3	idle_map0006	Map Idle|3|idle_map0006	
+20600	58	Map Idle	4	idle_map0007	Map Idle|4|idle_map0007	
+20600	58	Map Idle	5	idle_map0008	Map Idle|5|idle_map0008	
+20600	58	Map Idle	6	idle_map0002	Map Idle|6|idle_map0002	
+20600	59	Map Away	0	idle_map0001	Map Away|0|idle_map0001	
+20600	59	Map Away	1	idle_map0000	Map Away|1|idle_map0000	
+20600	60	Fall	0	fall_01	Fall|0|fall_01	
+20600	60	Fall	1	fall_02	Fall|1|fall_02	
+20600	60	Fall	2	fall_03	Fall|2|fall_03	
+20600	60	Fall	3	fall_04	Fall|3|fall_04	
+20600	60	Fall	4	fall_05	Fall|4|fall_05	
+20600	60	Fall	5	fall_06	Fall|5|fall_06	
+20600	61	TurnToIdle	0	turn001	TurnToIdle|0|turn001	
+20600	61	TurnToIdle	1	turn000	TurnToIdle|1|turn000	
+20600	61	TurnToIdle	2	idle_still_020000	TurnToIdle|2|idle_still_020000	
+20600	61	TurnToIdle	3	idle_still_020001	TurnToIdle|3|idle_still_020001	
+20600	61	TurnToIdle	4	idle_still_020002	TurnToIdle|4|idle_still_020002	
+20600	61	TurnToIdle	5	idle_still_020003	TurnToIdle|5|idle_still_020003	
+20600	61	TurnToIdle	6	idle_still_020004	TurnToIdle|6|idle_still_020004	
+20600	61	TurnToIdle	7	idle_still_020005	TurnToIdle|7|idle_still_020005	
+20600	61	TurnToIdle	8	idle_still_020006	TurnToIdle|8|idle_still_020006	
+20600	61	TurnToIdle	9	idle_still_020007	TurnToIdle|9|idle_still_020007	
+20600	61	TurnToIdle	10	idle_still_020008	TurnToIdle|10|idle_still_020008	
+20600	62	Collect Magical Fall	0	v020027	Collect Magical Fall|0|v020027	
+20600	62	Collect Magical Fall	1	v020028	Collect Magical Fall|1|v020028	
+20600	62	Collect Magical Fall	2	v020029	Collect Magical Fall|2|v020029	
+20600	62	Collect Magical Fall	3	v020030	Collect Magical Fall|3|v020030	
+20600	62	Collect Magical Fall	4	v020031	Collect Magical Fall|4|v020031	
+20600	63	Collect Magical Land	0	v020032	Collect Magical Land|0|v020032	
+20600	63	Collect Magical Land	1	v020033	Collect Magical Land|1|v020033	
+20600	64	LookUpEnd	0	look_up0001	LookUpEnd|0|look_up0001	
+20600	64	LookUpEnd	1	look_up0000	LookUpEnd|1|look_up0000	
+20600	64	LookUpEnd	2	idle_still_020000	LookUpEnd|2|idle_still_020000	
+20600	65	Idle Hurt	0	collect_normal0001	Idle Hurt|0|collect_normal0001	
+20600	65	Idle Hurt	1	collect_normal0002	Idle Hurt|1|collect_normal0002	
+20600	65	Idle Hurt	2	idle_low_health000	Idle Hurt|2|idle_low_health000	
+20600	65	Idle Hurt	3	idle_low_health001	Idle Hurt|3|idle_low_health001	
+20600	65	Idle Hurt	4	idle_low_health002	Idle Hurt|4|idle_low_health002	
+20600	65	Idle Hurt	5	idle_low_health003	Idle Hurt|5|idle_low_health003	
+20600	65	Idle Hurt	6	idle_low_health004	Idle Hurt|6|idle_low_health004	
+20600	65	Idle Hurt	7	idle_low_health005	Idle Hurt|7|idle_low_health005	
+20600	65	Idle Hurt	8	idle_low_health006	Idle Hurt|8|idle_low_health006	
+20600	65	Idle Hurt	9	idle_low_health007	Idle Hurt|9|idle_low_health007	
+20600	65	Idle Hurt	10	idle_low_health008	Idle Hurt|10|idle_low_health008	
+20600	65	Idle Hurt	11	idle_low_health009	Idle Hurt|11|idle_low_health009	
+20600	66	LookDownEnd	0	look_down0001	LookDownEnd|0|look_down0001	
+20600	66	LookDownEnd	1	look_down0000	LookDownEnd|1|look_down0000	
+20600	67	Collect Heart Piece	0	v020006	Collect Heart Piece|0|v020006	
+20600	67	Collect Heart Piece	1	v020007	Collect Heart Piece|1|v020007	
+20600	67	Collect Heart Piece	2	v020008	Collect Heart Piece|2|v020008	
+20600	67	Collect Heart Piece	3	v020009	Collect Heart Piece|3|v020009	
+20600	67	Collect Heart Piece	4	v020010	Collect Heart Piece|4|v020010	
+20600	67	Collect Heart Piece	5	v020011	Collect Heart Piece|5|v020011	
+20600	67	Collect Heart Piece	6	v020012	Collect Heart Piece|6|v020012	
+20600	67	Collect Heart Piece	7	v020013	Collect Heart Piece|7|v020013	
+20600	67	Collect Heart Piece	8	v020014	Collect Heart Piece|8|v020014	
+20600	68	Collect Heart Piece End	0	collect_magical0017	Collect Heart Piece End|0|collect_magical0017	
+20600	68	Collect Heart Piece End	1	collect_magical0007	Collect Heart Piece End|1|collect_magical0007	
+20600	68	Collect Heart Piece End	2	collect_magical0006	Collect Heart Piece End|2|collect_magical0006	
+20600	69	Fireball1 Cast	0	cast_v030005	Fireball1 Cast|0|cast_v030005	
+20600	69	Fireball1 Cast	1	cast_v030006	Fireball1 Cast|1|cast_v030006	
+20600	69	Fireball1 Cast	2	cast_v030007	Fireball1 Cast|2|cast_v030007	
+20600	69	Fireball1 Cast	3	cast_v030008	Fireball1 Cast|3|cast_v030008	
+20600	69	Fireball1 Cast	4	cast_v030009	Fireball1 Cast|4|cast_v030009	
+20600	69	Fireball1 Cast	5	cast_v030013	Fireball1 Cast|5|cast_v030013	
+20600	70	Fireball Antic	0	cast_v030001	Fireball Antic|0|cast_v030001	
+20600	70	Fireball Antic	1	cast_v030003	Fireball Antic|1|cast_v030003	
+20600	70	Fireball Antic	2	cast_v030004	Fireball Antic|2|cast_v030004	
+20600	72	SD Crys Idle	0	superdash_crystal0002		
+20600	73	Scream 2 Get	0	scream_cast_lvl_020001		
+20600	73	Scream 2 Get	1	scream_cast_lvl_020002		
+20600	73	Scream 2 Get	2	scream_cast_lvl_020003		
+20600	73	Scream 2 Get	3	scream_cast_lvl_020004		
+20600	73	Scream 2 Get	4	scream_cast_lvl_020005		
+20600	73	Scream 2 Get	5	scream_cast_lvl_020006		
+20600	73	Scream 2 Get	6	scream_cast_lvl_020007		
+20600	73	Scream 2 Get	7	scream_cast_lvl_020005		
+20600	73	Scream 2 Get	8	scream_cast_lvl_020006		
+20600	73	Scream 2 Get	9	scream_cast_lvl_020007		
+20600	73	Scream 2 Get	10	scream_cast_lvl_020008	Scream 2 Get|10|scream_cast_lvl_020008	
+20600	75	Sit Map Open	0	sit_map_look0026	Sit Map Open|0|sit_map_look0026	
+20600	75	Sit Map Open	1	sit_map_look0027	Sit Map Open|1|sit_map_look0027	
+20600	75	Sit Map Open	2	sit_map_look0028	Sit Map Open|2|sit_map_look0028	
+20600	75	Sit Map Open	3	sit_map_look0029	Sit Map Open|3|sit_map_look0029	
+20600	76	Wake To Sit	0	wake0001	Wake To Sit|0|wake0001	
+20600	76	Wake To Sit	1	wake0002	Wake To Sit|1|wake0002	
+20600	76	Wake To Sit	2	wake0003	Wake To Sit|2|wake0003	
+20600	76	Wake To Sit	3	wake0004	Wake To Sit|3|wake0004	
+20600	76	Wake To Sit	4	wake0004	Wake To Sit|4|wake0004	
+20600	76	Wake To Sit	5	wake0004	Wake To Sit|5|wake0004	
+20600	76	Wake To Sit	6	wake0004	Wake To Sit|6|wake0004	
+20600	76	Wake To Sit	7	wake0004	Wake To Sit|7|wake0004	
+20600	76	Wake To Sit	8	wake0004	Wake To Sit|8|wake0004	
+20600	77	Sit Map Close	0	sit_map_look0029	Sit Map Close|0|sit_map_look0029	
+20600	77	Sit Map Close	1	sit_map_look0028	Sit Map Close|1|sit_map_look0028	
+20600	77	Sit Map Close	2	sit_map_look0027	Sit Map Close|2|sit_map_look0027	
+20600	77	Sit Map Close	3	sit_map_look0026	Sit Map Close|3|sit_map_look0026	
+20600	77	Sit Map Close	4	sit0002	Sit Map Close|4|sit0002	
+20600	78	Dash To Idle	0	dash_v020008	Dash To Idle|0|dash_v020008	
+20600	78	Dash To Idle	1	dash_v020009	Dash To Idle|1|dash_v020009	
+20600	78	Dash To Idle	2	dash_v020010	Dash To Idle|2|dash_v020010	
+20600	78	Dash To Idle	3	dash_v020011	Dash To Idle|3|dash_v020011	
+20600	79	Dash Down	0	dash_down0000		
+20600	79	Dash Down	1	dash_down0001		
+20600	79	Dash Down	2	dash_down0002		
+20600	79	Dash Down	3	dash_down0003		
+20600	79	Dash Down	4	dash_down0004		
+20600	80	Dash Down Land	0	wake_up_ground0007	Dash Down Land|0|wake_up_ground0007	
+20600	80	Dash Down Land	1	collect_normal0021	Dash Down Land|1|collect_normal0021	
+20600	80	Dash Down Land	2	collect_normal0022	Dash Down Land|2|collect_normal0022	
+20600	80	Dash Down Land	3	collect_normal0023	Dash Down Land|3|collect_normal0023	
+20600	81	Dash Effect	0	dash_effect0000		
+20600	81	Dash Effect	1	dash_effect0001		
+20600	81	Dash Effect	2	dash_effect0002		
+20600	81	Dash Effect	3	dash_effect0003		
+20600	81	Dash Effect	4	dash_effect0004		
+20600	81	Dash Effect	5	dash_effect0005		
+20600	81	Dash Effect	6	dash_effect0006		
+20600	81	Dash Effect	7	dash_effect0007		
+20600	82	Lantern Run	0	lantern_run0000	Lantern Run|0|lantern_run0000	
+20600	82	Lantern Run	1	lantern_run0001	Lantern Run|1|lantern_run0001	
+20600	82	Lantern Run	2	lantern_run0002	Lantern Run|2|lantern_run0002	
+20600	82	Lantern Run	3	lantern_run0003	Lantern Run|3|lantern_run0003	
+20600	82	Lantern Run	4	lantern_run0004	Lantern Run|4|lantern_run0004	
+20600	82	Lantern Run	5	lantern_run0005	Lantern Run|5|lantern_run0005	
+20600	82	Lantern Run	6	lantern_run0006	Lantern Run|6|lantern_run0006	
+20600	82	Lantern Run	7	lantern_run0007	Lantern Run|7|lantern_run0007	
+20600	83	Wall Slide	0	wall_slide0000	Wall Slide|0|wall_slide0000	
+20600	83	Wall Slide	1	wall_slide0001	Wall Slide|1|wall_slide0001	
+20600	83	Wall Slide	2	wall_slide0002	Wall Slide|2|wall_slide0002	
+20600	83	Wall Slide	3	wall_slide0003	Wall Slide|3|wall_slide0003	
+20600	84	SD Charge Ground	0	superdash0000	SD Charge Ground|0|superdash0000	
+20600	84	SD Charge Ground	1	superdash0001	SD Charge Ground|1|superdash0001	
+20600	84	SD Charge Ground	2	superdash0002	SD Charge Ground|2|superdash0002	
+20600	84	SD Charge Ground	3	superdash0003	SD Charge Ground|3|superdash0003	
+20600	84	SD Charge Ground	4	superdash0004	SD Charge Ground|4|superdash0004	
+20600	84	SD Charge Ground	5	superdash0005	SD Charge Ground|5|superdash0005	
+20600	84	SD Charge Ground	6	superdash0006	SD Charge Ground|6|superdash0006	
+20600	84	SD Charge Ground	7	superdash0007	SD Charge Ground|7|superdash0007	
+20600	85	SD Dash	0	superdash0011	SD Dash|0|superdash0011	
+20600	85	SD Dash	1	superdash0012	SD Dash|1|superdash0012	
+20600	85	SD Dash	2	superdash0013	SD Dash|2|superdash0013	
+20600	85	SD Dash	3	superdash0014	SD Dash|3|superdash0014	
+20600	86	SD Fx Charge	0	charge_v010000		
+20600	86	SD Fx Charge	1	charge_v010001		
+20600	86	SD Fx Charge	2	charge_v010002		
+20600	86	SD Fx Charge	3	charge_v010003		
+20600	86	SD Fx Charge	4	charge_v010004		
+20600	86	SD Fx Charge	5	charge_v010005		
+20600	86	SD Fx Charge	6	charge_v010006		
+20600	86	SD Fx Charge	7	charge_v010007		
+20600	86	SD Fx Charge	8	charge_v010008		
+20600	86	SD Fx Charge	9	charge_v010009		
+20600	86	SD Fx Charge	10	charge_v010010		
+20600	86	SD Fx Charge	11	charge_v010011		
+20600	86	SD Fx Charge	12	charge_v010012		
+20600	86	SD Fx Charge	13	charge_v010013		
+20600	86	SD Fx Charge	14	charge_v010014		
+20600	86	SD Fx Charge	15	charge_v010015		
+20600	87	SD Charge Ground End	0	superdash0003	SD Charge Ground End|0|superdash0003	
+20600	87	SD Charge Ground End	1	superdash0002	SD Charge Ground End|1|superdash0002	
+20600	87	SD Charge Ground End	2	superdash0001	SD Charge Ground End|2|superdash0001	
+20600	87	SD Charge Ground End	3	superdash0000	SD Charge Ground End|3|superdash0000	
+20600	88	SD Fx Bling	0	bling0000		
+20600	88	SD Fx Bling	1	bling0001		
+20600	88	SD Fx Bling	2	bling0002		
+20600	88	SD Fx Bling	3	bling0003		
+20600	88	SD Fx Bling	4	bling0004		
+20600	88	SD Fx Bling	5	bling0005		
+20600	88	SD Fx Bling	6	bling0006		
+20600	88	SD Fx Bling	7	bling0007		
+20600	88	SD Fx Bling	8	bling0008		
+20600	89	SD Fx Burst	0	dash_burst0000		
+20600	89	SD Fx Burst	1	dash_burst0001		
+20600	89	SD Fx Burst	2	dash_burst0002		
+20600	89	SD Fx Burst	3	dash_burst0003		
+20600	89	SD Fx Burst	4	dash_burst0004		
+20600	89	SD Fx Burst	5	dash_burst0005		
+20600	90	SD Hit Wall	0	wall_slide0000	SD Hit Wall|0|wall_slide0000	
+20600	91	Quake Antic	0	quake0000	Quake Antic|0|quake0000	
+20600	91	Quake Antic	1	quake0001	Quake Antic|1|quake0001	
+20600	91	Quake Antic	2	quake0003	Quake Antic|2|quake0003	
+20600	91	Quake Antic	3	quake0005	Quake Antic|3|quake0005	
+20600	91	Quake Antic	4	quake0006	Quake Antic|4|quake0006	
+20600	92	Quake Fall	0	quake0008	Quake Fall|0|quake0008	
+20600	92	Quake Fall	1	quake0009	Quake Fall|1|quake0009	
+20600	92	Quake Fall	2	quake0010	Quake Fall|2|quake0010	
+20600	93	Quake Land	0	quake0011	Quake Land|0|quake0011	
+20600	93	Quake Land	1	quake0012	Quake Land|1|quake0012	
+20600	93	Quake Land	2	quake0012	Quake Land|2|quake0012	
+20600	93	Quake Land	3	quake0012	Quake Land|3|quake0012	
+20600	93	Quake Land	4	quake0012	Quake Land|4|quake0012	
+20600	93	Quake Land	5	quake0012	Quake Land|5|quake0012	
+20600	93	Quake Land	6	quake0012	Quake Land|6|quake0012	
+20600	93	Quake Land	7	quake0013	Quake Land|7|quake0013	
+20600	93	Quake Land	8	quake0014	Quake Land|8|quake0014	
+20600	94	Map Walk	0	walk_map0002	Map Walk|0|walk_map0002	
+20600	94	Map Walk	1	walk_map0003	Map Walk|1|walk_map0003	
+20600	94	Map Walk	2	walk_map0004	Map Walk|2|walk_map0004	
+20600	94	Map Walk	3	walk_map0005	Map Walk|3|walk_map0005	
+20600	94	Map Walk	4	walk_map0006	Map Walk|4|walk_map0006	
+20600	94	Map Walk	5	walk_map0007	Map Walk|5|walk_map0007	
+20600	94	Map Walk	6	walk_map0008	Map Walk|6|walk_map0008	
+20600	94	Map Walk	7	walk_map0009	Map Walk|7|walk_map0009	
+20600	95	SD Air Brake	0	air_break0000	SD Air Brake|0|air_break0000	
+20600	95	SD Air Brake	1	air_break0001	SD Air Brake|1|air_break0001	
+20600	95	SD Air Brake	2	air_break0002	SD Air Brake|2|air_break0002	
+20600	95	SD Air Brake	3	air_break0003	SD Air Brake|3|air_break0003	
+20600	95	SD Air Brake	4	air_break0004	SD Air Brake|4|air_break0004	
+20600	95	SD Air Brake	5	jump_04	SD Air Brake|5|jump_04	
+20600	95	SD Air Brake	6	jump_05	SD Air Brake|6|jump_05	
+20600	95	SD Air Brake	7	jump_06	SD Air Brake|7|jump_06	
+20600	96	SD Wall Charge	0	wall_charge0000	SD Wall Charge|0|wall_charge0000	
+20600	96	SD Wall Charge	1	wall_charge0001	SD Wall Charge|1|wall_charge0001	
+20600	96	SD Wall Charge	2	wall_charge0002	SD Wall Charge|2|wall_charge0002	
+20600	96	SD Wall Charge	3	wall_charge0003	SD Wall Charge|3|wall_charge0003	
+20600	96	SD Wall Charge	4	wall_charge0004	SD Wall Charge|4|wall_charge0004	
+20600	96	SD Wall Charge	5	wall_charge0005	SD Wall Charge|5|wall_charge0005	
+20600	96	SD Wall Charge	6	wall_charge0007	SD Wall Charge|6|wall_charge0007	
+20600	96	SD Wall Charge	7	wall_charge0008	SD Wall Charge|7|wall_charge0008	
+20600	96	SD Wall Charge	8	wall_charge0009	SD Wall Charge|8|wall_charge0009	
+20600	97	Double Jump	0	double_jump_v020000	Double Jump|0|double_jump_v020000	
+20600	97	Double Jump	1	double_jump_v020001	Double Jump|1|double_jump_v020001	
+20600	97	Double Jump	2	double_jump_v020002	Double Jump|2|double_jump_v020002	
+20600	97	Double Jump	3	double_jump_v020003	Double Jump|3|double_jump_v020003	
+20600	97	Double Jump	4	double_jump_v020004	Double Jump|4|double_jump_v020004	
+20600	97	Double Jump	5	double_jump_v020005	Double Jump|5|double_jump_v020005	
+20600	97	Double Jump	6	double_jump_v020006	Double Jump|6|double_jump_v020006	
+20600	97	Double Jump	7	double_jump_v020007	Double Jump|7|double_jump_v020007	
+20600	99	Double Jump Wings 2	0	double_jump_wings0000		
+20600	99	Double Jump Wings 2	1	double_jump_wings0001		
+20600	99	Double Jump Wings 2	2	double_jump_wings0002		
+20600	99	Double Jump Wings 2	3	double_jump_wings0003		
+20600	99	Double Jump Wings 2	4	double_jump_wings0004		
+20600	99	Double Jump Wings 2	5	double_jump_wings0005		
+20600	100	Fireball2 Cast	0	cast_level_020000	Fireball2 Cast|0|cast_level_020000	
+20600	100	Fireball2 Cast	1	cast_level_020001		
+20600	100	Fireball2 Cast	2	cast_level_020002		
+20600	100	Fireball2 Cast	3	cast_level_020003		
+20600	100	Fireball2 Cast	4	cast_level_020004		
+20600	100	Fireball2 Cast	5	cast_level_020008	Fireball2 Cast|5|cast_level_020008	
+20600	101	Map Open	0	idle_map0000	Map Open|0|idle_map0000	
+20600	101	Map Open	1	idle_map0001	Map Open|1|idle_map0001	
+20600	101	Map Open	2	idle_map0002	Map Open|2|idle_map0002	
+20600	102	NA Big Slash	0	charge_slash0000	NA Big Slash|0|charge_slash0000	
+20600	102	NA Big Slash	1	charge_slash0001	NA Big Slash|1|charge_slash0001	
+20600	102	NA Big Slash	2	charge_slash0002	NA Big Slash|2|charge_slash0002	
+20600	102	NA Big Slash	3	charge_slash0003	NA Big Slash|3|charge_slash0003	
+20600	102	NA Big Slash	4	charge_slash0004	NA Big Slash|4|charge_slash0004	
+20600	102	NA Big Slash	5	charge_slash0005	NA Big Slash|5|charge_slash0005	
+20600	102	NA Big Slash	6	charge_slash0006	NA Big Slash|6|charge_slash0006	
+20600	102	NA Big Slash	7	charge_slash0007	NA Big Slash|7|charge_slash0007	
+20600	103	NA Big Slash Effect	0	charge_slash_effect0000		
+20600	103	NA Big Slash Effect	1	charge_slash_effect0000		
+20600	103	NA Big Slash Effect	2	charge_slash_effect0000		
+20600	103	NA Big Slash Effect	3	charge_slash_effect0000		
+20600	103	NA Big Slash Effect	4	charge_slash_effect0000		
+20600	103	NA Big Slash Effect	5	charge_slash_effect0000		
+20600	103	NA Big Slash Effect	6	charge_slash_effect0001		
+20600	103	NA Big Slash Effect	7	charge_slash_effect0001		
+20600	103	NA Big Slash Effect	8	charge_slash_effect0002		
+20600	103	NA Big Slash Effect	9	charge_slash_effect0002		
+20600	103	NA Big Slash Effect	10	charge_slash_effect0003		
+20600	103	NA Big Slash Effect	11	charge_slash_effect0003		
+20600	103	NA Big Slash Effect	12	charge_slash_effect0004		
+20600	103	NA Big Slash Effect	13	charge_slash_effect0004		
+20600	103	NA Big Slash Effect	14	charge_slash_effect0006		
+20600	103	NA Big Slash Effect	15	charge_slash_effect0007		
+20600	104	TurnToBG	0	into_door0000	TurnToBG|0|into_door0000	
+20600	104	TurnToBG	1	into_door0001	TurnToBG|1|into_door0001	
+20600	104	TurnToBG	2	into_door0004	TurnToBG|2|into_door0004	
+20600	105	NA Charged Effect	0	nail_charge_effect0000		
+20600	105	NA Charged Effect	1	nail_charge_effect0001		
+20600	105	NA Charged Effect	2	nail_charge_effect0002		
+20600	105	NA Charged Effect	3	nail_charge_effect0003		
+20600	105	NA Charged Effect	4	nail_charge_effect0004		
+20600	105	NA Charged Effect	5	nail_charge_effect0005		
+20600	105	NA Charged Effect	6	nail_charge_effect0006		
+20600	105	NA Charged Effect	7	nail_charge_effect0007		
+20600	105	NA Charged Effect	8	nail_charge_effect0008		
+20600	105	NA Charged Effect	9	nail_charge_effect0009		
+20600	107	NA Cyclone	0	cyclone_slash0003	NA Cyclone|0|cyclone_slash0003	
+20600	107	NA Cyclone	1	cyclone_slash0004	NA Cyclone|1|cyclone_slash0004	
+20600	107	NA Cyclone	2	cyclone_slash0005	NA Cyclone|2|cyclone_slash0005	
+20600	107	NA Cyclone	3	cyclone_slash0006	NA Cyclone|3|cyclone_slash0006	
+20600	107	NA Cyclone	4	cyclone_slash0007	NA Cyclone|4|cyclone_slash0007	
+20600	108	NA Cyclone End	0	cyclone_slash0008	NA Cyclone End|0|cyclone_slash0008	
+20600	108	NA Cyclone End	1	cyclone_slash0009	NA Cyclone End|1|cyclone_slash0009	
+20600	108	NA Cyclone End	2	cyclone_slash0010	NA Cyclone End|2|cyclone_slash0010	
+20600	109	NA Cyclone Start	0	cyclone_slash0000	NA Cyclone Start|0|cyclone_slash0000	
+20600	109	NA Cyclone Start	1	cyclone_slash0001	NA Cyclone Start|1|cyclone_slash0001	
+20600	109	NA Cyclone Start	2	cyclone_slash0002	NA Cyclone Start|2|cyclone_slash0002	
+20600	110	Quake Fall 2	0	quake_cast_level_02_shadow0001		
+20600	110	Quake Fall 2	1	quake_cast_level_02_shadow0002		
+20600	110	Quake Fall 2	2	quake_cast_level_02_shadow0003		
+20600	111	Quake Land 2	0	quake_cast_level_02_shadow0005		
+20600	111	Quake Land 2	1	quake_cast_level_02_shadow0006		
+20600	111	Quake Land 2	2	quake_cast_level_02_shadow0007		
+20600	111	Quake Land 2	3	quake_cast_level_02_shadow0008		
+20600	111	Quake Land 2	4	quake_cast_level_02_shadow0009		
+20600	111	Quake Land 2	5	quake_cast_level_02_shadow0010		
+20600	111	Quake Land 2	6	quake_cast_level_02_shadow0011		
+20600	111	Quake Land 2	7	quake_cast_level_02_shadow0012		
+20600	111	Quake Land 2	8	quake_cast_level_02_shadow0013		
+20600	111	Quake Land 2	9	quake_cast_level_02_shadow0014		
+20600	111	Quake Land 2	10	quake_cast_level_02_shadow0015		
+20600	111	Quake Land 2	11	quake_cast_level_02_shadow0016		
+20600	111	Quake Land 2	12	quake_cast_level_02_shadow0017	Quake Land 2|12|quake_cast_level_02_shadow0017	
+20600	111	Quake Land 2	13	quake_cast_level_02_shadow0018	Quake Land 2|13|quake_cast_level_02_shadow0018	
+20600	112	Scream	0	cast0005	Scream|0|cast0005	
+20600	112	Scream	1	cast0006	Scream|1|cast0006	
+20600	112	Scream	2	cast0007	Scream|2|cast0007	
+20600	112	Scream	3	cast0008	Scream|3|cast0008	
+20600	112	Scream	4	cast0009	Scream|4|cast0009	
+20600	112	Scream	5	cast0010	Scream|5|cast0010	
+20600	112	Scream	6	cast0011	Scream|6|cast0011	
+20600	113	Scream End 2	0	scream_cast_lvl_020008	Scream End 2|0|scream_cast_lvl_020008	
+20600	114	Scream End	0	cast0012	Scream End|0|cast0012	
+20600	115	Scream Start	0	cast0001	Scream Start|0|cast0001	
+20600	115	Scream Start	1	cast0003	Scream Start|1|cast0003	
+20600	116	Scream 2	0	scream_cast_lvl_020001		
+20600	116	Scream 2	1	scream_cast_lvl_020002		
+20600	116	Scream 2	2	scream_cast_lvl_020003		
+20600	116	Scream 2	3	scream_cast_lvl_020004		
+20600	116	Scream 2	4	scream_cast_lvl_020005		
+20600	116	Scream 2	5	scream_cast_lvl_020006		
+20600	116	Scream 2	6	scream_cast_lvl_020007		
+20600	117	SD Break	0	superdash_break_effect0000		
+20600	117	SD Break	1	superdash_break_effect0001		
+20600	117	SD Break	2	superdash_break_effect0002		
+20600	117	SD Break	3	superdash_break_effect0003		
+20600	117	SD Break	4	superdash_break_effect0004		
+20600	118	SD Trail	0	superdash_effect0000_appear		
+20600	118	SD Trail	1	superdash_effect0001_appear		
+20600	118	SD Trail	2	superdash_effect0002_appear		
+20600	118	SD Trail	3	superdash_effect0003		
+20600	118	SD Trail	4	superdash_effect0004		
+20600	118	SD Trail	5	superdash_effect0005		
+20600	118	SD Trail	6	superdash_effect0006		
+20600	119	SD Trail End	0	superdash_effect0007_disipate		
+20600	119	SD Trail End	1	superdash_effect0008_disipate		
+20600	119	SD Trail End	2	superdash_effect0009_disipate		
+20600	119	SD Trail End	3	bling0008		
+20600	120	Shadow Dash	0	shadow_dash0001		
+20600	120	Shadow Dash	1	shadow_dash0002		
+20600	120	Shadow Dash	2	shadow_dash0003		
+20600	120	Shadow Dash	3	shadow_dash0004		
+20600	120	Shadow Dash	4	shadow_dash0005		
+20600	120	Shadow Dash	5	shadow_dash0006		
+20600	120	Shadow Dash	6	shadow_dash0007		
+20600	120	Shadow Dash	7	shadow_dash0007		
+20600	120	Shadow Dash	8	shadow_dash0007		
+20600	120	Shadow Dash	9	shadow_dash0007		
+20600	120	Shadow Dash	10	shadow_dash0007		
+20600	121	Shadow Dash Burst	0	shadow_dash_trail0000		
+20600	121	Shadow Dash Burst	1	shadow_dash_trail0001		
+20600	121	Shadow Dash Burst	2	shadow_dash_trail0002		
+20600	121	Shadow Dash Burst	3	shadow_dash_trail0003		
+20600	121	Shadow Dash Burst	4	shadow_dash_trail0004		
+20600	121	Shadow Dash Burst	5	shadow_dash_trail0005		
+20600	121	Shadow Dash Burst	6	shadow_dash_trail0006		
+20600	121	Shadow Dash Burst	7	shadow_dash_trail0007		
+20600	121	Shadow Dash Burst	8	shadow_dash_trail0008		
+20600	121	Shadow Dash Burst	9	shadow_dash_trail0009		
+20600	121	Shadow Dash Burst	10	shadow_dash_trail0010		
+20600	121	Shadow Dash Burst	11	shadow_dash_trail0011		
+20600	121	Shadow Dash Burst	12	shadow_dash_trail0012		
+20600	122	Shadow Dash Down	0	shadow_dash_down0000		
+20600	122	Shadow Dash Down	1	shadow_dash_down0001		
+20600	122	Shadow Dash Down	2	shadow_dash_down0002		
+20600	122	Shadow Dash Down	3	shadow_dash_down0003		
+20600	122	Shadow Dash Down	4	shadow_dash_down0004		
+20600	122	Shadow Dash Down	5	shadow_dash_down0005		
+20600	122	Shadow Dash Down	6	shadow_dash_down0006	Shadow Dash Down|6|shadow_dash_down0006	
+20600	122	Shadow Dash Down	7	shadow_dash_down0006	Shadow Dash Down|7|shadow_dash_down0006	
+20600	122	Shadow Dash Down	8	shadow_dash_down0006	Shadow Dash Down|8|shadow_dash_down0006	
+20600	122	Shadow Dash Down	9	shadow_dash_down0006	Shadow Dash Down|9|shadow_dash_down0006	
+20600	122	Shadow Dash Down	10	shadow_dash_down0006	Shadow Dash Down|10|shadow_dash_down0006	
+20600	123	Shadow Recharge	0	shadow_recharge0000		
+20600	123	Shadow Recharge	1	shadow_recharge0001		
+20600	123	Shadow Recharge	2	shadow_recharge0002		
+20600	123	Shadow Recharge	3	shadow_recharge0003		
+20600	123	Shadow Recharge	4	shadow_recharge0004		
+20600	123	Shadow Recharge	5	shadow_recharge0005		
+20600	123	Shadow Recharge	6	shadow_recharge0006		
+20600	123	Shadow Recharge	7	shadow_recharge0007		
+20600	123	Shadow Recharge	8	shadow_recharge0008		
+20600	123	Shadow Recharge	9	shadow_recharge0009		
+20600	123	Shadow Recharge	10	shadow_recharge0010		
+20600	123	Shadow Recharge	11	shadow_recharge0011		
+20600	123	Shadow Recharge	12	shadow_recharge0012		
+20600	123	Shadow Recharge	13	shadow_recharge0013		
+20600	123	Shadow Recharge	14	shadow_recharge0014		
+20600	123	Shadow Recharge	15	shadow_recharge0015		
+20600	123	Shadow Recharge	16	shadow_recharge0016		
+20600	123	Shadow Recharge	17	shadow_recharge0017		
+20600	123	Shadow Recharge	18	shadow_recharge0018		
+20600	123	Shadow Recharge	19	shadow_recharge0019		
+20600	123	Shadow Recharge	20	shadow_recharge0020		
+20600	124	Wall Slash	0	wall_slash0001	Wall Slash|0|wall_slash0001	
+20600	124	Wall Slash	1	wall_slash0002	Wall Slash|1|wall_slash0002	
+20600	124	Wall Slash	2	wall_slash0003	Wall Slash|2|wall_slash0003	
+20600	124	Wall Slash	3	wall_slash0004	Wall Slash|3|wall_slash0004	
+20600	124	Wall Slash	4	wall_slash0004	Wall Slash|4|wall_slash0004	
+20600	124	Wall Slash	5	wall_slash0005	Wall Slash|5|wall_slash0005	
+20600	124	Wall Slash	6	wall_slash0005	Wall Slash|6|wall_slash0005	
+20600	125	DG Set Charge	0	Knight_Dream_Gate_Create0000	DG Set Charge|0|Knight_Dream_Gate_Create0000	
+20600	125	DG Set Charge	1	Knight_Dream_Gate_Create0001	DG Set Charge|1|Knight_Dream_Gate_Create0001	
+20600	125	DG Set Charge	2	Knight_Dream_Gate_Create0002	DG Set Charge|2|Knight_Dream_Gate_Create0002	
+20600	125	DG Set Charge	3	Knight_Dream_Gate_Create0003	DG Set Charge|3|Knight_Dream_Gate_Create0003	
+20600	125	DG Set Charge	4	Knight_Dream_Gate_Create0004	DG Set Charge|4|Knight_Dream_Gate_Create0004	
+20600	125	DG Set Charge	5	Knight_Dream_Gate_Create0005	DG Set Charge|5|Knight_Dream_Gate_Create0005	
+20600	125	DG Set Charge	6	Knight_Dream_Gate_Create0005_b	DG Set Charge|6|Knight_Dream_Gate_Create0005_b	
+20600	125	DG Set Charge	7	Knight_Dream_Gate_Create0005_c	DG Set Charge|7|Knight_Dream_Gate_Create0005_c	
+20600	126	Cyclone Effect	0	cyclone_slash_effect0003		
+20600	126	Cyclone Effect	1	cyclone_slash_effect0004		
+20600	126	Cyclone Effect	2	cyclone_slash_effect0005		
+20600	126	Cyclone Effect	3	cyclone_slash_effect0006		
+20600	126	Cyclone Effect	4	cyclone_slash_effect0007		
+20600	127	Cyclone Effect End	0	cyclone_slash_effect0008		
+20600	128	Surface Swim	0	water_surface_swim0000	Surface Swim|0|water_surface_swim0000	
+20600	128	Surface Swim	1	water_surface_swim0001	Surface Swim|1|water_surface_swim0001	
+20600	128	Surface Swim	2	water_surface_swim0002	Surface Swim|2|water_surface_swim0002	
+20600	128	Surface Swim	3	water_surface_swim0003	Surface Swim|3|water_surface_swim0003	
+20600	128	Surface Swim	4	water_surface_swim0004	Surface Swim|4|water_surface_swim0004	
+20600	129	Surface Idle	0	water_enter_to_idle0006	Surface Idle|0|water_enter_to_idle0006	
+20600	129	Surface Idle	1	water_surface_idle0000	Surface Idle|1|water_surface_idle0000	
+20600	129	Surface Idle	2	water_surface_idle0001	Surface Idle|2|water_surface_idle0001	
+20600	129	Surface Idle	3	water_surface_idle0002	Surface Idle|3|water_surface_idle0002	
+20600	129	Surface Idle	4	water_surface_idle0003	Surface Idle|4|water_surface_idle0003	
+20600	129	Surface Idle	5	water_surface_idle0004	Surface Idle|5|water_surface_idle0004	
+20600	129	Surface Idle	6	water_surface_idle0005	Surface Idle|6|water_surface_idle0005	
+20600	130	Surface In	0	water_enter_to_idle0000	Surface In|0|water_enter_to_idle0000	
+20600	130	Surface In	1	water_enter_to_idle0001	Surface In|1|water_enter_to_idle0001	
+20600	130	Surface In	2	water_enter_to_idle0002	Surface In|2|water_enter_to_idle0002	
+20600	130	Surface In	3	water_enter_to_idle0003	Surface In|3|water_enter_to_idle0003	
+20600	130	Surface In	4	water_enter_to_idle0004	Surface In|4|water_enter_to_idle0004	
+20600	130	Surface In	5	water_enter_to_idle0005	Surface In|5|water_enter_to_idle0005	
+20600	130	Surface In	6	water_enter_to_idle0006	Surface In|6|water_enter_to_idle0006	
+20600	131	DG Set End	0	Knight_Dream_Gate_Create0006	DG Set End|0|Knight_Dream_Gate_Create0006	
+20600	131	DG Set End	1	Knight_Dream_Gate_Create0007	DG Set End|1|Knight_Dream_Gate_Create0007	
+20600	132	Walljump	0	wall_jump0000	Walljump|0|wall_jump0000	
+20600	132	Walljump	1	wall_jump0001	Walljump|1|wall_jump0001	
+20600	132	Walljump	2	wall_jump0002	Walljump|2|wall_jump0002	
+20600	132	Walljump	3	jump_04	Walljump|3|jump_04	
+20600	132	Walljump	4	jump_04	Walljump|4|jump_04	
+20600	132	Walljump	5	jump_05	Walljump|5|jump_05	
+20600	132	Walljump	6	jump_05	Walljump|6|jump_05	
+20600	132	Walljump	7	jump_06	Walljump|7|jump_06	
+20600	132	Walljump	8	jump_06	Walljump|8|jump_06	
+20600	133	Walljump Puff	0	wall_puff0000		
+20600	133	Walljump Puff	1	wall_puff0001		
+20600	133	Walljump Puff	2	wall_puff0002		
+20600	133	Walljump Puff	3	wall_puff0003		
+20600	133	Walljump Puff	4	wall_puff0004		
+20600	133	Walljump Puff	5	wall_puff0005		
+20600	134	LookUpToIdle	0	look_up0000	LookUpToIdle|0|look_up0000	
+20600	134	LookUpToIdle	1	idle_still_020000	LookUpToIdle|1|idle_still_020000	
+20600	134	LookUpToIdle	2	idle_still_020001	LookUpToIdle|2|idle_still_020001	
+20600	134	LookUpToIdle	3	idle_still_020002	LookUpToIdle|3|idle_still_020002	
+20600	134	LookUpToIdle	4	idle_still_020003	LookUpToIdle|4|idle_still_020003	
+20600	134	LookUpToIdle	5	idle_still_020004	LookUpToIdle|5|idle_still_020004	
+20600	134	LookUpToIdle	6	idle_still_020005	LookUpToIdle|6|idle_still_020005	
+20600	134	LookUpToIdle	7	idle_still_020006	LookUpToIdle|7|idle_still_020006	
+20600	134	LookUpToIdle	8	idle_still_020007	LookUpToIdle|8|idle_still_020007	
+20600	134	LookUpToIdle	9	idle_still_020008	LookUpToIdle|9|idle_still_020008	
+20600	135	ToProne	0	collect_normal0003	ToProne|0|collect_normal0003	
+20600	135	ToProne	1	collect_normal0004	ToProne|1|collect_normal0004	
+20600	135	ToProne	2	collect_normal0005	ToProne|2|collect_normal0005	
+20600	135	ToProne	3	collect_normal0006	ToProne|3|collect_normal0006	
+20600	135	ToProne	4	collect_normal0007	ToProne|4|collect_normal0007	
+20600	136	GetUpToIdle	0	collect_normal0021	GetUpToIdle|0|collect_normal0021	
+20600	136	GetUpToIdle	1	collect_normal0022	GetUpToIdle|1|collect_normal0022	
+20600	136	GetUpToIdle	2	collect_normal0023	GetUpToIdle|2|collect_normal0023	
+20600	136	GetUpToIdle	3	collect_normal0024	GetUpToIdle|3|collect_normal0024	
+20600	136	GetUpToIdle	4	collect_normal0025	GetUpToIdle|4|collect_normal0025	
+20600	136	GetUpToIdle	5	idle_still_020000	GetUpToIdle|5|idle_still_020000	
+20600	136	GetUpToIdle	6	idle_still_020001	GetUpToIdle|6|idle_still_020001	
+20600	136	GetUpToIdle	7	idle_still_020002	GetUpToIdle|7|idle_still_020002	
+20600	136	GetUpToIdle	8	idle_still_020003	GetUpToIdle|8|idle_still_020003	
+20600	136	GetUpToIdle	9	idle_still_020004	GetUpToIdle|9|idle_still_020004	
+20600	136	GetUpToIdle	10	idle_still_020005	GetUpToIdle|10|idle_still_020005	
+20600	136	GetUpToIdle	11	idle_still_020006	GetUpToIdle|11|idle_still_020006	
+20600	136	GetUpToIdle	12	idle_still_020007	GetUpToIdle|12|idle_still_020007	
+20600	136	GetUpToIdle	13	idle_still_020008	GetUpToIdle|13|idle_still_020008	
+20600	137	Challenge Start	0	knight_challenge0000	Challenge Start|0|knight_challenge0000	
+20600	137	Challenge Start	1	knight_challenge0001	Challenge Start|1|knight_challenge0001	
+20600	137	Challenge Start	2	knight_challenge0001	Challenge Start|2|knight_challenge0001	
+20600	137	Challenge Start	3	knight_challenge0001	Challenge Start|3|knight_challenge0001	
+20600	137	Challenge Start	4	knight_challenge0001	Challenge Start|4|knight_challenge0001	
+20600	137	Challenge Start	5	knight_challenge0005	Challenge Start|5|knight_challenge0005	
+20600	137	Challenge Start	6	knight_challenge0006	Challenge Start|6|knight_challenge0006	
+20600	137	Challenge Start	7	knight_challenge0007	Challenge Start|7|knight_challenge0007	
+20600	137	Challenge Start	8	knight_challenge0008	Challenge Start|8|knight_challenge0008	
+20600	137	Challenge Start	9	knight_challenge0009	Challenge Start|9|knight_challenge0009	
+20600	137	Challenge Start	10	knight_challenge0010	Challenge Start|10|knight_challenge0010	
+20600	137	Challenge Start	11	knight_challenge0011	Challenge Start|11|knight_challenge0011	
+20600	138	Collect Magical 3b	0	v020018	Collect Magical 3b|0|v020018	
+20600	138	Collect Magical 3b	1	v020019	Collect Magical 3b|1|v020019	
+20600	138	Collect Magical 3b	2	v020010	Collect Magical 3b|2|v020010	
+20600	138	Collect Magical 3b	3	v020011	Collect Magical 3b|3|v020011	
+20600	138	Collect Magical 3b	4	v020012	Collect Magical 3b|4|v020012	
+20600	138	Collect Magical 3b	5	v020017	Collect Magical 3b|5|v020017	
+20600	139	Challenge End	0	knight_challenge0016	Challenge End|0|knight_challenge0016	
+20600	139	Challenge End	1	knight_challenge0017	Challenge End|1|knight_challenge0017	
+20600	140	Collect SD 1	0	collect_superdash0000	Collect SD 1|0|collect_superdash0000	
+20600	140	Collect SD 1	1	collect_superdash0001	Collect SD 1|1|collect_superdash0001	
+20600	140	Collect SD 1	2	collect_superdash0002	Collect SD 1|2|collect_superdash0002	
+20600	140	Collect SD 1	3	collect_superdash0003	Collect SD 1|3|collect_superdash0003	
+20600	141	Collect SD 2	0	collect_superdash0004	Collect SD 2|0|collect_superdash0004	
+20600	141	Collect SD 2	1	collect_superdash0005	Collect SD 2|1|collect_superdash0005	
+20600	141	Collect SD 2	2	air_break0000	Collect SD 2|2|air_break0000	
+20600	141	Collect SD 2	3	air_break0001	Collect SD 2|3|air_break0001	
+20600	141	Collect SD 2	4	air_break0002	Collect SD 2|4|air_break0002	
+20600	141	Collect SD 2	5	air_break0003	Collect SD 2|5|air_break0003	
+20600	141	Collect SD 2	6	air_break0004	Collect SD 2|6|air_break0004	
+20600	142	Collect SD 3	0	collect_superdash0006	Collect SD 3|0|collect_superdash0006	
+20600	143	Collect SD 4	0	collect_normal0004	Collect SD 4|0|collect_normal0004	
+20600	143	Collect SD 4	1	collect_normal0005	Collect SD 4|1|collect_normal0005	
+20600	143	Collect SD 4	2	collect_normal0006	Collect SD 4|2|collect_normal0006	
+20600	143	Collect SD 4	3	collect_normal0007	Collect SD 4|3|collect_normal0007	
+20600	143	Collect SD 4	4	collect_normal0007	Collect SD 4|4|collect_normal0007	
+20600	143	Collect SD 4	5	collect_normal0007	Collect SD 4|5|collect_normal0007	
+20600	143	Collect SD 4	6	collect_normal0007	Collect SD 4|6|collect_normal0007	
+20600	143	Collect SD 4	7	collect_normal0007	Collect SD 4|7|collect_normal0007	
+20600	143	Collect SD 4	8	collect_normal0007	Collect SD 4|8|collect_normal0007	
+20600	143	Collect SD 4	9	collect_normal0007	Collect SD 4|9|collect_normal0007	
+20600	143	Collect SD 4	10	collect_normal0007	Collect SD 4|10|collect_normal0007	
+20600	143	Collect SD 4	11	collect_normal0007	Collect SD 4|11|collect_normal0007	
+20600	143	Collect SD 4	12	collect_normal0007	Collect SD 4|12|collect_normal0007	
+20600	143	Collect SD 4	13	collect_normal0007	Collect SD 4|13|collect_normal0007	
+20600	143	Collect SD 4	14	collect_normal0007	Collect SD 4|14|collect_normal0007	
+20600	143	Collect SD 4	15	collect_normal0007	Collect SD 4|15|collect_normal0007	
+20600	143	Collect SD 4	16	collect_normal0007	Collect SD 4|16|collect_normal0007	
+20600	143	Collect SD 4	17	collect_normal0007	Collect SD 4|17|collect_normal0007	
+20600	143	Collect SD 4	18	collect_normal0007	Collect SD 4|18|collect_normal0007	
+20600	143	Collect SD 4	19	collect_normal0007	Collect SD 4|19|collect_normal0007	
+20600	143	Collect SD 4	20	collect_normal0007	Collect SD 4|20|collect_normal0007	
+20600	143	Collect SD 4	21	collect_normal0011	Collect SD 4|21|collect_normal0011	
+20600	143	Collect SD 4	22	collect_normal0012	Collect SD 4|22|collect_normal0012	
+20600	143	Collect SD 4	23	collect_normal0013	Collect SD 4|23|collect_normal0013	
+20600	143	Collect SD 4	24	collect_normal0007	Collect SD 4|24|collect_normal0007	
+20600	144	Thorn Attack	0	thorn_counter0000		
+20600	144	Thorn Attack	1	thorn_counter0001		
+20600	144	Thorn Attack	2	thorn_counter0002		
+20600	144	Thorn Attack	3	thorn_counter0002		
+20600	144	Thorn Attack	4	thorn_counter0003		
+20600	144	Thorn Attack	5	thorn_counter0004		
+20600	146	DN Slash Antic	0	nail_slash0011	DN Slash Antic|0|nail_slash0011	
+20600	146	DN Slash Antic	1	nail_slash0012	DN Slash Antic|1|nail_slash0012	
+20600	146	DN Slash Antic	2	nail_slash0013	DN Slash Antic|2|nail_slash0013	
+20600	146	DN Slash Antic	3	nail_slash0014	DN Slash Antic|3|nail_slash0014	
+20600	146	DN Slash Antic	4	nail_slash0015	DN Slash Antic|4|nail_slash0015	
+20600	147	DN Slash	0	nail_slash0016	DN Slash|0|nail_slash0016	
+20600	147	DN Slash	1	nail_slash0017	DN Slash|1|nail_slash0017	
+20600	147	DN Slash	2	nail_slash0018	DN Slash|2|nail_slash0018	
+20600	147	DN Slash	3	nail_slash0019	DN Slash|3|nail_slash0019	
+20600	147	DN Slash	4	nail_slash0020	DN Slash|4|nail_slash0020	
+20600	147	DN Slash	5	nail_slash0021	DN Slash|5|nail_slash0021	
+20600	147	DN Slash	6	nail_slash0022	DN Slash|6|nail_slash0022	
+20600	147	DN Slash	7	nail_slash0023	DN Slash|7|nail_slash0023	
+20600	147	DN Slash	8	nail_slash0024	DN Slash|8|nail_slash0024	
+20600	147	DN Slash	9	nail_slash0025	DN Slash|9|nail_slash0025	
+20600	148	Collect Shadow	0	collect_shadow_dash025		
+20600	148	Collect Shadow	1	collect_shadow_dash026		
+20600	148	Collect Shadow	2	collect_shadow_dash027		
+20600	148	Collect Shadow	3	collect_shadow_dash028		
+20600	148	Collect Shadow	4	collect_shadow_dash029		
+20600	148	Collect Shadow	5	collect_shadow_dash030		
+20600	148	Collect Shadow	6	collect_normal0005	Collect Shadow|6|collect_normal0005	
+20600	148	Collect Shadow	7	collect_normal0006	Collect Shadow|7|collect_normal0006	
+20600	148	Collect Shadow	8	collect_normal0007	Collect Shadow|8|collect_normal0007	
+20600	149	NA Dash Slash	0	dash_slash0002	NA Dash Slash|0|dash_slash0002	
+20600	149	NA Dash Slash	1	dash_slash0003	NA Dash Slash|1|dash_slash0003	
+20600	149	NA Dash Slash	2	dash_slash0004	NA Dash Slash|2|dash_slash0004	
+20600	149	NA Dash Slash	3	dash_slash0005	NA Dash Slash|3|dash_slash0005	
+20600	149	NA Dash Slash	4	dash_slash0006	NA Dash Slash|4|dash_slash0006	
+20600	150	NA Dash Slash Effect	0	dash_slash_effect0002		
+20600	150	NA Dash Slash Effect	1	dash_slash_effect0003		
+20600	150	NA Dash Slash Effect	2	dash_slash_effect0004		
+20600	150	NA Dash Slash Effect	3	dash_slash_effect0005		
+20600	150	NA Dash Slash Effect	4	dash_slash_effect0006		
+20600	150	NA Dash Slash Effect	5	dash_slash_effect0007		
+20600	150	NA Dash Slash Effect	6	dash_slash_effect0008		
+20600	151	Slug Idle	0	knight_slug_idle0000	Slug Idle|0|knight_slug_idle0000	
+20600	151	Slug Idle	1	knight_slug_idle0001	Slug Idle|1|knight_slug_idle0001	
+20600	151	Slug Idle	2	knight_slug_idle0002	Slug Idle|2|knight_slug_idle0002	
+20600	151	Slug Idle	3	knight_slug_idle0003	Slug Idle|3|knight_slug_idle0003	
+20600	151	Slug Idle	4	knight_slug_idle0004	Slug Idle|4|knight_slug_idle0004	
+20600	152	UpSlashEffect M	0	up_slash_effect0000_0		
+20600	152	UpSlashEffect M	1	up_slash_effect0002		
+20600	152	UpSlashEffect M	2	mantis_up_slash0000		
+20600	152	UpSlashEffect M	3	mantis_up_slash0000		
+20600	152	UpSlashEffect M	4	mantis_up_slash0001		
+20600	152	UpSlashEffect M	5	mantis_up_slash0001		
+20600	153	DownSlashEffect M	0	down_slash_effect0000		
+20600	153	DownSlashEffect M	1	down_slash_effect0003		
+20600	153	DownSlashEffect M	2	mantis_down_slash0001		
+20600	153	DownSlashEffect M	3	mantis_down_slash0001		
+20600	153	DownSlashEffect M	4	mantis_down_slash0002		
+20600	153	DownSlashEffect M	5	mantis_down_slash0002		
+20600	154	SlashEffect M	0	slashes_effect0000		
+20600	154	SlashEffect M	1	slashes_effect0003		
+20600	154	SlashEffect M	2	mantis_slash_left0001		
+20600	154	SlashEffect M	3	mantis_slash_left0001		
+20600	154	SlashEffect M	4	mantis_slash_left0002		
+20600	154	SlashEffect M	5	mantis_slash_left0002		
+20600	155	Slug Walk Quick	0	knight_slug_walk0000	Slug Walk Quick|0|knight_slug_walk0000	
+20600	155	Slug Walk Quick	1	knight_slug_walk0001	Slug Walk Quick|1|knight_slug_walk0001	
+20600	155	Slug Walk Quick	2	knight_slug_walk0002	Slug Walk Quick|2|knight_slug_walk0002	
+20600	155	Slug Walk Quick	3	knight_slug_walk0003	Slug Walk Quick|3|knight_slug_walk0003	
+20600	155	Slug Walk Quick	4	knight_slug_walk0004	Slug Walk Quick|4|knight_slug_walk0004	
+20600	155	Slug Walk Quick	5	knight_slug_walk0005	Slug Walk Quick|5|knight_slug_walk0005	
+20600	156	Slug Turn	0	knight_slug_turn0000	Slug Turn|0|knight_slug_turn0000	
+20600	156	Slug Turn	1	knight_slug_turn0001	Slug Turn|1|knight_slug_turn0001	
+20600	156	Slug Turn	2	knight_slug_turn0002	Slug Turn|2|knight_slug_turn0002	
+20600	156	Slug Turn	3	knight_slug_walk0000	Slug Turn|3|knight_slug_walk0000	
+20600	156	Slug Turn	4	knight_slug_walk0001	Slug Turn|4|knight_slug_walk0001	
+20600	156	Slug Turn	5	knight_slug_walk0002	Slug Turn|5|knight_slug_walk0002	
+20600	156	Slug Turn	6	knight_slug_walk0003	Slug Turn|6|knight_slug_walk0003	
+20600	156	Slug Turn	7	knight_slug_walk0004	Slug Turn|7|knight_slug_walk0004	
+20600	156	Slug Turn	8	knight_slug_walk0005	Slug Turn|8|knight_slug_walk0005	
+20600	157	SlashEffectAlt M	0	slashes_effect0004		
+20600	157	SlashEffectAlt M	1	slashes_effect0007		
+20600	157	SlashEffectAlt M	2	mantis_slash_left0005		
+20600	157	SlashEffectAlt M	3	mantis_slash_left0005		
+20600	157	SlashEffectAlt M	4	mantis_slash_left0006		
+20600	157	SlashEffectAlt M	5	mantis_slash_left0006		
+20600	158	SlashEffect F	0	slashes_effect0000		
+20600	158	SlashEffect F	1	slashes_effect0003		
+20600	158	SlashEffect F	2	rage_slash_left0001		
+20600	158	SlashEffect F	3	rage_slash_left0001		
+20600	158	SlashEffect F	4	rage_slash_left0002		
+20600	158	SlashEffect F	5	rage_slash_left0002		
+20600	158	SlashEffect F	6	rage_slash_left0003		
+20600	159	SlashEffectAlt F	0	slashes_effect0004		
+20600	159	SlashEffectAlt F	1	slashes_effect0007		
+20600	159	SlashEffectAlt F	2	rage_slash_left0005		
+20600	159	SlashEffectAlt F	3	rage_slash_left0005		
+20600	159	SlashEffectAlt F	4	rage_slash_left0006		
+20600	159	SlashEffectAlt F	5	rage_slash_left0006		
+20600	159	SlashEffectAlt F	6	rage_slash_left0007		
+20600	160	UpSlashEffect F	0	up_slash_effect0000_0		
+20600	160	UpSlashEffect F	1	up_slash_effect0002		
+20600	160	UpSlashEffect F	2	rage_slash_up0000		
+20600	160	UpSlashEffect F	3	rage_slash_up0000		
+20600	160	UpSlashEffect F	4	rage_slash_up0001		
+20600	160	UpSlashEffect F	5	rage_slash_up0001		
+20600	160	UpSlashEffect F	6	rage_slash_up0002		
+20600	161	DownSlashEffect F	0	down_slash_effect0000		
+20600	161	DownSlashEffect F	1	down_slash_effect0003		
+20600	161	DownSlashEffect F	2	rage_slash_down0001		
+20600	161	DownSlashEffect F	3	rage_slash_down0001		
+20600	161	DownSlashEffect F	4	rage_slash_down0002		
+20600	161	DownSlashEffect F	5	rage_slash_down0002		
+20600	161	DownSlashEffect F	6	rage_slash_down0003		
+20600	162	DN Start	0	nail_slash0000	DN Start|0|nail_slash0000	
+20600	162	DN Start	1	nail_slash0001	DN Start|1|nail_slash0001	
+20600	162	DN Start	2	nail_slash0002	DN Start|2|nail_slash0002	
+20600	162	DN Start	3	nail_slash0003	DN Start|3|nail_slash0003	
+20600	163	Death Dream	0	death_anim0001	Death Dream|0|death_anim0001	
+20600	163	Death Dream	1	death_anim0002	Death Dream|1|death_anim0002	
+20600	163	Death Dream	2	death_anim0003	Death Dream|2|death_anim0003	
+20600	163	Death Dream	3	death_anim0004	Death Dream|3|death_anim0004	
+20600	163	Death Dream	4	death_anim0005	Death Dream|4|death_anim0005	
+20600	163	Death Dream	5	v020014	Death Dream|5|v020014	
+20600	163	Death Dream	6	v020015	Death Dream|6|v020015	
+20600	163	Death Dream	7	v020016	Death Dream|7|v020016	
+20600	164	Dreamer Land	0	collect_normal0004		
+20600	164	Dreamer Land	1	collect_normal0005		
+20600	164	Dreamer Land	2	collect_normal0006		
+20600	164	Dreamer Land	3	collect_normal0007		
+20600	165	Dreamer Lift	0	v020020		
+20600	165	Dreamer Lift	1	v020021		
+20600	165	Dreamer Lift	2	v020022		
+20600	165	Dreamer Lift	3	v020023		
+20600	165	Dreamer Lift	4	v020024		
+20600	165	Dreamer Lift	5	v020025		
+20600	166	SD Crys Flash	0	superdash_crystal0003		
+20600	166	SD Crys Flash	1	superdash_crystal0004		
+20600	166	SD Crys Flash	2	superdash_crystal0005		
+20600	166	SD Crys Flash	3	superdash_crystal0006		
+20600	166	SD Crys Flash	4	superdash_crystal0007		
+20600	167	SD Crys Shrink	0	superdash_crystal0001		
+20600	167	SD Crys Shrink	1	superdash_crystal0000		
+20600	168	DJ Get Land	0	collect_normal0004	DJ Get Land|0|collect_normal0004	
+20600	168	DJ Get Land	1	collect_normal0005	DJ Get Land|1|collect_normal0005	
+20600	168	DJ Get Land	2	collect_normal0006	DJ Get Land|2|collect_normal0006	
+20600	168	DJ Get Land	3	collect_normal0007	DJ Get Land|3|collect_normal0007	
+20600	168	DJ Get Land	4	collect_normal0007	DJ Get Land|4|collect_normal0007	
+20600	168	DJ Get Land	5	collect_normal0007	DJ Get Land|5|collect_normal0007	
+20600	168	DJ Get Land	6	collect_normal0007	DJ Get Land|6|collect_normal0007	
+20600	169	Collect Acid	0	collect_superdash0003	Collect Acid|0|collect_superdash0003	
+20600	169	Collect Acid	1	collect_superdash0003	Collect Acid|1|collect_superdash0003	
+20600	169	Collect Acid	2	collect_superdash0003	Collect Acid|2|collect_superdash0003	
+20600	169	Collect Acid	3	collect_superdash0003	Collect Acid|3|collect_superdash0003	
+20600	169	Collect Acid	4	collect_superdash0003	Collect Acid|4|collect_superdash0003	
+20600	169	Collect Acid	5	collect_superdash0002	Collect Acid|5|collect_superdash0002	
+20600	169	Collect Acid	6	collect_superdash0001	Collect Acid|6|collect_superdash0001	
+20600	169	Collect Acid	7	collect_superdash0000	Collect Acid|7|collect_superdash0000	
+20600	169	Collect Acid	8	idle_still_020000	Collect Acid|8|idle_still_020000	
+20600	169	Collect Acid	9	idle_still_020001	Collect Acid|9|idle_still_020001	
+20600	169	Collect Acid	10	idle_still_020002	Collect Acid|10|idle_still_020002	
+20600	169	Collect Acid	11	idle_still_020003	Collect Acid|11|idle_still_020003	
+20600	169	Collect Acid	12	idle_still_020004	Collect Acid|12|idle_still_020004	
+20600	169	Collect Acid	13	idle_still_020005	Collect Acid|13|idle_still_020005	
+20600	169	Collect Acid	14	idle_still_020006	Collect Acid|14|idle_still_020006	
+20600	169	Collect Acid	15	idle_still_020007	Collect Acid|15|idle_still_020007	
+20600	169	Collect Acid	16	idle_still_020008	Collect Acid|16|idle_still_020008	
+20600	170	Shadow Dash Sharp	0	shadow_dash0001		
+20600	170	Shadow Dash Sharp	1	sharp_shade_dash_front0002		
+20600	170	Shadow Dash Sharp	2	sharp_shade_dash_front0003		
+20600	170	Shadow Dash Sharp	3	sharp_shade_dash_front0004		
+20600	170	Shadow Dash Sharp	4	sharp_shade_dash_front0005		
+20600	170	Shadow Dash Sharp	5	shadow_dash0006		
+20600	170	Shadow Dash Sharp	6	shadow_dash0007		
+20600	170	Shadow Dash Sharp	7	shadow_dash0007		
+20600	170	Shadow Dash Sharp	8	shadow_dash0007		
+20600	170	Shadow Dash Sharp	9	shadow_dash0007		
+20600	170	Shadow Dash Sharp	10	shadow_dash0007		
+20600	171	Shadow Dash Down Sharp	0	shadow_dash_down0000		
+20600	171	Shadow Dash Down Sharp	1	sharp_shade_down_dash0001		
+20600	171	Shadow Dash Down Sharp	2	sharp_shade_down_dash0002		
+20600	171	Shadow Dash Down Sharp	3	sharp_shade_down_dash0003		
+20600	171	Shadow Dash Down Sharp	4	sharp_shade_down_dash0004		
+20600	171	Shadow Dash Down Sharp	5	shadow_dash_down0005		
+20600	171	Shadow Dash Down Sharp	6	shadow_dash_down0006	Shadow Dash Down Sharp|6|shadow_dash_down0006	
+20600	171	Shadow Dash Down Sharp	7	shadow_dash_down0006	Shadow Dash Down Sharp|7|shadow_dash_down0006	
+20600	171	Shadow Dash Down Sharp	8	shadow_dash_down0006	Shadow Dash Down Sharp|8|shadow_dash_down0006	
+20600	171	Shadow Dash Down Sharp	9	shadow_dash_down0006	Shadow Dash Down Sharp|9|shadow_dash_down0006	
+20600	171	Shadow Dash Down Sharp	10	shadow_dash_down0006	Shadow Dash Down Sharp|10|shadow_dash_down0006	
+20600	172	Slug Burst	0	knight_slug_focus_burst0000	Slug Burst|0|knight_slug_focus_burst0000	
+20600	172	Slug Burst	1	knight_slug_focus_burst0001	Slug Burst|1|knight_slug_focus_burst0001	
+20600	172	Slug Burst	2	knight_slug_focus_burst0002	Slug Burst|2|knight_slug_focus_burst0002	
+20600	172	Slug Burst	3	knight_slug_idle0000	Slug Burst|3|knight_slug_idle0000	
+20600	172	Slug Burst	4	knight_slug_idle0001	Slug Burst|4|knight_slug_idle0001	
+20600	172	Slug Burst	5	knight_slug_idle0002	Slug Burst|5|knight_slug_idle0002	
+20600	172	Slug Burst	6	knight_slug_idle0003	Slug Burst|6|knight_slug_idle0003	
+20600	172	Slug Burst	7	knight_slug_idle0004	Slug Burst|7|knight_slug_idle0004	
+20600	173	Slug Down	0	knight_slug_transform0000	Slug Down|0|knight_slug_transform0000	
+20600	173	Slug Down	1	knight_slug_transform0001	Slug Down|1|knight_slug_transform0001	
+20600	173	Slug Down	2	knight_slug_transform0002	Slug Down|2|knight_slug_transform0002	
+20600	173	Slug Down	3	knight_slug_transform0003	Slug Down|3|knight_slug_transform0003	
+20600	173	Slug Down	4	knight_slug_idle0000	Slug Down|4|knight_slug_idle0000	
+20600	173	Slug Down	5	knight_slug_idle0001	Slug Down|5|knight_slug_idle0001	
+20600	173	Slug Down	6	knight_slug_idle0002	Slug Down|6|knight_slug_idle0002	
+20600	173	Slug Down	7	knight_slug_idle0003	Slug Down|7|knight_slug_idle0003	
+20600	173	Slug Down	8	knight_slug_idle0004	Slug Down|8|knight_slug_idle0004	
+20600	174	Slug Up	0	knight_slug_transform_back0000	Slug Up|0|knight_slug_transform_back0000	
+20600	174	Slug Up	1	knight_slug_transform_back0001	Slug Up|1|knight_slug_transform_back0001	
+20600	174	Slug Up	2	knight_slug_transform_back0002	Slug Up|2|knight_slug_transform_back0002	
+20600	174	Slug Up	3	knight_slug_transform0000	Slug Up|3|knight_slug_transform0000	
+20600	175	Slug Turn Quick	0	knight_slug_turn0000	Slug Turn Quick|0|knight_slug_turn0000	
+20600	175	Slug Turn Quick	1	knight_slug_turn0001	Slug Turn Quick|1|knight_slug_turn0001	
+20600	175	Slug Turn Quick	2	knight_slug_turn0002	Slug Turn Quick|2|knight_slug_turn0002	
+20600	175	Slug Turn Quick	3	knight_slug_walk0000	Slug Turn Quick|3|knight_slug_walk0000	
+20600	175	Slug Turn Quick	4	knight_slug_walk0001	Slug Turn Quick|4|knight_slug_walk0001	
+20600	175	Slug Turn Quick	5	knight_slug_walk0002	Slug Turn Quick|5|knight_slug_walk0002	
+20600	175	Slug Turn Quick	6	knight_slug_walk0003	Slug Turn Quick|6|knight_slug_walk0003	
+20600	175	Slug Turn Quick	7	knight_slug_walk0004	Slug Turn Quick|7|knight_slug_walk0004	
+20600	175	Slug Turn Quick	8	knight_slug_walk0005	Slug Turn Quick|8|knight_slug_walk0005	
+20600	176	Slug Walk	0	knight_slug_walk0000	Slug Walk|0|knight_slug_walk0000	
+20600	176	Slug Walk	1	knight_slug_walk0001	Slug Walk|1|knight_slug_walk0001	
+20600	176	Slug Walk	2	knight_slug_walk0002	Slug Walk|2|knight_slug_walk0002	
+20600	176	Slug Walk	3	knight_slug_walk0003	Slug Walk|3|knight_slug_walk0003	
+20600	176	Slug Walk	4	knight_slug_walk0004	Slug Walk|4|knight_slug_walk0004	
+20600	176	Slug Walk	5	knight_slug_walk0005	Slug Walk|5|knight_slug_walk0005	
+20600	177	Slug Idle S	0	shroom_slug0000	Slug Idle S|0|shroom_slug0000	
+20600	177	Slug Idle S	1	shroom_slug0001	Slug Idle S|1|shroom_slug0001	
+20600	177	Slug Idle S	2	shroom_slug0002	Slug Idle S|2|shroom_slug0002	
+20600	177	Slug Idle S	3	shroom_slug0003	Slug Idle S|3|shroom_slug0003	
+20600	177	Slug Idle S	4	shroom_slug0004	Slug Idle S|4|shroom_slug0004	
+20600	178	Slug Idle B	0	blocker_slug0000	Slug Idle B|0|blocker_slug0000	
+20600	178	Slug Idle B	1	blocker_slug0001	Slug Idle B|1|blocker_slug0001	
+20600	178	Slug Idle B	2	blocker_slug0002	Slug Idle B|2|blocker_slug0002	
+20600	178	Slug Idle B	3	blocker_slug0003	Slug Idle B|3|blocker_slug0003	
+20600	178	Slug Idle B	4	blocker_slug0004	Slug Idle B|4|blocker_slug0004	
+20600	179	Slug Idle BS	0	combo_slug0000	Slug Idle BS|0|combo_slug0000	
+20600	179	Slug Idle BS	1	combo_slug0001	Slug Idle BS|1|combo_slug0001	
+20600	179	Slug Idle BS	2	combo_slug0002	Slug Idle BS|2|combo_slug0002	
+20600	179	Slug Idle BS	3	combo_slug0003	Slug Idle BS|3|combo_slug0003	
+20600	179	Slug Idle BS	4	combo_slug0004	Slug Idle BS|4|combo_slug0004	
+20600	180	Slug Turn B	0	blocker_slug0012	Slug Turn B|0|blocker_slug0012	
+20600	180	Slug Turn B	1	blocker_slug0011	Slug Turn B|1|blocker_slug0011	
+20600	180	Slug Turn B	2	blocker_slug0010	Slug Turn B|2|blocker_slug0010	
+20600	180	Slug Turn B	3	blocker_slug0005	Slug Turn B|3|blocker_slug0005	
+20600	180	Slug Turn B	4	blocker_slug0006	Slug Turn B|4|blocker_slug0006	
+20600	180	Slug Turn B	5	blocker_slug0007	Slug Turn B|5|blocker_slug0007	
+20600	180	Slug Turn B	6	blocker_slug0008	Slug Turn B|6|blocker_slug0008	
+20600	180	Slug Turn B	7	blocker_slug0009	Slug Turn B|7|blocker_slug0009	
+20600	181	Slug Turn B Quick	0	blocker_slug0012	Slug Turn B Quick|0|blocker_slug0012	
+20600	181	Slug Turn B Quick	1	blocker_slug0011	Slug Turn B Quick|1|blocker_slug0011	
+20600	181	Slug Turn B Quick	2	blocker_slug0010	Slug Turn B Quick|2|blocker_slug0010	
+20600	181	Slug Turn B Quick	3	blocker_slug0005	Slug Turn B Quick|3|blocker_slug0005	
+20600	181	Slug Turn B Quick	4	blocker_slug0006	Slug Turn B Quick|4|blocker_slug0006	
+20600	181	Slug Turn B Quick	5	blocker_slug0007	Slug Turn B Quick|5|blocker_slug0007	
+20600	181	Slug Turn B Quick	6	blocker_slug0008	Slug Turn B Quick|6|blocker_slug0008	
+20600	181	Slug Turn B Quick	7	blocker_slug0009	Slug Turn B Quick|7|blocker_slug0009	
+20600	182	Slug Turn S	0	shroom_slug0011	Slug Turn S|0|shroom_slug0011	
+20600	182	Slug Turn S	1	shroom_slug0012	Slug Turn S|1|shroom_slug0012	
+20600	182	Slug Turn S	2	shroom_slug0013	Slug Turn S|2|shroom_slug0013	
+20600	182	Slug Turn S	3	shroom_slug0005	Slug Turn S|3|shroom_slug0005	
+20600	182	Slug Turn S	4	shroom_slug0006	Slug Turn S|4|shroom_slug0006	
+20600	182	Slug Turn S	5	shroom_slug0007	Slug Turn S|5|shroom_slug0007	
+20600	182	Slug Turn S	6	shroom_slug0008	Slug Turn S|6|shroom_slug0008	
+20600	182	Slug Turn S	7	shroom_slug0009	Slug Turn S|7|shroom_slug0009	
+20600	182	Slug Turn S	8	shroom_slug0010	Slug Turn S|8|shroom_slug0010	
+20600	183	Slug Turn S Quick	0	shroom_slug0011	Slug Turn S Quick|0|shroom_slug0011	
+20600	183	Slug Turn S Quick	1	shroom_slug0012	Slug Turn S Quick|1|shroom_slug0012	
+20600	183	Slug Turn S Quick	2	shroom_slug0013	Slug Turn S Quick|2|shroom_slug0013	
+20600	183	Slug Turn S Quick	3	shroom_slug0005	Slug Turn S Quick|3|shroom_slug0005	
+20600	183	Slug Turn S Quick	4	shroom_slug0006	Slug Turn S Quick|4|shroom_slug0006	
+20600	183	Slug Turn S Quick	5	shroom_slug0007	Slug Turn S Quick|5|shroom_slug0007	
+20600	183	Slug Turn S Quick	6	shroom_slug0008	Slug Turn S Quick|6|shroom_slug0008	
+20600	183	Slug Turn S Quick	7	shroom_slug0009	Slug Turn S Quick|7|shroom_slug0009	
+20600	183	Slug Turn S Quick	8	shroom_slug0010	Slug Turn S Quick|8|shroom_slug0010	
+20600	184	Slug Turn BS	0	combo_slug0012	Slug Turn BS|0|combo_slug0012	
+20600	184	Slug Turn BS	1	combo_slug0011	Slug Turn BS|1|combo_slug0011	
+20600	184	Slug Turn BS	2	combo_slug0010	Slug Turn BS|2|combo_slug0010	
+20600	184	Slug Turn BS	3	combo_slug0005	Slug Turn BS|3|combo_slug0005	
+20600	184	Slug Turn BS	4	combo_slug0006	Slug Turn BS|4|combo_slug0006	
+20600	184	Slug Turn BS	5	combo_slug0007	Slug Turn BS|5|combo_slug0007	
+20600	184	Slug Turn BS	6	combo_slug0008	Slug Turn BS|6|combo_slug0008	
+20600	184	Slug Turn BS	7	combo_slug0009	Slug Turn BS|7|combo_slug0009	
+20600	185	Map Update	0	sit_map_look0026	Map Update|0|sit_map_look0026	
+20600	185	Map Update	1	sit_map_look0027	Map Update|1|sit_map_look0027	
+20600	185	Map Update	2	sit_map_look0028	Map Update|2|sit_map_look0028	
+20600	185	Map Update	3	sit_map_look0029	Map Update|3|sit_map_look0029	
+20600	185	Map Update	4	sit_map_write0000	Map Update|4|sit_map_write0000	
+20600	185	Map Update	5	sit_map_write0001	Map Update|5|sit_map_write0001	
+20600	185	Map Update	6	sit_map_write0002	Map Update|6|sit_map_write0002	
+20600	185	Map Update	7	sit_map_write0003	Map Update|7|sit_map_write0003	
+20600	185	Map Update	8	sit_map_write0000	Map Update|8|sit_map_write0000	
+20600	185	Map Update	9	sit_map_write0001	Map Update|9|sit_map_write0001	
+20600	185	Map Update	10	sit_map_write0002	Map Update|10|sit_map_write0002	
+20600	185	Map Update	11	sit_map_write0003	Map Update|11|sit_map_write0003	
+20600	185	Map Update	12	sit_map_look0029	Map Update|12|sit_map_look0029	
+20600	185	Map Update	13	sit_map_look0028	Map Update|13|sit_map_look0028	
+20600	185	Map Update	14	sit_map_look0027	Map Update|14|sit_map_look0027	
+20600	185	Map Update	15	sit_map_look0026	Map Update|15|sit_map_look0026	
+20600	186	Slug Burst B	0	blocker_slug0013	Slug Burst B|0|blocker_slug0013	
+20600	186	Slug Burst B	1	blocker_slug0014	Slug Burst B|1|blocker_slug0014	
+20600	186	Slug Burst B	2	blocker_slug0015	Slug Burst B|2|blocker_slug0015	
+20600	186	Slug Burst B	3	blocker_slug0000	Slug Burst B|3|blocker_slug0000	
+20600	186	Slug Burst B	4	blocker_slug0001	Slug Burst B|4|blocker_slug0001	
+20600	186	Slug Burst B	5	blocker_slug0002	Slug Burst B|5|blocker_slug0002	
+20600	186	Slug Burst B	6	blocker_slug0003	Slug Burst B|6|blocker_slug0003	
+20600	186	Slug Burst B	7	blocker_slug0004	Slug Burst B|7|blocker_slug0004	
+20600	187	Slug Burst S	0	shroom_slug0014	Slug Burst S|0|shroom_slug0014	
+20600	187	Slug Burst S	1	shroom_slug0015	Slug Burst S|1|shroom_slug0015	
+20600	187	Slug Burst S	2	shroom_slug0016	Slug Burst S|2|shroom_slug0016	
+20600	187	Slug Burst S	3	shroom_slug0000	Slug Burst S|3|shroom_slug0000	
+20600	187	Slug Burst S	4	shroom_slug0001	Slug Burst S|4|shroom_slug0001	
+20600	187	Slug Burst S	5	shroom_slug0002	Slug Burst S|5|shroom_slug0002	
+20600	187	Slug Burst S	6	shroom_slug0003	Slug Burst S|6|shroom_slug0003	
+20600	187	Slug Burst S	7	shroom_slug0004	Slug Burst S|7|shroom_slug0004	
+20600	188	Slug Burst BS	0	combo_slug0013	Slug Burst BS|0|combo_slug0013	
+20600	188	Slug Burst BS	1	combo_slug0014	Slug Burst BS|1|combo_slug0014	
+20600	188	Slug Burst BS	2	combo_slug0015	Slug Burst BS|2|combo_slug0015	
+20600	188	Slug Burst BS	3	combo_slug0000	Slug Burst BS|3|combo_slug0000	
+20600	188	Slug Burst BS	4	combo_slug0001	Slug Burst BS|4|combo_slug0001	
+20600	188	Slug Burst BS	5	combo_slug0002	Slug Burst BS|5|combo_slug0002	
+20600	188	Slug Burst BS	6	combo_slug0003	Slug Burst BS|6|combo_slug0003	
+20600	188	Slug Burst BS	7	combo_slug0004	Slug Burst BS|7|combo_slug0004	
+20600	189	Slug Walk B	0	blocker_slug0005	Slug Walk B|0|blocker_slug0005	
+20600	189	Slug Walk B	1	blocker_slug0006	Slug Walk B|1|blocker_slug0006	
+20600	189	Slug Walk B	2	blocker_slug0007	Slug Walk B|2|blocker_slug0007	
+20600	189	Slug Walk B	3	blocker_slug0008	Slug Walk B|3|blocker_slug0008	
+20600	189	Slug Walk B	4	blocker_slug0009	Slug Walk B|4|blocker_slug0009	
+20600	190	Slug Walk B Quick	0	blocker_slug0005	Slug Walk B Quick|0|blocker_slug0005	
+20600	190	Slug Walk B Quick	1	blocker_slug0006	Slug Walk B Quick|1|blocker_slug0006	
+20600	190	Slug Walk B Quick	2	blocker_slug0007	Slug Walk B Quick|2|blocker_slug0007	
+20600	190	Slug Walk B Quick	3	blocker_slug0008	Slug Walk B Quick|3|blocker_slug0008	
+20600	190	Slug Walk B Quick	4	blocker_slug0009	Slug Walk B Quick|4|blocker_slug0009	
+20600	191	Slug Walk S	0	shroom_slug0005	Slug Walk S|0|shroom_slug0005	
+20600	191	Slug Walk S	1	shroom_slug0006	Slug Walk S|1|shroom_slug0006	
+20600	191	Slug Walk S	2	shroom_slug0007	Slug Walk S|2|shroom_slug0007	
+20600	191	Slug Walk S	3	shroom_slug0008	Slug Walk S|3|shroom_slug0008	
+20600	191	Slug Walk S	4	shroom_slug0009	Slug Walk S|4|shroom_slug0009	
+20600	191	Slug Walk S	5	shroom_slug0010	Slug Walk S|5|shroom_slug0010	
+20600	192	Slug Walk S Quick	0	shroom_slug0005	Slug Walk S Quick|0|shroom_slug0005	
+20600	192	Slug Walk S Quick	1	shroom_slug0006	Slug Walk S Quick|1|shroom_slug0006	
+20600	192	Slug Walk S Quick	2	shroom_slug0007	Slug Walk S Quick|2|shroom_slug0007	
+20600	192	Slug Walk S Quick	3	shroom_slug0008	Slug Walk S Quick|3|shroom_slug0008	
+20600	192	Slug Walk S Quick	4	shroom_slug0009	Slug Walk S Quick|4|shroom_slug0009	
+20600	192	Slug Walk S Quick	5	shroom_slug0010	Slug Walk S Quick|5|shroom_slug0010	
+20600	193	Sit Idle	0	sit0002	Sit Idle|0|sit0002	
+20600	194	Slug Walk BS	0	combo_slug0005	Slug Walk BS|0|combo_slug0005	
+20600	194	Slug Walk BS	1	combo_slug0006	Slug Walk BS|1|combo_slug0006	
+20600	194	Slug Walk BS	2	combo_slug0007	Slug Walk BS|2|combo_slug0007	
+20600	194	Slug Walk BS	3	combo_slug0008	Slug Walk BS|3|combo_slug0008	
+20600	194	Slug Walk BS	4	combo_slug0009	Slug Walk BS|4|combo_slug0009	
+20600	195	Slug Walk BS Quick	0	combo_slug0005	Slug Walk BS Quick|0|combo_slug0005	
+20600	195	Slug Walk BS Quick	1	combo_slug0006	Slug Walk BS Quick|1|combo_slug0006	
+20600	195	Slug Walk BS Quick	2	combo_slug0007	Slug Walk BS Quick|2|combo_slug0007	
+20600	195	Slug Walk BS Quick	3	combo_slug0008	Slug Walk BS Quick|3|combo_slug0008	
+20600	195	Slug Walk BS Quick	4	combo_slug0009	Slug Walk BS Quick|4|combo_slug0009	
+20600	196	Slug Turn BS Quick	0	combo_slug0012	Slug Turn BS Quick|0|combo_slug0012	
+20600	196	Slug Turn BS Quick	1	combo_slug0011	Slug Turn BS Quick|1|combo_slug0011	
+20600	196	Slug Turn BS Quick	2	combo_slug0010	Slug Turn BS Quick|2|combo_slug0010	
+20600	196	Slug Turn BS Quick	3	combo_slug0005	Slug Turn BS Quick|3|combo_slug0005	
+20600	196	Slug Turn BS Quick	4	combo_slug0006	Slug Turn BS Quick|4|combo_slug0006	
+20600	196	Slug Turn BS Quick	5	combo_slug0007	Slug Turn BS Quick|5|combo_slug0007	
+20600	196	Slug Turn BS Quick	6	combo_slug0008	Slug Turn BS Quick|6|combo_slug0008	
+20600	196	Slug Turn BS Quick	7	combo_slug0009	Slug Turn BS Quick|7|combo_slug0009	
+20600	197	Collect SD 1 Back	0	collect_superdash0002	Collect SD 1 Back|0|collect_superdash0002	
+20600	197	Collect SD 1 Back	1	collect_superdash0001	Collect SD 1 Back|1|collect_superdash0001	
+20600	197	Collect SD 1 Back	2	collect_superdash0000	Collect SD 1 Back|2|collect_superdash0000	
+20600	198	Collect StandToIdle	0	collect_superdash0002	Collect StandToIdle|0|collect_superdash0002	
+20600	198	Collect StandToIdle	1	collect_superdash0001	Collect StandToIdle|1|collect_superdash0001	
+20600	198	Collect StandToIdle	2	collect_superdash0000	Collect StandToIdle|2|collect_superdash0000	
+20600	198	Collect StandToIdle	3	idle_still_020000	Collect StandToIdle|3|idle_still_020000	
+20600	198	Collect StandToIdle	4	idle_still_020001	Collect StandToIdle|4|idle_still_020001	
+20600	198	Collect StandToIdle	5	idle_still_020002	Collect StandToIdle|5|idle_still_020002	
+20600	198	Collect StandToIdle	6	idle_still_020003	Collect StandToIdle|6|idle_still_020003	
+20600	198	Collect StandToIdle	7	idle_still_020004	Collect StandToIdle|7|idle_still_020004	
+20600	198	Collect StandToIdle	8	idle_still_020005	Collect StandToIdle|8|idle_still_020005	
+20600	198	Collect StandToIdle	9	idle_still_020006	Collect StandToIdle|9|idle_still_020006	
+20600	198	Collect StandToIdle	10	idle_still_020007	Collect StandToIdle|10|idle_still_020007	
+20600	198	Collect StandToIdle	11	idle_still_020008	Collect StandToIdle|11|idle_still_020008	
+20600	199	TurnFromBG	0	into_door0001	TurnFromBG|0|into_door0001	
+20600	199	TurnFromBG	1	into_door0000	TurnFromBG|1|into_door0000	
+20600	200	Map Turn	0	walk_map_turn0000	Map Turn|0|walk_map_turn0000	
+20600	200	Map Turn	1	walk_map_turn0001	Map Turn|1|walk_map_turn0001	
+20600	201	Exit	0	tram_leave0000	Exit|0|tram_leave0000	
+20600	201	Exit	1	tram_leave0001	Exit|1|tram_leave0001	
+20600	201	Exit	2	tram_leave0002	Exit|2|tram_leave0002	
+20600	201	Exit	3	tram_leave0003	Exit|3|tram_leave0003	
+20600	201	Exit	4	tram_leave0004	Exit|4|tram_leave0004	
+20600	201	Exit	5	tram_leave0005	Exit|5|tram_leave0005	
+20600	201	Exit	6	tram_leave0006	Exit|6|tram_leave0006	
+20600	201	Exit	7	tram_leave0007	Exit|7|tram_leave0007	
+20600	202	Exit Door To Idle	0	tram_leave0003	Exit Door To Idle|0|tram_leave0003	
+20600	202	Exit Door To Idle	1	tram_leave0004	Exit Door To Idle|1|tram_leave0004	
+20600	202	Exit Door To Idle	2	tram_leave0005	Exit Door To Idle|2|tram_leave0005	
+20600	202	Exit Door To Idle	3	tram_leave0006	Exit Door To Idle|3|tram_leave0006	
+20600	202	Exit Door To Idle	4	tram_leave0007	Exit Door To Idle|4|tram_leave0007	
+20600	202	Exit Door To Idle	5	tram_leave0001	Exit Door To Idle|5|tram_leave0001	
+20600	202	Exit Door To Idle	6	tram_leave0000	Exit Door To Idle|6|tram_leave0000	
+20600	203	Super Hard Land	0	collect_normal0004	Super Hard Land|0|collect_normal0004	
+20600	203	Super Hard Land	1	collect_normal0005	Super Hard Land|1|collect_normal0005	
+20600	203	Super Hard Land	2	collect_normal0006	Super Hard Land|2|collect_normal0006	
+20600	203	Super Hard Land	3	collect_normal0007	Super Hard Land|3|collect_normal0007	
+20600	204	LookDownToIdle	0	look_down0000	LookDownToIdle|0|look_down0000	
+20600	204	LookDownToIdle	1	idle_still_020000	LookDownToIdle|1|idle_still_020000	
+20600	204	LookDownToIdle	2	idle_still_020001	LookDownToIdle|2|idle_still_020001	
+20600	204	LookDownToIdle	3	idle_still_020002	LookDownToIdle|3|idle_still_020002	
+20600	204	LookDownToIdle	4	idle_still_020003	LookDownToIdle|4|idle_still_020003	
+20600	204	LookDownToIdle	5	idle_still_020004	LookDownToIdle|5|idle_still_020004	
+20600	204	LookDownToIdle	6	idle_still_020005	LookDownToIdle|6|idle_still_020005	
+20600	204	LookDownToIdle	7	idle_still_020006	LookDownToIdle|7|idle_still_020006	
+20600	204	LookDownToIdle	8	idle_still_020007	LookDownToIdle|8|idle_still_020007	
+20600	204	LookDownToIdle	9	idle_still_020008	LookDownToIdle|9|idle_still_020008	
+20600	205	DG Warp Charge	0	Knight_dream_gate_enter0000	DG Warp Charge|0|Knight_dream_gate_enter0000	
+20600	205	DG Warp Charge	1	Knight_dream_gate_enter0001	DG Warp Charge|1|Knight_dream_gate_enter0001	
+20600	205	DG Warp Charge	2	Knight_dream_gate_enter0002	DG Warp Charge|2|Knight_dream_gate_enter0002	
+20600	205	DG Warp Charge	3	Knight_dream_gate_enter0003	DG Warp Charge|3|Knight_dream_gate_enter0003	
+20600	205	DG Warp Charge	4	Knight_dream_gate_enter0004	DG Warp Charge|4|Knight_dream_gate_enter0004	
+20600	205	DG Warp Charge	5	Knight_dream_gate_enter0005	DG Warp Charge|5|Knight_dream_gate_enter0005	
+20600	205	DG Warp Charge	6	Knight_dream_gate_enter0006	DG Warp Charge|6|Knight_dream_gate_enter0006	
+20600	205	DG Warp Charge	7	Knight_dream_gate_enter0007	DG Warp Charge|7|Knight_dream_gate_enter0007	
+20600	205	DG Warp Charge	8	Knight_dream_gate_enter0008	DG Warp Charge|8|Knight_dream_gate_enter0008	
+20600	206	DG Warp	0	Knight_dream_gate_enter0009	DG Warp|0|Knight_dream_gate_enter0009	
+20600	206	DG Warp	1	Knight_dream_gate_enter0010	DG Warp|1|Knight_dream_gate_enter0010	
+20600	206	DG Warp	2	Knight_dream_gate_enter0011	DG Warp|2|Knight_dream_gate_enter0011	
+20600	206	DG Warp	3	Knight_dream_gate_enter0012		
+20600	206	DG Warp	4	Knight_dream_gate_enter0013		
+20600	207	DG Warp Cancel	0	Knight_Dream_Gate_Create0002	DG Warp Cancel|0|Knight_Dream_Gate_Create0002	
+20600	207	DG Warp Cancel	1	Knight_Dream_Gate_Create0001	DG Warp Cancel|1|Knight_Dream_Gate_Create0001	
+20600	207	DG Warp Cancel	2	Knight_Dream_Gate_Create0000	DG Warp Cancel|2|Knight_Dream_Gate_Create0000	
+20600	208	DG Warp In	0	Knight_dream_gate_enter0013		
+20600	208	DG Warp In	1	Knight_dream_gate_enter0012		
+20600	208	DG Warp In	2	Knight_dream_gate_enter0011	DG Warp In|2|Knight_dream_gate_enter0011	
+20600	208	DG Warp In	3	Knight_dream_gate_enter0010	DG Warp In|3|Knight_dream_gate_enter0010	
+20600	208	DG Warp In	4	Knight_dream_gate_enter0009	DG Warp In|4|Knight_dream_gate_enter0009	
+20600	208	DG Warp In	5	Knight_dream_gate_enter0002	DG Warp In|5|Knight_dream_gate_enter0002	
+20600	209	Surface InToIdle	0	water_enter_to_idle0000	Surface InToIdle|0|water_enter_to_idle0000	
+20600	209	Surface InToIdle	1	water_enter_to_idle0001	Surface InToIdle|1|water_enter_to_idle0001	
+20600	209	Surface InToIdle	2	water_enter_to_idle0002	Surface InToIdle|2|water_enter_to_idle0002	
+20600	209	Surface InToIdle	3	water_enter_to_idle0003	Surface InToIdle|3|water_enter_to_idle0003	
+20600	209	Surface InToIdle	4	water_enter_to_idle0004	Surface InToIdle|4|water_enter_to_idle0004	
+20600	209	Surface InToIdle	5	water_enter_to_idle0005	Surface InToIdle|5|water_enter_to_idle0005	
+20600	209	Surface InToIdle	6	water_enter_to_idle0006	Surface InToIdle|6|water_enter_to_idle0006	
+20600	209	Surface InToIdle	7	water_surface_idle0000	Surface InToIdle|7|water_surface_idle0000	
+20600	209	Surface InToIdle	8	water_surface_idle0001	Surface InToIdle|8|water_surface_idle0001	
+20600	209	Surface InToIdle	9	water_surface_idle0002	Surface InToIdle|9|water_surface_idle0002	
+20600	209	Surface InToIdle	10	water_surface_idle0003	Surface InToIdle|10|water_surface_idle0003	
+20600	209	Surface InToIdle	11	water_surface_idle0004	Surface InToIdle|11|water_surface_idle0004	
+20600	209	Surface InToIdle	12	water_surface_idle0005	Surface InToIdle|12|water_surface_idle0005	
+20600	210	Surface InToSwim	0	water_enter_to_idle0002	Surface InToSwim|0|water_enter_to_idle0002	
+20600	210	Surface InToSwim	1	water_enter_to_idle0003	Surface InToSwim|1|water_enter_to_idle0003	
+20600	210	Surface InToSwim	2	water_enter_to_idle0004	Surface InToSwim|2|water_enter_to_idle0004	
+20600	210	Surface InToSwim	3	water_enter_to_idle0005	Surface InToSwim|3|water_enter_to_idle0005	
+20600	210	Surface InToSwim	4	water_surface_swim0000	Surface InToSwim|4|water_surface_swim0000	
+20600	210	Surface InToSwim	5	water_surface_swim0001	Surface InToSwim|5|water_surface_swim0001	
+20600	210	Surface InToSwim	6	water_surface_swim0002	Surface InToSwim|6|water_surface_swim0002	
+20600	210	Surface InToSwim	7	water_surface_swim0003	Surface InToSwim|7|water_surface_swim0003	
+20600	210	Surface InToSwim	8	water_surface_swim0004	Surface InToSwim|8|water_surface_swim0004	
+20600	211	Sprint	0	Knight_idle_to_sprint0000	Sprint|0|Knight_idle_to_sprint0000	
+20600	211	Sprint	1	Knight_idle_to_sprint0001	Sprint|1|Knight_idle_to_sprint0001	
+20600	211	Sprint	2	Knight_idle_to_sprint0002	Sprint|2|Knight_idle_to_sprint0002	
+20600	211	Sprint	3	Knight_idle_to_sprint0003	Sprint|3|Knight_idle_to_sprint0003	
+20600	211	Sprint	4	knight_sprint0000	Sprint|4|knight_sprint0000	
+20600	211	Sprint	5	knight_sprint0001	Sprint|5|knight_sprint0001	
+20600	211	Sprint	6	knight_sprint0002	Sprint|6|knight_sprint0002	
+20600	211	Sprint	7	knight_sprint0003	Sprint|7|knight_sprint0003	
+20600	211	Sprint	8	knight_sprint0004	Sprint|8|knight_sprint0004	
+20600	211	Sprint	9	knight_sprint0005	Sprint|9|knight_sprint0005	
+20600	212	Look At King	0	knight_challenge0000		
+20600	212	Look At King	1	knight_challenge0001		
+20600	213	Spike Death Antic	0	spike_death000	Spike Death Antic|0|spike_death000	
+48	0	Warp In	0	dream_teleport0000	-1	
+48	0	Warp In	1	dream_teleport0001	-1	
+48	0	Warp In	2	dream_teleport0002	0	
+48	0	Warp In	3	dream_teleport0003	1	
+48	0	Warp In	4	dream_teleport0004	2	
+48	0	Warp In	5	dream_teleport0005	3	
+48	0	Warp In	6	dream_teleport0006	4	
+48	0	Warp In	7	dream_teleport0007	5	
+48	0	Warp In	8	dream_teleport0008	6	
+48	0	Warp In	9	dream_teleport0009	7	
+48	0	Warp In	10	dream_teleport0010	8	
+48	0	Warp In	11	dream_teleport0011	9	
+48	0	Warp In	12	dream_teleport0012	10	
+48	0	Warp In	13	dream_teleport0013	11	
+48	0	Warp In	14	dream_teleport0013	11	
+48	0	Warp In	15	dream_teleport0013	11	
+48	0	Warp In	16	dream_teleport0013	11	
+48	0	Warp In	17	dream_teleport0013	11	
+48	0	Warp In	18	dream_teleport0013	11	
+48	0	Warp In	19	dream_teleport0013	11	
+48	0	Warp In	20	dream_teleport0013	11	
+48	0	Warp In	21	dream_teleport0014	12	
+48	0	Warp In	22	dream_teleport0015	13	
+48	0	Warp In	23	dream_teleport0016	14	
+48	0	Warp In	24	dream_teleport0017	15	
+48	0	Warp In	25	dream_teleport0018	16	
+48	1	DN Item	0	dream_nail_object0000	-1	-1
+48	1	DN Item	1	dream_nail_object0001	-1	-1
+48	1	DN Item	2	dream_nail_object0002	-1	-1
+48	2	DN Get 1	0	collect_dream_nail0000	11	-1
+48	2	DN Get 1	1	collect_dream_nail0001	12	-1
+48	2	DN Get 1	2	collect_dream_nail0002	13	-1
+48	2	DN Get 1	3	collect_dream_nail0003	14	-1
+48	3	DN Get 2	0	collect_dream_nail0004	15	-1
+48	3	DN Get 2	1	collect_dream_nail0005	16	-1
+48	3	DN Get 2	2	collect_dream_nail0006	17	-1
+48	3	DN Get 2	3	collect_dream_nail0007	18	-1
+48	3	DN Get 2	4	collect_dream_nail0008	19	-1
+48	3	DN Get 2	5	collect_dream_nail0009	20	-1
+48	4	DN Get 3	0	collect_dream_nail0010	21	-1
+48	4	DN Get 3	1	collect_dream_nail0011	22	-1
+48	4	DN Get 3	2	collect_dream_nail0012	23	-1
+48	4	DN Get 3	3	collect_dream_nail0013	24	-1
+48	4	DN Get 3	4	collect_dream_nail0014	25	-1
+48	4	DN Get 3	5	collect_dream_nail0015	26	-1
+48	4	DN Get 3	6	collect_dream_nail0016	27	-1
+48	4	DN Get 3	7	collect_dream_nail0017	28	-1
+48	7	DN End	0	collect_dream_nail0005	16	-1
+48	7	DN End	1	collect_dream_nail0004	15	-1
+55	0	Fall	0	collect_shadow_dash001	0	
+55	0	Fall	1	collect_shadow_dash002	1	
+55	0	Fall	2	collect_shadow_dash003	2	
+55	0	Fall	3	collect_shadow_dash004	3	
+55	0	Fall	4	collect_shadow_dash005	4	
+55	1	Emerge	0	collect_shadow_dash011	7	
+55	1	Emerge	1	collect_shadow_dash012	8	
+55	1	Emerge	2	collect_shadow_dash013	9	
+55	1	Emerge	3	collect_shadow_dash014	10	
+55	1	Emerge	4	collect_shadow_dash015	11	
+55	1	Emerge	5	collect_shadow_dash016	12	
+55	1	Emerge	6	collect_shadow_dash017	13	
+55	1	Emerge	7	collect_shadow_dash018	14	
+55	1	Emerge	8	collect_shadow_dash019	-1	
+55	1	Emerge	9	collect_shadow_dash020	-1	
+55	1	Emerge	10	collect_shadow_dash021	-1	
+55	2	Shake	0	collect_shadow_dash009	5	
+55	2	Shake	1	collect_shadow_dash010	6	
+55	2	Shake	2	collect_shadow_dash005	4	
+55	3	Rise	0	collect_shadow_dash033	17	
+55	3	Rise	1	collect_shadow_dash034	18	
+55	3	Rise	2	collect_shadow_dash035	19	
+55	3	Rise	3	collect_shadow_dash036	20	
+55	3	Rise	4	collect_shadow_dash037	21	
+55	4	Shaking	0	collect_shadow_dash009	5	
+55	4	Shaking	1	collect_shadow_dash010	6	
+55	4	Shaking	2	collect_shadow_dash005	4	
+55	5	Emerge 2	0	collect_shadow_dash022	-1	
+55	5	Emerge 2	1	collect_shadow_dash023	-1	
+55	5	Emerge 2	2	collect_shadow_dash024	-1	
+55	5	Emerge 2	3	collect_shadow_dash025	-1	
+55	5	Emerge 2	4	collect_shadow_dash026	-1	
+55	5	Emerge 2	5	collect_shadow_dash027	-1	
+55	5	Emerge 2	6	collect_shadow_dash028	-1	
+55	5	Emerge 2	7	collect_shadow_dash029	-1	
+55	5	Emerge 2	8	collect_shadow_dash030	-1	
+55	5	Emerge 2	9	collect_shadow_dash031	15	
+55	5	Emerge 2	10	collect_shadow_dash032	16	
+15	0	Orb	0	collect_scream_level_020000	22	
+15	0	Orb	1	collect_scream_level_020001	23	
+15	0	Orb	2	collect_scream_level_020002	-1	
+15	0	Orb	3	collect_scream_level_020003	-1	
+15	0	Orb	4	collect_scream_level_020004	-1	
+15	0	Orb	5	collect_scream_level_020005	-1	
+15	0	Orb	6	collect_scream_level_020006	-1	
+15	0	Orb	7	collect_scream_level_020007	-1	
+15	0	Orb	8	collect_scream_level_020008	-1	
+15	1	Absorb	0	collect_scream_level_020009	-1	
+15	1	Absorb	1	collect_scream_level_020010	-1	
+15	1	Absorb	2	collect_scream_level_020011	-1	
+15	1	Absorb	3	collect_scream_level_020012	-1	
+15	1	Absorb	4	collect_scream_level_020013	-1	
+15	1	Absorb	5	collect_scream_level_020014	-1	
+15	1	Absorb	6	collect_scream_level_020015	-1	
+15	1	Absorb	7	collect_scream_level_020016	-1	
+15	3	Return	0	collect_scream_level_020009	-1	
+15	3	Return	1	collect_scream_level_020010	-1	
+15	3	Return	2	collect_scream_level_020011	-1	
+15	3	Return	3	collect_scream_level_020012	-1	
+15	3	Return	4	collect_scream_level_020013	-1	
+15	3	Return	5	collect_scream_level_020014	-1	
+15	3	Return	6	collect_scream_level_020015	-1	
+15	3	Return	7	collect_scream_level_020016	-1	
+15	3	Return	8	collect_scream_level_020017	24	
+22	0	Knight Collapse	0	knight_collapse0000		
+22	0	Knight Collapse	1	knight_collapse0001		
+22	0	Knight Collapse	2	knight_collapse0001		
+22	0	Knight Collapse	3	knight_collapse0001		
+22	0	Knight Collapse	4	knight_collapse0001		
+22	0	Knight Collapse	5	knight_collapse0001		
+22	0	Knight Collapse	6	knight_collapse0001		
+22	0	Knight Collapse	7	knight_collapse0001		
+22	0	Knight Collapse	8	knight_collapse0001		
+22	0	Knight Collapse	9	knight_collapse0001		
+22	0	Knight Collapse	10	knight_collapse0001		
+22	0	Knight Collapse	11	knight_collapse0001		
+22	0	Knight Collapse	12	knight_collapse0001		
+22	0	Knight Collapse	13	knight_collapse0001		
+22	0	Knight Collapse	14	knight_collapse0001		
+22	0	Knight Collapse	15	knight_collapse0001		
+22	0	Knight Collapse	16	knight_collapse0001		
+22	0	Knight Collapse	17	knight_collapse0001		
+22	0	Knight Collapse	18	knight_collapse0001		
+22	0	Knight Collapse	19	knight_collapse0002		
+22	0	Knight Collapse	20	knight_collapse0003		
+22	0	Knight Collapse	21	knight_collapse0004		
+22	0	Knight Collapse	22	knight_collapse0005		
+22	0	Knight Collapse	23	knight_collapse0006		
+22	0	Knight Collapse	24	knight_collapse0007		
+22	0	Knight Collapse	25	knight_collapse0008		
+22	0	Knight Collapse	26	knight_collapse0009		
+22	0	Knight Collapse	27	knight_collapse0010		
+22	1	Climb 1	0	grave_climb_out_cutscene0000		
+22	1	Climb 1	1	grave_climb_out_cutscene0001		
+22	1	Climb 1	2	grave_climb_out_cutscene0002		
+22	1	Climb 1	3	grave_climb_out_cutscene0003		
+22	1	Climb 1	4	grave_climb_out_cutscene0005		
+22	1	Climb 1	5	grave_climb_out_cutscene0006		
+22	2	Climb 2	0	grave_climb_out_cutscene0007		
+22	2	Climb 2	1	grave_climb_out_cutscene0008		
+22	2	Climb 2	2	grave_climb_out_cutscene0009		
+22	3	Climb 3	0	grave_climb_out_cutscene0010		
+22	3	Climb 3	1	grave_climb_out_cutscene0011		
+22	3	Climb 3	2	grave_climb_out_cutscene0012		
+22	3	Climb 3	3	grave_climb_out_cutscene0013		
+22	3	Climb 3	4	grave_climb_out_cutscene0014		
+22	3	Climb 3	5	grave_climb_out_cutscene0014		
+22	3	Climb 3	6	grave_climb_out_cutscene0014		
+22	3	Climb 3	7	grave_climb_out_cutscene0014		
+22	3	Climb 3	8	grave_climb_out_cutscene0014		
+22	3	Climb 3	9	grave_climb_out_cutscene0014		
+22	3	Climb 3	10	grave_climb_out_cutscene0014		
+22	3	Climb 3	11	grave_climb_out_cutscene0014		
+22	3	Climb 3	12	grave_climb_out_cutscene0014		
+22	3	Climb 3	13	grave_climb_out_cutscene0014		
+22	3	Climb 3	14	grave_climb_out_cutscene0014		
+22	3	Climb 3	15	grave_climb_out_cutscene0014		
+22	3	Climb 3	16	grave_climb_out_cutscene0014		
+22	3	Climb 3	17	grave_climb_out_cutscene0014		
+22	3	Climb 3	18	grave_climb_out_cutscene0014		
+22	3	Climb 3	19	grave_climb_out_cutscene0015		
+22	3	Climb 3	20	grave_climb_out_cutscene0016		
+22	3	Climb 3	21	grave_climb_out_cutscene0017		
+22	3	Climb 3	22	grave_climb_out_cutscene0018		
+22	3	Climb 3	23	grave_climb_out_cutscene0019		
+22	3	Climb 3	24	grave_climb_out_cutscene0020		
+22	4	Climb 4	0	grave_climb_out_cutscene0015		
+22	4	Climb 4	1	grave_climb_out_cutscene0016		
+22	4	Climb 4	2	grave_climb_out_cutscene0017		
+22	4	Climb 4	3	grave_climb_out_cutscene0018		
+22	4	Climb 4	4	grave_climb_out_cutscene0019		
+22	4	Climb 4	5	grave_climb_out_cutscene0020		
+22	5	Corpse Fall 1	0	corpse_collapse_010000		
+22	6	Corpse Fall 2	0	corpse_collapse_020000		
+22	7	Corpse Fall 3	0	corpse_collapse_030000		
+22	8	Corpse Land 1	0	corpse_collapse_010001		
+22	8	Corpse Land 1	1	corpse_collapse_010002		
+22	8	Corpse Land 1	2	corpse_collapse_010003		
+22	8	Corpse Land 1	3	corpse_collapse_010004		
+22	9	Corpse Land 2	0	corpse_collapse_020001		
+22	9	Corpse Land 2	1	corpse_collapse_020002		
+22	9	Corpse Land 2	2	corpse_collapse_020003		
+22	9	Corpse Land 2	3	corpse_collapse_020004		
+22	10	Corpse Land 3	0	corpse_collapse_030001		
+22	10	Corpse Land 3	1	corpse_collapse_030002		
+22	10	Corpse Land 3	2	corpse_collapse_030003		
+22	10	Corpse Land 3	3	corpse_collapse_030004		
+22	11	Ground Idle	0	grave_skulls_combines0000		
+22	12	Ground Shake	0	grave_skulls_combines0001		
+22	12	Ground Shake	1	grave_skulls_combines0002		
+22	12	Ground Shake	2	grave_skulls_combines0003		
+22	12	Ground Shake	3	grave_skulls_combines0004		
+22	12	Ground Shake	4	grave_skulls_combines0005		
+22	12	Ground Shake	5	grave_skulls_combines0000		
+22	13	King Idle	0	King_Walk0000		
+22	14	King Turn	0	King_Walk0000		
+22	14	King Turn	1	King_Walk0001		
+22	14	King Turn	2	King_Walk0002		
+22	14	King Turn	3	King_Walk0003		
+22	15	King Walk	0	King_Walk0004		
+22	15	King Walk	1	King_Walk0005		
+22	15	King Walk	2	King_Walk0006		
+22	15	King Walk	3	King_Walk0007		
+22	15	King Walk	4	King_Walk0008		
+22	15	King Walk	5	King_Walk0003		
+22	16	HK Idle	0	Small_Hollow_Knight0017		
+22	16	HK Idle	1	Small_Hollow_Knight0018		
+22	16	HK Idle	2	Small_Hollow_Knight0019		
+22	16	HK Idle	3	Small_Hollow_Knight0020		
+22	16	HK Idle	4	Small_Hollow_Knight0021		
+22	17	HK Walk	0	Small_Hollow_Knight0000		
+22	17	HK Walk	1	Small_Hollow_Knight0001		
+22	17	HK Walk	2	Small_Hollow_Knight0002		
+22	17	HK Walk	3	Small_Hollow_Knight0003		
+22	17	HK Walk	4	Small_Hollow_Knight0004		
+22	17	HK Walk	5	Small_Hollow_Knight0005		
+22	17	HK Walk	6	Small_Hollow_Knight0006		
+22	17	HK Walk	7	Small_Hollow_Knight0007		
+22	17	HK Walk	8	Small_Hollow_Knight0008		
+22	17	HK Walk	9	Small_Hollow_Knight0009		
+22	17	HK Walk	10	Small_Hollow_Knight0010		
+22	17	HK Walk	11	Small_Hollow_Knight0011		
+22	17	HK Walk	12	Small_Hollow_Knight0012		
+22	17	HK Walk	13	Small_Hollow_Knight0013		
+22	17	HK Walk	14	Small_Hollow_Knight0014		
+22	18	HK Stop	0	Small_Hollow_Knight0015		
+22	18	HK Stop	1	Small_Hollow_Knight0016		
+22	18	HK Stop	2	Small_Hollow_Knight0017		
+22	18	HK Stop	3	Small_Hollow_Knight0018		
+22	18	HK Stop	4	Small_Hollow_Knight0019		
+22	18	HK Stop	5	Small_Hollow_Knight0020		
+22	18	HK Stop	6	Small_Hollow_Knight0021		
+22	19	HK Look	0	Small_Hollow_Knight0022		
+22	19	HK Look	1	Small_Hollow_Knight0023		
+22	19	HK Look	2	Small_Hollow_Knight0024		
+22	19	HK Look	3	Small_Hollow_Knight0025		
+22	19	HK Look	4	Small_Hollow_Knight0026		
+22	19	HK Look	5	Small_Hollow_Knight0027		
+22	19	HK Look	6	Small_Hollow_Knight0028		
+22	19	HK Look	7	Small_Hollow_Knight0029		
+22	20	HK Look End	0	Small_Hollow_Knight0024		
+22	20	HK Look End	1	Small_Hollow_Knight0023		
+22	20	HK Look End	2	Small_Hollow_Knight0022		
+22	21	Knight Grab	0	Knight_hang_on0003		
+22	21	Knight Grab	1	Knight_hang_on0002		
+22	21	Knight Grab	2	Knight_hang_on0000		
+22	21	Knight Grab	3	Knight_hang_on0001		
+22	22	Knight Falter	0	Knight_hang_on0002		
+22	22	Knight Falter	1	Knight_hang_on0003		
+22	22	Knight Falter	2	Knight_hang_on0004		
+22	22	Knight Falter	3	Knight_hang_on0005		
+22	22	Knight Falter	4	Knight_hang_on0006		
+22	23	Knight Fall	0	Knight_hang_on0007		
+22	23	Knight Fall	1	Knight_hang_on0008		
+22	23	Knight Fall	2	Knight_hang_on0009		
+19	0	DJ Get	0	collect_double_jump0000	0	
+19	0	DJ Get	1	collect_double_jump0001	1	
+19	0	DJ Get	2	collect_double_jump0002	2	
+19	0	DJ Get	3	collect_double_jump0003	3	
+19	0	DJ Get	4	collect_double_jump0004	-1	
+19	0	DJ Get	5	collect_double_jump0005	-1	
+19	1	DJ Get End	0	collect_double_jump0006	6	
+19	1	DJ Get End	1	collect_double_jump0007	7	
+19	1	DJ Get End	2	collect_double_jump0008	8	
+19	1	DJ Get End	3	collect_double_jump0009	9	
+19	1	DJ Get End	4	collect_double_jump0010	10	

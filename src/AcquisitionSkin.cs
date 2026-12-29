@@ -14,7 +14,7 @@ namespace HazelKnight
         private readonly MaterialPropertyBlock properties = new MaterialPropertyBlock();
         private readonly Dictionary<Renderer, MaterialPropertyBlock> originals =
             new Dictionary<Renderer, MaterialPropertyBlock>();
-        private Texture2D shriek, cloak, arrival;
+        private Texture2D shriek, cloak, arrival, dreamNail;
 
         internal AcquisitionSkin(string directory)
         {
@@ -23,6 +23,7 @@ namespace HazelKnight
                 shriek = Load(directory, "HazelGetShriek.png", 512);
                 cloak = Load(directory, "HazelGetCloak.png", 1024);
                 arrival = Load(directory, "HazelDreamArrival.png", 1024);
+                dreamNail = Load(directory, "HazelGetDreamNail.png", 1024);
                 harmony.Patch(AccessTools.DeclaredMethod(typeof(tk2dSprite), "UpdateMaterial"),
                     postfix: new HarmonyMethod(AccessTools.DeclaredMethod(typeof(AcquisitionSkin), "AfterMaterial")));
                 active = this;
@@ -68,6 +69,10 @@ namespace HazelKnight
             if (actor == "Knight Dummy" && collection.spriteCollectionName == "Shadow Dash Collect Cln" &&
                 definition.name.StartsWith("collect_shadow_dash", StringComparison.Ordinal))
                 texture = active.cloak;
+            // DN Item shares this collection, but its three object sprites stay native.
+            if (actor == "Knight Dummy" && collection.spriteCollectionName == "Dream Nail Get Cln" &&
+                definition.name.StartsWith("collect_dream_nail", StringComparison.Ordinal))
+                texture = active.dreamNail;
             // The first two arrival drawings contain only the native flash.
             if (actor == "Knight Dream Arrival" && collection.spriteCollectionName == "Knight Dream Cutscene Cln" &&
                 definition.name.StartsWith("dream_teleport", StringComparison.Ordinal) &&
@@ -99,7 +104,7 @@ namespace HazelKnight
             if (renderer == null || !originals.TryGetValue(renderer, out original)) return;
             renderer.GetPropertyBlock(properties);
             var texture = properties.GetTexture(MainTex);
-            if (texture == shriek || texture == cloak || texture == arrival)
+            if (texture == shriek || texture == cloak || texture == arrival || texture == dreamNail)
                 renderer.SetPropertyBlock(original.isEmpty ? null : original);
         }
 
@@ -111,6 +116,7 @@ namespace HazelKnight
             originals.Clear();
             if (shriek != null) UnityEngine.Object.Destroy(shriek);
             if (cloak != null) UnityEngine.Object.Destroy(cloak);
+            if (dreamNail != null) UnityEngine.Object.Destroy(dreamNail);
             if (arrival != null) UnityEngine.Object.Destroy(arrival);
         }
     }

@@ -18,12 +18,13 @@ ARRIVAL_SOURCE = ROOT / 'art' / 'dream-arrival-uv.json'
 ATLASES = {
     'shriek': ('HazelGetShriek.png', 512),
     'cloak': ('HazelGetCloak.png', 1024),
+    'dream_nail': ('HazelGetDreamNail.png', 1024),
     'arrival': ('HazelDreamArrival.png', 1024),
 }
 
 
 def load_poses(output):
-    names = {'idle', 'front', 'air_fall', 'pickup_float', 'pickup_fold', 'pickup_open',
+    names = {'idle', 'sit', 'up', 'down', 'front', 'air_fall', 'pickup_float', 'pickup_fold', 'pickup_open',
              'pickup_drift', 'pickup_hold', 'pickup_bend', 'pickup_ready',
              'pickup_low', 'pickup_pause', 'pickup_lean', 'pickup_recoil', 'pickup_lower', 'pickup_nod'}
     atlas = rgba(output / 'Hazel.png')
@@ -212,8 +213,53 @@ def paint_arrival(info, poses, step):
     return dream_flash(canvas, (.99, .71, .29)[step-2], step < 4) if step < 5 else canvas
 
 
+def paint_dream_nail(info, poses, step):
+    # DN Get 1 holds the bowed pose. DN Get 2 and 3 lift the orb into a blade.
+    key = ('idle', 'down', 'sit', 'sit', 'down')[step] if step < 5 else 'up'
+    body, ax, ay = poses[key]
+    canvas = Image.new('RGBA', tuple(info['pixelSize']))
+    left, bottom, _, top = info['worldBounds']
+    sx = min(64/132, (canvas.width-2)/body.width)
+    sy = min(64/132, (canvas.height-2)/body.height)
+    w, h = round(body.width*sx), round(body.height*sy)
+    # Lean back to keep the raised orb clear of the mask in the narrow tiles.
+    lean = 10 if step >= 5 else 0
+    x = max(1, min(canvas.width-w-1, round(-left*64-ax*sx) + lean))
+    y = max(1, min(canvas.height-h, round((top+1.39)*64-ay*sy)))
+    canvas.alpha_composite(body.resize((w, h), Image.Resampling.LANCZOS), (x, y))
+    if step < 4:
+        return canvas
+    cx = max(10, round(-left*64) - (12 if step == 4 else 27))
+    cy = round((top + (.68 if step == 4 else .32))*64)
+    if step >= 5:
+        hand = ImageDraw.Draw(canvas)
+        grip = [(round(-left*64)-2, cy+19), (cx+7, cy+12), (cx, cy+3)]
+        hand.line(grip, fill='#121120', width=8, joint='curve')
+        hand.line(grip, fill='#33394e', width=4, joint='curve')
+    if step < 10:
+        orb = Image.new('RGBA', (19, 19))
+        void_orb(orb, step)
+        canvas.alpha_composite(orb, (cx-9, cy-9))
+        return canvas
+    light = Image.new('RGBA', canvas.size)
+    draw = ImageDraw.Draw(light)
+    length = (12, 48, 74, 80, 81, 81, 81, 81)[step-10]
+    draw.polygon([(cx-5, cy), (cx, max(2, cy-length)), (cx+5, cy)], fill='#fff9ff')
+    draw.ellipse((cx-9, cy-9, cx+9, cy+9), fill='#fff4f4')
+    if step < 13:
+        draw.line((6, cy, canvas.width-7, cy), fill=(255, 237, 245, 160), width=2)
+        canvas = dream_flash(canvas, (.74, .38, .12)[step-10], True)
+    for radius in (8, 3):
+        canvas.alpha_composite(light.filter(ImageFilter.GaussianBlur(radius)))
+    canvas.alpha_composite(light)
+    return canvas
+
+
 def painted_frames(output):
     poses = load_poses(output)
+    registry = Path(__file__).with_name('dream-nail-get-uv.json')
+    for step, info in enumerate(json.loads(registry.read_text(encoding='utf-8'))):
+        yield 'dream_nail', info, paint_dream_nail(info, poses, step)
     head = submerged_head(poses['front'])
     registry = json.loads(SOURCE.read_text(encoding='utf-8'))
     for group, rows in registry.items():

@@ -60,18 +60,32 @@ namespace HazelKnight
     internal static class PoseSelection
     {
         internal static readonly string[] RequiredPoses = {
+            "map_step0", "map_step1", "map_step2", "map_step3", "map_step4", "map_step5",
+            "map_step6", "map_step7", "wind0", "wind1", "wind2", "wind3",
+            "glance_up", "gaze_up", "glance_down", "gaze_down", "sit_lean", "sit_nod",
+            "sit_sleep",
+            "wall_open",
+            "hit_snap", "hit_arch", "hit_drop", "hit_brace", "weak_low", "weak_draw",
+            "weak_high",
+            "dash_plant", "dash_rise", "dash_step", "dash_drift",
+            "slash_fold", "mid_slash_fold", "reverse_ready", "reverse_hit", "reverse_end", "mid_slash_ready", "mid_slash_follow", "mid_reverse_ready",
+            "mid_reverse_hit", "mid_reverse_end", "mid_up_ready", "mid_up_follow", "mid_up_return",
+            "stride0", "stride1", "stride2", "stride3", "stride4", "stride5",
+            "stride6", "pivot", "turn_catch", "stop_catch", "stop_sway",
+            "touch", "cushion", "impact", "crumple", "impact_hold", "stand_up",
             "breath_in1", "breath_in2", "breath_hold", "breath_out1", "breath_out2",
             "idle", "front", "up", "down", "sit", "walk1", "walk2", "walk3", "walk4",
-            "run1", "run2", "run3", "run4", "run_ready", "run_push", "run_brake", "run_settle",
+            "run1", "run2", "run_ready", "run_push", "run_brake", "run_settle",
             "spring", "rise", "fall", "land", "dash", "dash_ready", "dash_stream", "dash_brake",
             "down_dash_tip", "down_dash_fast", "down_dash_flow",
             "shade_dash_open", "shade_dash_cast", "shade_dash_fast", "shade_dash_flow", "shade_dash_hold",
             "shade_down_open", "shade_down_dash_tip", "shade_down_dash_fast", "shade_down_dash_flow", "shade_down_exit",
             "shade_blade1", "shade_blade2", "shade_blade3", "shade_down_blade1", "shade_down_blade2", "shade_down_blade3",
             "soul_draw", "soul_burst", "soul_push", "soul_stream", "soul_release", "soul_recover",
+            "jump_lift", "jump_float", "fall_tip", "fall_sweep", "fall_flutter", "fall_flare", "wing_return",
             "jump_push", "jump_collect", "jump_tuck", "jump_apex", "fall_release", "air_fall",
             "wing_gather", "wing_tuck", "wing_kick", "wing_extend", "wing_float", "wing_settle", "wing_release",
-            "slash_ready", "slash_swing", "windup", "slash", "slash_up", "slash_down", "focus",
+            "slash_ready", "windup", "slash", "slash_down", "focus",
             "art_great1", "art_great2", "art_great3", "art_great4", "art_great5", "art_great6", "art_great7", "art_great8",
             "art_dash1", "art_dash2", "art_dash3", "art_dash4", "art_dash5",
             "art_cyclone1", "art_cyclone2", "art_cyclone3", "art_cyclone4", "art_cyclone5", "art_cyclone6",
@@ -81,8 +95,8 @@ namespace HazelKnight
             "quake_dive1", "quake_dive2", "quake_dive3", "quake_impact", "quake_press", "quake_lift", "quake_stand",
             "quake_shadow_dive1", "quake_shadow_dive2", "quake_shadow_dive3", "quake_shadow_hit",
             "quake_shadow_press", "quake_shadow_surge", "quake_shadow_rebound", "quake_shadow_lift", "quake_shadow_clear",
-            "slash_follow", "slash_return", "up_ready", "up_follow", "up_return",
-            "down_ready", "down_follow", "down_follow_nail", "down_release", "down_return",
+            "slash_follow", "up_ready", "up_follow", "up_return",
+            "down_ready", "down_follow_nail", "down_release", "down_return",
             "dream_draw1", "dream_draw2", "dream_draw3", "dream_draw4",
             "dream_charge1", "dream_charge2", "dream_charge3", "dream_charge4",
             "dream_charge5", "dream_charge6", "dream_charge7",
@@ -98,7 +112,7 @@ namespace HazelKnight
             "lantern_breath_in1", "lantern_breath_in2", "lantern_breath_hold", "lantern_breath_out1", "lantern_breath_out2",
             "lantern_run1", "lantern_run2", "lantern_run3", "lantern_run4",
             "lantern_run5", "lantern_run6", "lantern_run7", "lantern_run8",
-            "wall_hold1", "wall_hold2", "wall_hold3", "wall_hold4", "wall_load", "wall_push", "wall_release",
+            "wall_hold1", "wall_load", "wall_push", "wall_release",
             "wall_slide1", "wall_slide2", "wall_slide3", "wall_slide4", "wall_impact",
             "swim_entry1", "swim_entry2", "swim_entry3", "swim_entry4",
             "swim_float1", "swim_float2", "swim_float3", "swim_1", "swim_2", "swim_3", "swim_4", "swim_5",
@@ -114,18 +128,51 @@ namespace HazelKnight
 
         // The first six frames lead into the original clip's seven-frame loop.
         private static readonly string[] RunFrames = {
-            "idle", "run_ready", "run_push", "run1", "run2", "run1",
-            "run2", "run3", "run3", "run4", "run1", "run4", "run1"
+            "idle", "run_ready", "run_push", "run1", "run2", "stride6",
+            "stride0", "stride1", "stride2", "stride3", "stride4", "stride5", "stride6"
         };
-
+        private static readonly string[] SprintFrames = {
+            "run_ready", "run_push", "run1", "stride6",
+            "stride0", "stride1", "stride3", "stride4", "stride5", "stride6"
+        };
         private static readonly string[] WalkCycle = {
             "walk1", "walk2", "walk2", "walk3", "walk4", "walk4", "walk1"
         };
 
-        private static readonly string[] RunStop = { "run_brake", "run_brake", "run_settle", "run_settle", "idle", "idle" };
+        private static readonly string[] RunStop = { "stop_catch", "run_brake", "stop_sway", "run_settle", "idle", "idle" };
+        private static readonly string[] DashStop = { "dash_plant", "dash_rise", "stop_sway", "run_settle" };
+        private static readonly string[] DashRun = { "dash_plant", "dash_step", "stride0", "stride1" };
+        private static readonly string[] DashAir = { "dash_brake", "dash_drift", "fall_tip", "fall_release" };
+
+        internal static Motion DashExit(int frame, bool airborne, bool moving)
+        {
+            if (airborne) return new Motion(DashAir[Mathf.Min(frame, DashAir.Length-1)], floor: AirFloor);
+            return GroundSequence(moving ? DashRun : DashStop, frame);
+        }
+
         private static readonly string[] DownDash = {
             "quake_antic2", "down_dash_tip", "down_dash_fast", "down_dash_flow", "down_dash_fast"
         };
+        private static readonly string[] Recoil = {
+            "hit_snap", "hit_arch", "hit_arch", "hurt", "hit_drop", "hit_brace", "land", "stand_up"
+        };
+        private static readonly string[] MapSteps = {
+            "map_step0", "map_step1", "map_step2", "map_step3",
+            "map_step4", "map_step5", "map_step6", "map_step7"
+        };
+        private static readonly string[] Wind = { "wind0", "wind1", "wind2", "wind3", "wind1" };
+        private static readonly string[] LookUp = { "glance_up", "gaze_up", "up", "up", "gaze_up", "gaze_up" };
+        private static readonly string[] LookDown = { "glance_down", "down", "gaze_down", "gaze_down", "down", "down" };
+        private static readonly string[] WeakIdle = {
+            "hit_brace", "cushion", "weak_low", "weak_low", "weak_draw", "weak_high",
+            "weak_high", "weak_draw", "weak_low", "weak_low", "weak_low", "weak_low"
+        };
+        private static readonly string[] Landing = { "touch", "cushion", "stand_up" };
+        private static readonly string[] HardLanding = {
+            "touch", "impact", "crumple", "crumple", "impact_hold", "impact_hold",
+            "impact_hold", "cushion", "land", "stand_up"
+        };
+        private static readonly string[] HeavyLanding = { "impact", "crumple", "impact_hold", "cushion" };
         private static readonly string[] DownDashLand = { "pickup_low", "pickup_recoil", "pickup_lean", "pickup_nod" };
         private static readonly string[] ShadeDash = {
             "shade_dash_open", "shade_dash_cast", "shade_dash_fast", "shade_dash_fast",
@@ -146,7 +193,11 @@ namespace HazelKnight
         private static readonly string[] SoulCast = {
             "soul_draw", "soul_burst", "soul_push", "soul_stream", "soul_release", "soul_recover"
         };
-        private static readonly string[] SlashFrames = { "slash_ready", "slash_follow", "slash_follow" };
+        private static readonly string[] SlashFrames = { "slash_ready", "slash_follow", "slash_fold", "reverse_ready", "reverse_ready" };
+        private static readonly string[] ReverseFrames = { "reverse_ready", "reverse_hit", "reverse_end", "pivot", "front" };
+        private static readonly string[] AirSlash = { "mid_slash_ready", "mid_slash_follow", "mid_slash_fold", "mid_reverse_ready", "mid_reverse_ready" };
+        private static readonly string[] AirReverse = { "mid_reverse_ready", "mid_reverse_hit", "mid_reverse_end", "jump_lift", "jump_float" };
+        private static readonly string[] AirUp = { "mid_up_ready", "mid_up_follow", "mid_up_follow", "mid_up_return", "mid_up_return" };
         private static readonly string[] WallSlashFrames = { "windup", "slash", "slash_follow" };
         private static readonly string[] GreatSlash = {
             "art_great1", "art_great2", "art_great3", "art_great4", "art_great5", "art_great6", "art_great7", "art_great8"
@@ -203,12 +254,12 @@ namespace HazelKnight
             "down_ready", "slash_down", "down_follow_nail", "down_release", "down_return", "fall_release"
         };
         private static readonly string[] JumpFrames = {
-            "jump_push", "jump_collect", "jump_tuck", "jump_tuck", "jump_apex", "jump_apex",
-            "jump_apex", "fall_release", "fall_release", "air_fall", "air_fall", "air_fall"
+            "jump_push", "jump_collect", "jump_tuck", "jump_lift", "jump_float", "jump_apex",
+            "fall_tip", "fall_release", "fall_sweep", "air_fall", "fall_flutter", "fall_flare"
         };
         private static readonly string[] WingJumpFrames = {
             "wing_gather", "wing_tuck", "wing_kick", "wing_extend",
-            "wing_float", "wing_settle", "wing_release", "air_fall"
+            "wing_float", "wing_settle", "wing_release", "wing_return"
         };
         private static readonly string[] QuakeAntic = {
             "quake_antic1", "quake_antic2", "quake_antic3", "quake_antic4", "quake_antic5"
@@ -229,7 +280,10 @@ namespace HazelKnight
             "quake_shadow_lift", "quake_shadow_lift", "quake_shadow_clear", "quake_stand", "quake_stand", "idle"
         };
         private static readonly string[] WallSlideFrames = { "wall_slide1", "wall_slide2", "wall_slide3", "wall_slide4" };
-        private static readonly string[] WallJump = { "wall_push", "wall_release", "wall_release" };
+        private static readonly string[] WallJump = {
+            "wall_push", "wall_release", "wall_open", "jump_lift", "jump_lift",
+            "jump_float", "jump_float", "jump_apex", "jump_apex"
+        };
         private static readonly string[] SuperDashFrames = { "sd_grub1", "sd_grub2", "sd_grub3", "sd_grub4" };
         private static readonly string[] SuperDashCharge = {
             "sd_crouch1", "sd_crouch1", "sd_crouch2", "sd_crouch3", "sd_crouch2", "sd_crouch3", "sd_crouch3", "sd_crouch3"
@@ -311,7 +365,8 @@ namespace HazelKnight
         internal static bool IsAttackTail(string clip, int frame)
         {
             if (!IsGroundStrike(clip)) return false;
-            return frame >= (clip == "UpSlash" ? UpFrames.Length : SlashFrames.Length);
+            // Moving attacks may resume their stride once the blade is hidden.
+            return frame >= (clip == "UpSlash" ? UpFrames.Length : 3);
         }
 
         internal const float BreathPeriod = 2.30f;
@@ -343,24 +398,25 @@ namespace HazelKnight
             return new Motion(poses[Mathf.Min(frame, poses.Length - 1)], floor: AirFloor);
         }
 
-        public static Motion Select(string clip, int frame, int count, string sprite, float unnCrawlPhase = 0f)
+        public static Motion Select(string clip, int frame, int count, string sprite, float unnCrawlPhase = 0f, bool airborne = false)
         {
             var phase = frame / (float)Mathf.Max(1, count - 1);
             switch (clip)
             {
                 case "Idle":
-                case "Idle Wind":
-                    return new Motion("idle", floor: -1.40625f);
+                    return new Motion("idle", floor: GroundFloor);
+                case "Idle Wind": return GroundSequence(Wind, frame);
                 case "Run": return Gait(false, frame % RunFrames.Length);
-                case "Sprint": return Gait(false, RunLoopStart + frame % GaitLoopLength);
+                case "Sprint": return GroundSequence(SprintFrames, frame);
                 case "Walk": return Gait(true, frame % WalkCycle.Length);
                 case "Run To Idle": return new Motion(RunStop[Mathf.Min(frame, RunStop.Length - 1)], floor: -1.40625f);
                 case "Airborne": return new Motion(JumpFrames[Mathf.Min(frame, JumpFrames.Length - 1)], floor: AirFloor);
                 case "Double Jump":
                     return new Motion(WingJumpFrames[Mathf.Min(frame, WingJumpFrames.Length - 1)], floor: AirFloor);
-                case "Fall": return new Motion("air_fall", floor: AirFloor);
-                case "Land": case "HardLand": case "Super Hard Land":
-                    return new Motion(phase < 0.67f ? "land" : "idle", scale: 0.96f + 0.04f * phase);
+                case "Fall": return new Motion(JumpFrames[6 + Mathf.Min(frame, 5)], floor: AirFloor);
+                case "Land": return GroundSequence(Landing, frame);
+                case "HardLand": return GroundSequence(HardLanding, frame);
+                case "Super Hard Land": return GroundSequence(HeavyLanding, frame);
                 case "Dash Down Land":
                     return new Motion(DownDashLand[Mathf.Min(frame, DownDashLand.Length - 1)], floor: GroundFloor);
                 case "Dash Down":
@@ -379,11 +435,11 @@ namespace HazelKnight
                 case "SD Charge Ground End":
                     return new Motion(SuperDashChargeEnd[Mathf.Min(frame, SuperDashChargeEnd.Length - 1)], floor: GroundFloor);
                 case "Slug Down":
-                    return frame < UnnDown.Length ? Pickup(UnnDown, frame) : Pickup(UnnIdle[0], frame - UnnDown.Length);
+                    return frame < UnnDown.Length ? GroundSequence(UnnDown, frame) : GroundSequence(UnnIdle[0], frame - UnnDown.Length);
                 case "Slug Up":
-                    return Pickup(UnnUp, frame);
+                    return GroundSequence(UnnUp, frame);
                 case "Slug Idle": case "Slug Idle B": case "Slug Idle S": case "Slug Idle BS":
-                    return Pickup(UnnIdle[UnnStyle(clip)], frame);
+                    return GroundSequence(UnnIdle[UnnStyle(clip)], frame);
                 case "Slug Walk": case "Slug Walk Quick": case "Slug Walk S": case "Slug Walk S Quick":
                 case "Slug Walk B": case "Slug Walk B Quick": case "Slug Walk BS": case "Slug Walk BS Quick":
                     return UnnCrawl(UnnStyle(clip), unnCrawlPhase);
@@ -391,12 +447,12 @@ namespace HazelKnight
                 case "Slug Turn B": case "Slug Turn B Quick": case "Slug Turn BS": case "Slug Turn BS Quick":
                     int style = UnnStyle(clip);
                     var turn = UnnTurn[style];
-                    return frame < turn.Length ? Pickup(turn, frame) :
+                    return frame < turn.Length ? GroundSequence(turn, frame) :
                         UnnCrawl(style, unnCrawlPhase);
                 case "Slug Burst": case "Slug Burst B": case "Slug Burst S": case "Slug Burst BS":
                     int healStyle = UnnStyle(clip);
                     var heal = UnnHeal[healStyle];
-                    return frame < heal.Length ? Pickup(heal, frame) : Pickup(UnnIdle[healStyle], frame - heal.Length);
+                    return frame < heal.Length ? GroundSequence(heal, frame) : GroundSequence(UnnIdle[healStyle], frame - heal.Length);
                 case "Shadow Dash":
                     return new Motion(ShadeDash[Mathf.Min(frame, ShadeDash.Length - 1)], floor: GroundFloor);
                 case "Shadow Dash Sharp":
@@ -405,13 +461,17 @@ namespace HazelKnight
                     return new Motion(ShadeDown[Mathf.Min(frame, ShadeDown.Length - 1)], floor: AirFloor);
                 case "Shadow Dash Down Sharp":
                     return new Motion(SharpDown[Mathf.Min(frame, SharpDown.Length - 1)], floor: AirFloor);
-                case "Dash To Idle": return new Motion(frame == 0 ? "dash_brake" : frame == 1 ? "run_settle" : "idle", floor: -1.40625f);
+                case "Dash To Idle": return DashExit(frame, airborne, false);
                 case "Slash": case "SlashAlt":
-                    return Strike(SlashFrames, frame, "idle", -0.025f, GroundFloor);
+                    if (airborne)
+                        return Strike(clip == "Slash" ? AirSlash : AirReverse, frame, "air_fall", -0.025f, AirFloor);
+                    return Strike(clip == "Slash" ? SlashFrames : ReverseFrames, frame, "idle", -0.025f, GroundFloor);
                 case "Wall Slash":
                     return frame < WallSlashFrames.Length ? Strike(WallSlashFrames, frame, "wall_hold1", -0.06f, WallFloor)
                         : new Motion("wall_hold1", x: WallOffset, floor: WallFloor);
-                case "UpSlash": return Strike(UpFrames, frame, "idle", 0.015f, -1.40625f);
+                case "UpSlash":
+                    return airborne ? Strike(AirUp, frame, "air_fall", .015f, AirFloor)
+                        : Strike(UpFrames, frame, "idle", .015f, GroundFloor);
                 case "DownSlash": return Strike(DownFrames, frame, "air_fall", 0, AirFloor);
                 case "NA Big Slash": return NailArt(GreatSlash, frame);
                 case "NA Dash Slash": return NailArt(DashSlash, frame);
@@ -445,15 +505,29 @@ namespace HazelKnight
                     return new Motion(FocusHeal[Mathf.Min(frame, FocusHeal.Length - 1)], floor: GroundFloor);
                 case "Focus End":
                     return new Motion(FocusEnd[Mathf.Min(frame, FocusEnd.Length - 1)], floor: GroundFloor);
-                case "LookUp": case "LookUpEnd": case "LookUpToIdle": case "Look At King":
-                    return new Motion(clip == "LookUpToIdle" && phase > 0.6f ? "idle" : "up");
-                case "LookDown": return new Motion(frame == 0 ? "idle" : "down", floor: -1.40625f);
+                case "LookUp": case "Look At King": return GroundSequence(LookUp, frame);
+                case "LookDown": return GroundSequence(LookDown, frame);
+                case "LookUpEnd": case "LookUpToIdle":
+                    return new Motion(frame == 0 ? "glance_up" : "idle", floor: GroundFloor);
                 case "LookDownEnd": case "LookDownToIdle":
-                    return new Motion(phase < 0.5f ? "down" : "idle", floor: -1.40625f);
-                case "Sit": case "Sit Lean": case "Sit Idle": case "Sit Fall Asleep": case "Sitting Asleep": case "Wake To Sit":
-                    return new Motion(clip == "Sit" && frame == 0 ? "land" : "sit");
-                case "Wake": case "Get Off": case "Respawn Wake":
-                    return new Motion(phase < 0.65f ? "sit" : phase < 0.88f ? "recover" : "idle");
+                    return new Motion(frame == 0 ? "glance_down" : "idle", floor: GroundFloor);
+                case "Sit": return new Motion(frame == 0 ? "land" : frame == 1 ? "sit_lean" : "sit");
+                case "Sit Idle": return new Motion("sit");
+                case "Sit Lean": return new Motion(frame == 0 ? "sit" : frame == 1 ? "sit_lean" : "sit_nod");
+                case "Sit Fall Asleep": return new Motion(frame == 0 ? "sit_nod" : "sit_sleep");
+                case "Sitting Asleep": return new Motion("sit_sleep");
+                case "Wake": case "Wake To Sit": case "Respawn Wake": case "Get Off":
+                    // Respawn may hold the first sleeping frame for a long time.
+                    switch (sprite)
+                    {
+                        case "wake0000": return new Motion("sit_sleep");
+                        case "wake0001": return new Motion("sit_nod");
+                        case "wake0002": case "sit0003": return new Motion("sit_lean");
+                        case "sit0004": case "land0000": return new Motion("land");
+                        case "land0001": return new Motion("stand_up");
+                        case "land0002": return new Motion("idle");
+                        default: return new Motion("sit");
+                    }
                 case "Prostrate": return new Motion("prone");
                 case "Wake Up Ground": case "Prostrate Rise": case "Hazard Respawn": case "GetUpToIdle":
                     return new Motion(sprite == "idle_still_020000" ? "idle" : phase < 0.57f ? "prone" : phase < 0.84f ? "recover" : "land");
@@ -465,16 +539,22 @@ namespace HazelKnight
                 case "Death": case "Spike Death": case "Spike Death Antic": case "Acid Death": case "Death Dream":
                     return new Motion(phase < 0.24f ? "hurt" : "prone", opacity: phase > 0.82f ? Mathf.Max(0, (1 - phase) / 0.18f) : 1);
                 case "Death Head Normal": case "Death Head Cracked": return default(Motion);
-                case "Recoil": case "Stun": return new Motion("hurt", x: 0.08f - phase * 0.07f, y: 0.035f);
-                case "Idle Hurt": return new Motion(phase < 0.17f ? "hurt" : "down", scale: 0.97f);
-                case "Turn": case "TurnToIdle": return new Motion(frame == 0 ? "front" : "idle");
+                case "Recoil":
+                    if (airborne && frame >= 5) return new Motion(frame == 5 ? "hit_drop" : "air_fall", floor: AirFloor);
+                    return new Motion(Recoil[Mathf.Min(frame, Recoil.Length-1)], floor: airborne ? AirFloor : GroundFloor);
+                case "Stun": return new Motion("hurt", y: .035f);
+                case "Idle Hurt": return GroundSequence(WeakIdle, frame);
+                case "Turn": case "TurnToIdle":
+                    return new Motion(frame == 0 ? "pivot" : frame == 1 ? "turn_catch" : "idle", floor: GroundFloor);
                 case "TurnToBG": case "TurnFromBG":
                     return new Motion(frame == 1 ? "front" : ((frame > 1) == (clip == "TurnToBG") ? "back" : "idle"));
                 case "Enter": return new Motion(phase < 0.18f ? "back" : "back_walk", scale: 1 - phase * 0.10f);
                 case "Exit": case "Exit Door To Idle": return new Motion(phase < 0.28f ? "front" : "idle");
-                case "Sit Map Open": case "Sit Map Close": return new Motion(phase < 0.18f ? "sit" : "sit_map");
-                case "Map Open": case "Map Idle": case "Map Walk": case "Map Turn": case "Map Update":
-                    return new Motion("map", y: clip == "Map Walk" ? 0.04f * (frame % 2) : 0);
+                case "Sit Map Open": return new Motion(frame == 0 ? "sit_lean" : "sit_map");
+                case "Sit Map Close": return new Motion(frame < 3 ? "sit_map" : frame == 3 ? "sit_lean" : "sit");
+                case "Map Walk": return GroundSequence(MapSteps, frame);
+                case "Map Open": case "Map Idle": case "Map Turn": case "Map Update":
+                    return new Motion("map");
                 case "Map Away": return new Motion(frame == 0 ? "map" : "idle");
                 case "Lantern Idle": return new Motion("lantern", floor: GroundFloor);
                 case "Lantern Run": return new Motion(LanternRunFrames[frame % LanternRunFrames.Length], floor: GroundFloor);
@@ -484,7 +564,8 @@ namespace HazelKnight
                     return new Motion(frame >= WallSlideFrames.Length ? "wall_load" : WallSlideFrames[frame],
                         x: WallOffset, floor: WallFloor);
                 case "Walljump":
-                    return new Motion(frame < WallJump.Length ? WallJump[frame] : "rise", floor: WallFloor);
+                    return new Motion(WallJump[Mathf.Min(frame, WallJump.Length-1)],
+                        floor: frame < 2 ? WallFloor : AirFloor);
                 case "Surface In":
                     return EnterWater(Mathf.Min(frame, SurfaceEntry.Length - 1));
                 case "Surface Idle":
@@ -517,19 +598,19 @@ namespace HazelKnight
                 case "Scream 2": return new Motion(ShriekFrames[Mathf.Min(frame, ShriekFrames.Length - 1)],
                     floor: AirFloor);
                 case "Scream End 2": return new Motion("shriek_release", floor: AirFloor);
-                case "Collect Normal 1": return Pickup(PickupBow, frame);
-                case "Collect Normal 2": return Pickup(PickupFlash, frame);
-                case "Collect Normal 3": return Pickup(PickupRise, frame);
+                case "Collect Normal 1": return GroundSequence(PickupBow, frame);
+                case "Collect Normal 2": return GroundSequence(PickupFlash, frame);
+                case "Collect Normal 3": return GroundSequence(PickupRise, frame);
                 case "Collect Magical 1": return new Motion("pickup_float", floor: GroundFloor);
-                case "Collect Magical 2": case "Collect Heart Piece": return Pickup(PickupMagic, frame);
-                case "Collect Magical 3": case "Collect Magical 3b": return Pickup(PickupMagicOpen, frame);
+                case "Collect Magical 2": case "Collect Heart Piece": return GroundSequence(PickupMagic, frame);
+                case "Collect Magical 3": case "Collect Magical 3b": return GroundSequence(PickupMagicOpen, frame);
                 case "Collect Magical Fall":
                     return new Motion(frame < 2 ? "pickup_fold" : "air_fall", floor: GroundFloor);
                 case "Collect Magical Land":
                     return new Motion(frame == 0 ? "pickup_land" : "pickup_hold", floor: GroundFloor);
                 case "Collect Heart Piece End":
                     return new Motion(frame == 0 ? "pickup_open" : "pickup_fold", floor: GroundFloor);
-                case "Collect Shadow": return Pickup(PickupShadow, frame);
+                case "Collect Shadow": return GroundSequence(PickupShadow, frame);
                 case "Collect SD 1":
                     return new Motion(frame < 2 ? "pickup_ready" : "pickup_hold", floor: GroundFloor);
                 case "Collect SD 2":
@@ -539,8 +620,8 @@ namespace HazelKnight
                     return new Motion(frame < 2 ? "pickup_land" : "pickup_hold", floor: GroundFloor);
                 case "Collect Acid":
                     if (frame < 5) return new Motion("pickup_hold", floor: GroundFloor);
-                    return Pickup(PickupStand, frame - 5);
-                case "Collect StandToIdle": return Pickup(PickupStand, frame);
+                    return GroundSequence(PickupStand, frame - 5);
+                case "Collect StandToIdle": return GroundSequence(PickupStand, frame);
                 case "Challenge Start": return new Motion(frame < 5 ? "up" : "raise", floor: GroundFloor);
                 case "Challenge End":
                     return new Motion(phase < 0.65f ? "raise" : "idle");
@@ -553,7 +634,7 @@ namespace HazelKnight
             }
         }
 
-        private static Motion Pickup(string[] frames, int frame)
+        private static Motion GroundSequence(string[] frames, int frame)
         {
             return new Motion(frames[Mathf.Min(frame, frames.Length - 1)], floor: GroundFloor);
         }
@@ -597,7 +678,7 @@ namespace HazelKnight
         private static Motion UnnCrawl(int style, float phase)
         {
             var walk = UnnWalk[style];
-            return Pickup(walk, (int)(phase * walk.Length));
+            return GroundSequence(walk, (int)(phase * walk.Length));
         }
 
         private static Motion NailArt(string[] frames, int frame)

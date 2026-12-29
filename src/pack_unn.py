@@ -69,6 +69,11 @@ def back_details(canvas, x, y, width, style):
             cx = x + round(width * portion)
             cy = y - rise - (12 if shell else 0)
             base = y - 10 if shell else y + 18
+            if not shell:
+                # Register to the actual back at this phase of the stride.
+                while base < GROUND - 1 and canvas.getpixel((cx, base))[3] < 200:
+                    base += 1
+                base += 3
             pen.rounded_rectangle((cx - 4, cy + 3, cx + 5, base), 3, fill='#c4cbad', outline=ink, width=2)
             pen.ellipse((cx - radius, cy - radius // 2, cx + radius, cy + 6),
                         fill='#726b86', outline=ink, width=2)
@@ -203,9 +208,9 @@ def resting_head(image, front=False):
     return tucked
 
 
-def unn_poses(poses):
-    profile = resting_head(poses['idle'][0])
-    front = resting_head(poses['front'][0], front=True)
+def unn_poses(poses, body_only=False):
+    profile = Image.new("RGBA", (121, 169)) if body_only else resting_head(poses['idle'][0])
+    front = Image.new("RGBA", (124, 169)) if body_only else resting_head(poses['front'][0], front=True)
     body = lower_tail(rgba(ART / 'grub-body.png'))
 
     yield 'unn_down1', *squash(poses['focus_bend'], 1.03, .91)

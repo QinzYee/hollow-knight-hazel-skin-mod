@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf-8><title>灰泽满 · Test 50 刀光</title>
+<style>body{margin:14px auto;width:1170px;font:15px 'Microsoft YaHei';background:#101929;color:#edf6ff}header{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px}b{font-size:21px}button,select{background:#26374a;color:white;padding:6px 12px;border:1px solid #51677e;border-radius:5px;font:inherit}small{color:#aec8d9}</style>
+<header><b>刀光　<small>TEST 50　 /　原版与灰泽满</small></b><div>
+<select id="mode"><option>普通</option><option>螳螂</option><option>愤怒</option></select>
+<button id="play">播放</button> <button id="step">下一帧</button> <button id="slow">慢放</button> <button id="flip">反向</button> <button id="bg">换背景</button></div></header>
+<canvas width="1170" height="820"></canvas>
+<script>
+const clips=CLIPS,keys=KEYS,atlas=new Image(),g=document.querySelector('canvas').getContext('2d');
+let frame=2,running=false,speed=25,mirror=false,bright=false,last=0;
+let mode=document.querySelector('#mode'),play=document.querySelector('#play');
+function load(im,src){return new Promise(ok=>{im.onload=ok;im.src=src})}
+Promise.all([load(atlas,'PACKED'),...clips.flatMap(c=>c.frames.map(f=>load(f.im=new Image(),'../../../art/original-vfx/'+f.file)))]).then(()=>{draw();requestAnimationFrame(tick)});
+function draw(){
+ g.fillStyle='#101929';g.fillRect(0,0,1170,820);g.textAlign='center';g.font='bold 15px Microsoft YaHei';
+ for(let d=0;d<4;d++){
+  let c=clips[d*3+mode.selectedIndex],f=c.frames[frame],i=f?keys.indexOf(f.sprite):-1;
+  let x=d%2*588,y=Math.floor(d/2)*314;
+  g.fillStyle='#233348';g.fillRect(x,y,582,39);g.fillStyle='#e4edff';
+  g.fillText(['横斩一','横斩二','上劈','下劈'][d]+'   /   原版',x+145,y+25);
+  g.fillStyle='#aff0d8';g.fillText('灰泽满',x+437,y+25);
+  for(let side=0;side<2;side++){
+   g.fillStyle=bright?'#879bac':'#354560';g.fillRect(x+side*292,y+41,290,266);
+   g.save();g.translate(x+side*292+145+(d<2?(mirror?-50:50):0),y+174);g.scale(mirror?-1:1,1);
+   if(f&&i>=0){
+     let [l,b,r,t]=f.worldBounds;
+     if(!side)g.drawImage(f.im,l*64,-t*64,(r-l)*64,(t-b)*64);
+     else g.drawImage(atlas,i%7*288,Math.floor(i/7)*256,288,256,-184,-128,288,256);
+   }
+   g.restore();
+  }
+ }
+ g.fillStyle='#d2dfef';g.fillText('第 '+String(frame).padStart(2,'0')+' 帧   ·   '+(frame*25)+' ms     /     40 fps　　下方为同一帧的三种刀光',585,651);
+ for(let m=0;m<3;m++){
+  g.fillStyle='#233348';g.fillRect(392*m,671,386,145);g.fillStyle='#cde6ef';g.fillText(['普通','螳螂','愤怒'][m],392*m+56,745);
+  let f=clips[m].frames[frame],i=f?keys.indexOf(f.sprite):-1;
+  if(i>=0)g.drawImage(atlas,i%7*288,0,288,256,392*m+109,614,288,256);
+ }
+}
+function tick(t){if(running&&t-last>=speed){frame=(frame+1)%(clips[mode.selectedIndex].frames.length+5);last=t-(t-last)%speed;draw()}requestAnimationFrame(tick)}
+play.onclick=()=>{running=!running;play.textContent=running?'暂停':'播放';last=performance.now()};
+step.onclick=()=>{running=false;play.textContent='播放';frame=(frame+1)%clips[mode.selectedIndex].frames.length;draw()};
+mode.onchange=()=>{frame=2;draw()};
+slow.onclick=()=>{speed=speed===25?150:25;slow.textContent=speed===25?'慢放':'原速'};
+flip.onclick=()=>{mirror=!mirror;draw()};bg.onclick=()=>{bright=!bright;draw()};
+</script>

@@ -1,0 +1,340 @@
+﻿库,非空片段数,片段名
+resources.assets#20600,207,Idle / Dash / Airborne / SlashAlt / Run / Slash / SlashEffect / SlashEffectAlt / UpSlash / DownSlash / Land / HardLand / LookDown / LookUp / UpSlashEffect / DownSlashEffect / Death / SD Crys Grow / Death Head Normal / Death Head Cracked / Recoil / DN Charge / Lantern Idle / Acid Death / Spike Death / Hit Crack Appear / DN Cancel / Collect Magical 1 / Collect Magical 2 / Collect Magical 3 / Collect Normal 1 / Collect Normal 2 / Collect Normal 3 / NA Charge / Idle Wind / Enter / Roar Lock / Sit / Sit Lean / Wake / Get Off / Sitting Asleep / Prostrate / Prostrate Rise / Stun / Turn / Run To Idle / Focus / Focus Get / Focus End / Wake Up Ground / Focus Get Once / Hazard Respawn / Walk / Respawn Wake / Sit Fall Asleep / Map Idle / Map Away / Fall / TurnToIdle / Collect Magical Fall / Collect Magical Land / LookUpEnd / Idle Hurt / LookDownEnd / Collect Heart Piece / Collect Heart Piece End / Fireball1 Cast / Fireball Antic / SD Crys Idle / Scream 2 Get / Sit Map Open / Wake To Sit / Sit Map Close / Dash To Idle / Dash Down / Dash Down Land / Dash Effect / Lantern Run / Wall Slide / SD Charge Ground / SD Dash / SD Fx Charge / SD Charge Ground End / SD Fx Bling / SD Fx Burst / SD Hit Wall / Quake Antic / Quake Fall / Quake Land / Map Walk / SD Air Brake / SD Wall Charge / Double Jump / Double Jump Wings 2 / Fireball2 Cast / Map Open / NA Big Slash / NA Big Slash Effect / TurnToBG / NA Charged Effect / NA Cyclone / NA Cyclone End / NA Cyclone Start / Quake Fall 2 / Quake Land 2 / Scream / Scream End 2 / Scream End / Scream Start / Scream 2 / SD Break / SD Trail / SD Trail End / Shadow Dash / Shadow Dash Burst / Shadow Dash Down / Shadow Recharge / Wall Slash / DG Set Charge / Cyclone Effect / Cyclone Effect End / Surface Swim / Surface Idle / Surface In / DG Set End / Walljump / Walljump Puff / LookUpToIdle / ToProne / GetUpToIdle / Challenge Start / Collect Magical 3b / Challenge End / Collect SD 1 / Collect SD 2 / Collect SD 3 / Collect SD 4 / Thorn Attack / DN Slash Antic / DN Slash / Collect Shadow / NA Dash Slash / NA Dash Slash Effect / Slug Idle / UpSlashEffect M / DownSlashEffect M / SlashEffect M / Slug Walk Quick / Slug Turn / SlashEffectAlt M / SlashEffect F / SlashEffectAlt F / UpSlashEffect F / DownSlashEffect F / DN Start / Death Dream / Dreamer Land / Dreamer Lift / SD Crys Flash / SD Crys Shrink / DJ Get Land / Collect Acid / Shadow Dash Sharp / Shadow Dash Down Sharp / Slug Burst / Slug Down / Slug Up / Slug Turn Quick / Slug Walk / Slug Idle S / Slug Idle B / Slug Idle BS / Slug Turn B / Slug Turn B Quick / Slug Turn S / Slug Turn S Quick / Slug Turn BS / Map Update / Slug Burst B / Slug Burst S / Slug Burst BS / Slug Walk B / Slug Walk B Quick / Slug Walk S / Slug Walk S Quick / Sit Idle / Slug Walk BS / Slug Walk BS Quick / Slug Turn BS Quick / Collect SD 1 Back / Collect StandToIdle / TurnFromBG / Map Turn / Exit / Exit Door To Idle / Super Hard Land / LookDownToIdle / DG Warp Charge / DG Warp / DG Warp Cancel / DG Warp In / Surface InToIdle / Surface InToSwim / Sprint / Look At King / Spike Death Antic
+resources.assets#20637,2,Fly / Death
+resources.assets#20665,64,Health Empty / Health Idle / Health Break / Health Refill / Health Appear / Health Max Up / Blue Appear / Blue Idle / Blue Break / Blue Flash / Blue Break Fast / Coin Appear / Coin Idle / Coin Get / Coin Break / Coin Get Loop / Soul Burst / HUD Frame / Soul Orb Glow / V_3Quarter / V_Quarter / V_Empty / V_Half / V_Full / V_DownTo3Quarter / V_DownToEmpty / V_DownToHalf / V_DownToQuarter / V_UpTo3Quarter / V_UpToFull / V_UpToHalf / V_UpToQuarter / V_New / Hive Health Idle / Hive Health Break / Hive Health Recover1 / Hive Health Recover2 / Hive Health Refill / Soul Limiter Up / Hive Health Empty / Hive Health Appear / Hive Health Appear B / Hive Health Break B / Hive Health Idle B / Hive Health Recover1 B / Hive Health Recover2 B / Hive Health Refill B / Soul Limiter Idle / Soul Limiter Down / HUD Frame Idle / HUD Frame Cracked / HUD Frame CrackAppear / HUD Frame St / HUD Frame Idle St / HUD Frame Cracked St / Copy of HUD Frame Cracked / HUD Frame CrackAppear St / Health Bound / V_Bound / Soul Cap Full / Soul Cap Down / HUD Frame GG / HUD Frame Idle GG / God Finder Appear
+resources.assets#20695,2,Hit Crack Appear / Death Crack
+resources.assets#20724,14,Box Up / Box Down / Arrow Up / Arrow Down / Stop Up / Stop Down / Pointer Up / Fleur Top Up / Pointer Down / Fleur Bot Up / Fleur Bot Down / Fleur Top Down / Dream Up / Dream Down
+resources.assets#20843,4,Fill / Idle / Shrink / Drain
+resources.assets#20961,3,DN In / DN Get / DN Out
+resources.assets#21131,1,Fury Aura
+resources.assets#21298,20,Sword / Death Wave Infected / Block / Slash Impact 1 / Slash Impact 2 / Slam / Thunk / Splat / Health Get / Slash Ghost 1 / Slash Ghost 2 / Slash Shade / Impact Lines / Pierce Spike / Slash Ghost 2 Slow / Enemy Shot / Slam Fast / Thunk Fast / Nail Clash / Splat2
+resources.assets#21691,21,Hatch / Fly / Burst / TurnToFly / Attack / TurnToAttack / D Hatch / D Fly / D Attack / D TurnToAttack / D TurnToFly / Tele Start / Tele End / D Tele Start / D Tele End / Rest Start / Rest End / D Rest Start / D Rest End / Dreamgate In / Dreamgate Out
+resources.assets#21758,10,Appear / Impact / Break / Crack / UI Appear / UI Break 1 / UI Break 2 / UI Break 3 / UI Break 4 / Disappear
+resources.assets#21779,10,Entry Half / Entry Full / Entry Half Down / Entry Full Down / Journal Half / Journal Half Down / Journal Full / Journal Full Down / Map Writing / Map Complete
+resources.assets#21782,4,Fall / Land / Wobble / Break
+resources.assets#22431,1,Acid Armour
+resources.assets#22563,6,Air / Flop / Dung Air / Dung Antic / Air Black / Flop Black
+resources.assets#22564,1,Lamp_Bug_idle
+resources.assets#22801,30,Cast / Idle / Death / Depart / Fly / Slash Effect / Slash / Startle / TurnToFly / Slash Antic / Slash CD / Cast Antic / Death Start / Death Glow / Cast Charge / Cast Ring / Fireball / Fireball End / Appear / Retreat Start / Quake Antic / Retreat End / TurnToIdle / Quake Start / Quake / Quake Land / Scream Antic / Scream / Scream End / Scream Blast
+resources.assets#23262,6,Blast / Ball / Ball End / Impact / Wisp / Fireball Wall Impact
+resources.assets#23263,34,Blast / Ball / Ball End / Impact / Wisp / Fireball Wall Impact / White Wave / Quake Blast / White Wave Loop / Quake Charge / Quake Dash / Ball Lv2 / Blast Lv2 / Quake 2 Blast / Quake 2 Mega / Quake 2 Pillar / Quake 2 Trail / Scream1 / Scream1 Base / Scream2 / Scream2 Base / Sharp Flash / White Wave Default / Quake 1 Pillar / DN Charge / DN Antic / DN Slash / Shade Quake / White Wave Default Q / Sharp Shadow Impact / DG Set Charge / DG Set / DG Set Ready / DG Warp Charge
+resources.assets#23266,7,Small Idle / Small Air / Med Idle / Med Air / Large Idle / Large Air / Get
+resources.assets#23322,8,Inventory_Side_Arrow Up / Inventory_Fleur_Bottom Up / Inventory_Fleur_Bottom Down / Inventory_Fleur_Corner Up / Inventory_Fleur_Top Up / Inventory_Fleur_Corner Down / Inventory_Side_Arrow Down / Inventory_Fleur_Top Down
+resources.assets#23326,2,Idle / Walk
+resources.assets#23333,27,Rest Up / Rest Idle / Blank / Rest Down / Ascend Idle / Ascend Up / Ascend Down / Enter Idle / Enter Up / Enter Down / Warning_Fleur / Listen Up / Listen Down / Listen Idle / Up / Down / Idle / Yes_No_Bottom_Fleur Up / Yes_No_Bottom_Fleur Down / Yes_No_Top_Fleur Up / Yes_No_Top_Fleur Down / Stag_Map_Selection_Cursor / Stag_List_Selection_Cursor / Stag_Border_Top Up / Stag_Border_Top Down / Stag_Border_Bottom Up / Stag_Border_Bottom Down
+resources.assets#23373,3,Dash Puff / Jump Puff / Wall Puff
+resources.assets#23444,5,Bottom Appear / Top Appear / Bottom Disappear / Idle / Top Disappear
+resources.assets#23737,5,Plink / Plink Short / Focus Effect / Focus Effect End / Burst Effect
+resources.assets#23820,3,Idle / End / Impact
+resources.assets#23874,7,Ripple Acid / Caustics_acid / Splash_out_of_water / Splash_into_water / Ripple Water / Splash in Black / Splash Out Black
+resources.assets#24071,2,Dream Impact / Dream Impact Delay
+resources.assets#25178,37,Idle 4 / Idle 2 / Idle 1 / Antic 4 / Shoot 4 / Antic 2 / Shoot 2 / Sleep 4 / Wake 4 / Sleep 2 / Wake 2 / Sleep 1 / Wake 1 / Tele Out 4 / Tele In 4 / Tele Out 2 / Tele In 2 / Tele Out 1 / Tele In 1 / TurnToIdle 4 / TurnToIdle 2 / TurnToIdle 1 / Idle 3 / Antic 3 / Shoot 3 / Sleep 3 / Wake 3 / Tele In 3 / Tele Out 3 / TurnToIdle 3 / Fly 1 / Fly 2 / Fly 3 / Fly 4 / Burst / Flameball / Flameball Impact
+resources.assets#25661,12,Run / Launch / TurnToRun / Land / Attack / Leave / Climb / ClimbToRun / Idle / Turn / Sleep / Wake
+resources.assets#25788,3,Idle / Pillar / Impact
+resources.assets#25828,8,Form / Disappear / Idle / Block / Enemy Hit / Attack / Reform / Pulse
+sharedassets6.assets#1092,15,Plant 1 Idle / Plant 1 Flap / Plant 2 Idle / Plant 2 Flap / Cocoon Idle / Cocoon Sweat / Flapper Fly / Flapper Land / Scuttler Land / Scuttler Run / Spawn / Glob Fall / Glob Land / Glob Break / Glob Wobble
+sharedassets6.assets#1095,4,Idle / Drip / Impact / Fall
+sharedassets6.assets#1109,9,Idle / Idle Hit / Jump / Leave / Rest / Rest Hit / Turn Back / Silent / Rocket Antic
+sharedassets6.assets#1113,5,walk / turn / idle / Death Air / Death Land
+sharedassets6.assets#1148,4,Idle / Open / Burst / Opened
+sharedassets6.assets#1149,6,Idle 1 / Gleam 1 / Broken 1 / Idle 2 / Gleam 2 / Broken 2
+sharedassets6.assets#1150,8,Chase / Idle / Startle / Death Air / Death Land / Fly / TurnToFly / TurnToIdle
+sharedassets6.assets#1172,2,Bug / Glow
+sharedassets6.assets#1208,10,Dash Antic / Dash / Dash End / Death / Idle / Tele In / Tele Out / TurnToIdle / Throw Antic / Throw
+sharedassets6.assets#1247,2,Flash / Quick Flash
+sharedassets6.assets#1288,14,Pillar / Fireball / Ball Explode / Dash / Dash Antic / Flame Dash / Death / Idle / Tele In / TurnToIdle / Tele Out / Throw Antic / Throw / Dash End
+sharedassets7.assets#659,10,Fall / Land / Stand / Idle / Look Left / Look Right / Talk / Talk R / Talk L / Deepnest Distress
+sharedassets7.assets#660,12,Lever Idle / Lever Hit / Lever Activated / Bridge Down / Bridge Rise / Bridge Activated / Fence Down / Fence Rise / Fence Activated / Mage Door Idle / Mage Door Open 1 / Mage Door Open 2
+sharedassets7.assets#662,12,Idle / Turn Right / Reach / Reach To Slump / Slump / Turn Left / Talk Left / Talk Right / Reach To Idle / Idle Left / Flower / Shiver
+sharedassets7.assets#668,3,Idle Town / Town Talk / Town Talk End
+sharedassets7.assets#669,11,Body / Head Idle / Head LookLeft / Head LookRight / Blush / Head LookEnd / Head IdleSit / Body Sit / Sleep / Zote Fan / Zote Confused
+sharedassets7.assets#672,3,Look R / Look L / Accordion
+sharedassets7.assets#680,6,BG Bod / FG Bod / BG LookRight / FG LookLeft / BG LookLeft / FG LookRight
+sharedassets7.assets#690,6,Idle / Rush Down / Rush Up / Base Glow Up / Base Glow Down / Burst
+sharedassets7.assets#691,3,Idle / LookLeft / LookRight
+sharedassets9.assets#197,22,Toll Gate Idle / Toll Gate Open / Switch Idle / Switch Hit / Gate Idle / Gate Open / Gate Opened / Pillar Idle / Pillar Shake / Pillar Open / Pillar Opened / BG Opened / BG Close 1 / BG Open / BG Closed / BG Effect / BG Close 2 / Bone Gate Closed / Bone Gate Open / Bone Gate Close / Bone Gate Opened / Switch Activated
+sharedassets9.assets#202,12,Bell_stand / Bell_stand_appear / Bell_ring L / Box_disappear / Box_idle / Grate_disappear / Grate_idle / Bell_idle / Bell_ring R / Front / Box_disappear_quick / Toll Bench Appear
+sharedassets9.assets#204,4,Idle / Sleep / Arrive / Arrive_smoke
+sharedassets10.assets#543,6,Get 1 / Get 3 / Get 0 / Got 1 / Get 2 / Got 2
+sharedassets10.assets#562,5,Idle / Shop Start / Shop End / Talk Start / Talk End
+sharedassets10.assets#593,13,Fleur Appear / Fleur Disappear / Get 1 / Get 2 / Get 3 / Get 4 / Fuse / Get 0 / Got 1 / Got 2 / Got 3 / Got 4 / Head Move
+sharedassets10.assets#617,18,Shop_Menu_Bottom Up / Shop_Menu_Bottom Down / Shop_Figurehead_Mapperwife Up / Shop_Figurehead_Mapperwife Down / Shop_Figurehead_Sly Up / Shop_Figurehead_Sly Down / Shop_Menu_Top Up / Shop_Menu_Top Down / Shop_Figurehead_Slug Down / Shop_Figurehead_Slug Up / Shop_Figurehead_Banker Down / Shop_Figurehead_Banker Up / Leg Eater Up / Leg Eater Down / Nailsmith Up / Nailsmith Down / Relic Dealer Up / Relic Dealer Down
+sharedassets12.assets#483,7,Idle / Talk Shop Start / Talk Shop End / Look Right / Look Left / Talk Convo Start / Talk Convo End
+sharedassets13.assets#119,24,Talk / Idle / Shine Bod / Talk End / Shine Head Idle / Shine Head Talk Start / Shine Head Talk End / Bench Idle / Bench Talk / Bench Look / Bench HeroSit / Bench Look End / Bench Talk End / Spa Idle / Spa TalkL / Spa TalkL End / Spa TalkR / Spa TalkR End / Lake Idle / Lake Talk / Lake Talk End / Knight Sit / Knight Sit End / Spa Splash
+sharedassets13.assets#122,19,Battle Idle / Rest / Rest Talk / Roar / Rest Talk End / Bow / Rest Look / Talk / Paint Idle / Paint Talk / Paint Talk End / NM Model Idle / NM Model Talk / NM Model Talk End / NS Model Idle / NS Model Talk / NS Model Talk End / NS Painted Idle / NS Painted Talk
+sharedassets14.assets#37,2,Idle / TurnToIdle
+sharedassets16.assets#52,10,Flame / Idle / Look / Talk to Idle / Talk / Outside Idle / Keep Talking / Outside Talk / Outside Hit / Outside Fall
+sharedassets17.assets#217,10,Dazed / Wake / Sit Idle / Idle / Turn R / Turn L / Pray / Pray Rise / Bow / Bowing
+sharedassets19.assets#91,22,Idle / Turn / Jump / Evade / Fall / Run / Evade Antic / Soft Land / Jump Full / Point / Throw Side / Harpoon Side / Thread 1 / Thread 2 / Throw Side Start / Point End / TurnToIdle / Den Idle / Den Talk R / Den End R / Den Talk L / Den End L
+sharedassets19.assets#93,3,Idle / Shake / Break
+sharedassets21.assets#295,12,Idle / Startle / Talk Left / Talk Right / Return Left / Return Right / Mask Idle 1 / Mask Idle 2 / Mask Idle 3 / Mask Fall 1 / Mask Fall 2 / Mask Fall 3
+sharedassets22.assets#38,5,Rest / Wake / Idle / Talk / Bask
+sharedassets26.assets#56,33,Poggy Thorax / Base Glow Up / Base Glow Down / Burst / Rush Up / Rush Down / Marissa / 100_nail_warrior / atra / boss / Caspian / Chagax / Garro / Grasshopper bro 1 / Grasshopper bro 2 / Gravedigger / Grohac / Joni / Karina / Kcin / Magnus_the_Strong / Milly / Molten / Perpetos Noo / Revek / Wayner / Thistlewind / Waldie / Hex / Wyatt / BeeQueen / BeeQueenTurn / Revek Sad
+sharedassets27.assets#795,7,Attack Antic / Attack / Idle / Death Air / Death Land / Startle / TurnToIdle
+sharedassets27.assets#801,6,Broken 1 / Broken 2 / Idle 2 / Idle 1 / Gleam 1 / Gleam 2
+sharedassets28.assets#46,9,Approach / Idle / Retreat / Summon / Summon Start / Summon End / TurnR / TurnL / Shade Form
+sharedassets29.assets#29,8,Sleep / Wake / Idle / Hit / Turn / Look R / Talk / Talk R
+sharedassets30.assets#122,6,Idle L / Talk R / Idle R / Talk L / Turn L / Turn R
+sharedassets31.assets#268,9,Idle / Sit / Sit Talk / Sit Talk End / LookRight / LookLeft / Town Idle / Town LookLeft / Town LookRight
+sharedassets31.assets#272,3,Look R / Look L / Splash
+sharedassets32.assets#731,17,Attack / Attack Projectile / Evade / Idle / Mining / Pickaxe Shatter / Roll Antic / Roll Throw / Run / Slash / Slash Antic / Slash Recover / Startle / Turn / Turn B / Death Air / Death Land
+sharedassets32.assets#733,5,Idle / Attack Antic / Attack / Death Air / TurnToFly
+sharedassets32.assets#734,5,Idle / Retracted / Expand / Retract / Expanded
+sharedassets32.assets#745,4,Idle / Impact / Shockwave / Shockwave Spurt
+sharedassets32.assets#765,16,Fly / Sleep / Gurgle Loop / Gurgle Once / Charge Recover / Charge Antic / Charge / Slam Down / Slam Up / Death / Fall / Wiggle / Wake / Burst / Stop / Slam End
+sharedassets32.assets#779,3,Idle / Still / Cheer
+sharedassets32.assets#800,13,Roll / Antic / Attack / Grumble / Get Up / Fall / Roar / Death Land / Turn / Wound Air / Idle / Recover / TurnToIdle
+sharedassets32.assets#829,12,Fly / Idle / Snap Antic / Startle / Idle Hit / Roar / Swoop / Snap / Swoop Antic / Death / Death Fall / Turn Fly
+sharedassets32.assets#836,4,Death Land / Fly / Turn / Death Air
+sharedassets32.assets#843,30,Attack1 A / Attack 3 / Idle / Walk / Shield Front / Shield Front Bump / Shield Top / Shield Top Bump / Turn / Death Air / Death Land / Death Shield / Death Sword / Unshield Front /  / Unshield Top / Sword Thunk / Attack1 L / Attack1 S / Attack1 CD / Attack3 A1 / Attack3 L1 / Attack3 S1 / Attack3 CD1 / Attack3 L2 / Attack3 CD2 / Attack3 L3 / Attack3 S3 / Attack3 CD3 / Walk R
+sharedassets32.assets#845,7,Start / Stop / Idle / Roll / Death Air / Death Land / Death End
+sharedassets32.assets#848,4,Idle / Antic / Expand / Retract
+sharedassets33.assets#803,7,Attack / Idle / Jump Attack / Turn / Walk / Death Air / Death Land
+sharedassets33.assets#808,9,Burst / Death Land / Idle / IdleToRun / Run / TurnToRun / Death Air / Burst 2 / WallRun
+sharedassets33.assets#826,12,Death Air / Idle / Pursue Attack / Pursue / Turn To Idle / Wall Rest / Death Land / Wall Startle / Slash Antic / Slash Forward / Slash / Slash Recover
+sharedassets33.assets#834,4,Jump / Idle / Flap / Death
+sharedassets33.assets#849,4,Fly / Death Air / Attack / Death Land
+sharedassets33.assets#856,3,Idle / Jump / Death
+sharedassets33.assets#899,17,Idle / Attack / Death Air / Jump Attack / Turn / Run / Death Land / Walk / Turn B / Jump Antic / Jump Air / Jump Attack 2 / Startle / Charge Antic / Charge / Charge End / Spawn
+sharedassets33.assets#908,6,Dive / Idle / Idle To Dive / Death Skull / Idle 2 / Flare
+sharedassets33.assets#935,7,Idle / Attack Antic / Run / Turn / Walk / Death / Death Land
+sharedassets33.assets#940,8,Fly / Shoot Antic / Shoot / Shoot CD / Turn Fly / Bounce / Death Air / Death Land
+sharedassets33.assets#942,7,Attack Antic / Attack / Idle / Death Air / Death Land / Startle / TurnToIdle
+sharedassets33.assets#963,11,Cry / Idle / Freed / Bottle Idle / Bottle Shatter / Cry Turn / Home Idle / Home Bounce / Home Look / Home Wave / Freed Fake
+sharedassets34.assets#881,14,Cast / Death Land / Idle / Death Air / Turn To Idle / Cast End / Fire Start / Fire / Blast Effect / Orb Appear / Orb Idle / Teleport Out / Teleport In / Impact
+sharedassets34.assets#893,8,Body Death / Body / Death Chunk / Head Death / Head / Tail Death / Tail / 
+sharedassets34.assets#926,7,Death Air / Chase / Idle / Startle / TurnToFly / Death Land / TurnToIdle
+sharedassets34.assets#936,6,Fly / Shot End / Shoot Antic / TurnToFly / Shot / Shoot
+sharedassets34.assets#977,6,Spawn / Idle / TurnToIdle / Chase / TurnToChase / Death
+sharedassets34.assets#1059,19,Attack Antic / Death / Jump Antic / Idle / Jump / Turn / Up Attack Slash / Walk / Attack 1 / Attack 2 / Attack Recover / Up Attack Recover / Spawn / DSlash Antic / DSlash / Walk B / Up Attack Antic / DSlash Land / Dash Effect
+sharedassets34.assets#1060,8,Cast / Death Land / Idle / Turn To Idle / Death Air / Cast End / Teleport In / Teleport Out
+sharedassets34.assets#1062,21,Arm Idle / Arm Swipe Antic / Head Idle / Head Spit / Body Idle / Body Walk / Dummy Jump / Dummy Land / Dummy Intro Jump / Dummy Lurk / Dummy Intro Land / Dummy Shoot Antic / Dummy Roar / Dummy Blank / Idle Turn / Arm Swipe / Arm Swipe Cooldown / Dummy Roar End / Dummy Shoot / Dummy Jump Antic / Roar Cooldown
+sharedassets34.assets#1067,2,Idle / Land
+sharedassets34.assets#1104,20,Cast / Death Land / Idle / Run / Attack Antic / Stomp Antic / Teleport Antic / Evade / Death Air / Evade Tele Out / Dash / Attack Slash / Tele In / Stomp Air / Tele Out / Stomp Land / Run Back / Evade Antic / Evade Tele / Evade Recover
+sharedassets34.assets#1109,11,Charge1 / Charge2 / Walk1 / Walk2 / ChargeEnd1 / ChargeEnd2 / Turn1 / Turn2 / Death Land / Death2 / Spawn
+sharedassets34.assets#1127,11,Rest / Rest To Run / Run Forward / Shoot / Slash / TurnToRun / Slash Recover 1 / Run Back / Shoot Antic / Slash Antic / Slash Recover 2
+sharedassets34.assets#1145,6,Death Air / Death / Jump / Land / Jump Antic / Death Land
+sharedassets34.assets#1255,26,Enter / Roar Antic / Roar / Lancer Idle / Lancer TurnToIdle / Lancer Antic / Lancer Jump / Lancer Slash1 / Lancer Slash2 / Lancer Slash Recover / Lobster Roll Start / Lobster Roll / Lobster Roll End / Lobster Spit Antic / Lobster Spit / Lobster Idle / Lobster Walk / Lobster Turn / Enter Idle / Lobster Roar End / Lobster TurnToIdle / Lobster Roll Up / Lobster Reverse / Lobster Spit Recover / Roll Effect / Lancer Defeat
+sharedassets37.assets#146,5,Walk / Stun / Death Air Old / Death Land / Death Air
+sharedassets37.assets#149,9,Attack Anticipate / Idle / Walk / Turn / Fall / Attack Lunge / Attack Cooldown / Death Air / Death Land
+sharedassets37.assets#158,5,Idle / Fly / Death Air / Death Land / Startle
+sharedassets39.assets#104,5,Fire / Fly / Death Air / Fire Long / TurnToFly
+sharedassets39.assets#106,2,Idle / Crumble
+sharedassets40.assets#192,8,Attack Anticipate / Walk / Idle / Turn / Attack Lunge / Attack Cooldown / Death Air / Death Land
+sharedassets40.assets#198,8,Attack Anticipate / Walk / Idle / Attack Lunge / Attack Cooldown / Turn / Death Air / Death Land
+sharedassets40.assets#208,3,Fly / Death Air / Death Land
+sharedassets41.assets#20,2,Idle / Thunk
+sharedassets43.assets#77,6,Wilted / Activate / Complete / Completed / Orb Idle / Orb Collect
+sharedassets46.assets#58,10,Bounce / Death Air / Startle / Run / Death Land / Idle Up / Idle Down / Idle ToUp / Idle ToDown / Ghost
+sharedassets46.assets#60,8,Blast / Warp / Wounded / Base Glow Down / Base Glow Up / Rush Up / Rush Down / Burst
+sharedassets47.assets#9,34,Idle / Jump Antic / Land / Jump / Attack Antic / Turn / Jump Attack Up / Jump Attack Hit 1 / Jump Attack Hit 2 / Jump Attack Hit 3 / Attack / Attack Recover / Blank / Run Antic / Run / Stun Roll / Stun Roll End / Stun Open / Stun Hit / Stun Recover / Rage / Death Fall / Head Idle / Death Land / Head Hit / Death Head 1 / Death Head 2 / Death Spaz / Body / Mace Emerge / Mace Leave / Stun Opened / Head Spaz / Mace Roll
+sharedassets50.assets#109,10,Close1 / Idle / Open / Shoot Antic / Close2 / Closed / Shoot CD / Death / Hit / Death Stun
+sharedassets50.assets#111,7,Start / Stop / Idle / Roll / Death Air / Death Land / Death End
+sharedassets51.assets#17,4,Burst / Retract / Idle / Down
+sharedassets51.assets#18,4,Idle / Burst / Down / Retract
+sharedassets53.assets#39,4,Spawn / Land / Run / Idle
+sharedassets54.assets#68,29,Attack1 A / Attack 3 / Idle / Walk / Shield Front / Shield Front Bump / Shield Top / Shield Top Bump / Turn / Death Air / Death Land / Death Shield / Death Sword / Unshield Front /  / Unshield Top / Sword Thunk / Attack1 L / Attack1 S / Attack1 CD / Attack3 A1 / Attack3 L1 / Attack3 S1 / Attack3 CD1 / Attack3 L2 / Attack3 CD2 / Attack3 L3 / Attack3 S3 / Attack3 CD3
+sharedassets54.assets#81,2,Idle / Thunk
+sharedassets57.assets#79,6,Fly / Fire / Burst / Corpse / Death Air / Death Land
+sharedassets57.assets#82,7,Idle / Walk / Turn / Attack / Land / Death Air / Death Land
+sharedassets58.assets#57,21,Dormant / Wake / Walk / Run / Start Move / Idle / Stop Run / Stop Walk / Turn / Attack / Anticipate / Startle / Death Air / Death Land / Stomp Antic / Stomp Land / Hit / Attack2 / Swipe / Stomp Jump / Death Stun
+sharedassets62.assets#40,4,Idle / Look / Look End / Splashed
+sharedassets62.assets#41,1,waterfall_loop
+sharedassets64.assets#42,8,Idle / Talk R / Talk R End / Talk L / Talk L End / DP Idle / DP Emerge / DP Hide
+sharedassets68.assets#56,10,Cry / Beckon / Cry To Idle / Gift / Idle To Look / Idle / Gift Recover / Cheer / Fat Idle / Fat Jiggle
+sharedassets73.assets#160,3,Talk / Idle / Talk End
+sharedassets73.assets#165,10,Death Air / Evade / Idle / Run / Shoot / Turn / Death Land / Shoot Antic / Shoot Loop / Shoot End
+sharedassets73.assets#168,18,Lift Switch Idle / Lift Switch Left / Lift Switch Right / Call Switch Idle / Lift Switch Right Back / Lift Switch Left Back / Call Switch Left / Call Switch Right / Chain Up / Chain Down / Chain Idle / Lift Switch Idle Return / Gate Closed / Gate Open / Call Switch Up / Lift Door Open / Lift Door Close / Gate Close
+sharedassets73.assets#179,15,Attack / Evade / Idle / Run / Turn / Attack Projectile / Mining / Pickaxe Shatter / Turn B / Startle / Roll Antic / Roll Throw / Slash Antic / Slash / Slash Recover
+sharedassets76.assets#105,3,torch1 / torch2 / torch3
+sharedassets76.assets#107,8,Idle / Talk / Talk End / Summon / Sit Talk / Sit Idle / Sit Talk End / Turn
+sharedassets81.assets#84,3,Idle / Death / Burst
+sharedassets82.assets#61,1,Crack
+sharedassets83.assets#69,21,Attack1 Antic / Attack1 Slash / Idle / Walk / Shield Front / Shield Front Bump / Shield Top / Shield Top Bump / Turn / Death Air / Death Land / Startle / Attack1 Recover / Unshield Front / Attack2 Slash1 / Unshield Top / Attack2 Slash2 / Attack2 Recover / AttackU Antic / AttackU Slash / AttackU Recover
+sharedassets84.assets#126,10,Attack / Death Land / Idle / Turn / Walk / Death Air / Attack Recover / Attack Start / Attack Loop / Attack Dash
+sharedassets84.assets#132,8,Attack Cooldown / Death Land / Idle / Turn / Walk / Death Air / Attack Anticipate / Attack Lunge
+sharedassets84.assets#133,9,Attack / Death Land / Idle / Turn / Walk / Death Air / Attack Prepare / Attack Air / Attack Land
+sharedassets84.assets#160,6,Idle / Walk / Turn / Attack Prepare / Attack Air / Attack Land
+sharedassets85.assets#80,11,Idle / IdleToR / IdleToL / LToR / RToL / Talk R / Talk L / Idle L / Idle R / LToIdle / RToIdle
+sharedassets86.assets#144,3,Broken 1 / Gleam 1 / Idle 1
+sharedassets87.assets#131,12,Idle / Writing / Write Start / Write End / Look Start / Spa Rest / Look End / LookToIdle / Spa Startle / Spa Withdraw / Spa Emerge / Grimm Hide
+sharedassets88.assets#75,19,Attack 01 / Death Land / Evade / Idle / Attack 03 / Run / Turn / Death Air / Walk / Run Start / Turn To Run / Turn B / Run End / Fall / Startle / Run To Idle / Spawn / Nail / Nail Thunk
+sharedassets90.assets#152,12,Death Air / Idle / Pursue Attack / Pursue / Turn To Idle / Wall Rest / Death Land / Wall Startle / Slash Antic / Slash Forward / Slash / Slash Recover
+sharedassets92.assets#143,17,Idle / Attack / Death Air / Jump Attack / Turn / Run / Death Land / Walk / Turn B / Jump Antic / Jump Air / Jump Attack 2 / Startle / Charge Antic / Charge / Charge End / Spawn
+sharedassets92.assets#165,14,Idle / Charge Antic / Death Air / Throw Attack / Turn To Idle / Wall / Death Land / Wall Startle / Charge Recover / Charge / Javelin / Javelin Stick / Javelin Neutral / Javelin Snap
+sharedassets93.assets#179,10,Outside R / Outside L / Outside ToL / Outside ToR / Inside L / Inside ToR / Inside ToL / Inside TalkL / Inside TalkR / Inside R
+sharedassets102.assets#155,30,Idle / Tele Out / Tele In / Summon / TurnToIdle / SummonToIdle / Cast / Quake Antic / Tele In Quick / Quake / Quake Blast / Quake Pillar / Dash Antic / Dash / Quake Antic Quick / Stun Start 1 / Stun Start 2 / Stun / Stun Away / Tele Out Quick / Roar / Death Cry / Tele Out Corpse / Reappear / Spaz / Quake Antic Quicker / Death Air / New Clip / Death Land / Death Start
+sharedassets103.assets#10,1,Idle
+sharedassets105.assets#69,61,Idle / G Dash Antic / G Dash / G Dash Recover1 / G Dash Recover2 / Jump Antic / Jump / Land / A Dash Antic / A Dash / A Dash Recover / Wall Impact / Sphere Antic G / Sphere Antic A / Sphere Attack / Sphere Recover G / Sphere Recover A / Sphere Ball / Fall / Throw Antic / Throw / Throw Recover / Needle / Needle Thread / Run / Hard Land / Evade Antic / Evade / Stun Air / Stun / Stun Recover / Air Dash Effect / G Dash Effect / Flash / Throw Effect / G Dash Recover / Wounded / Death Air / G Dash Antic Q / A Dash Antic Q / Jump Antic Q / Throw Antic Q / Sphere Antic G Q / Sphere Antic A Q / Counter Antic / Counter Stance / Counter End / Counter Attack Antic / Counter Attack 1 / Counter Attack Recover / Counter Attack 2 / Barb Thread / Barb Spike / Barb Spike Antic / Barb Loose / Barb Break / Barb Throw Antic / Barb Throw / Barb Throw Recover / Flourish / Hornet Flash
+sharedassets108.assets#26,3,Mage Door Idle / Mage Door Open 2 / Mage Door Open 1
+sharedassets115.assets#166,1,Sparks
+sharedassets115.assets#174,21,Death Air / Idle / Roar Start / RoarToIdle / Roll / Roll Bounce / Roll End / Slash Antic / Slash Effect / Turn / Death Nail / Rest / Roll Start / Run / Roar / Slash1 / Slash1 Recover / Slash2 / Slash2 Recover / TurnToRun / Death Land
+sharedassets126.assets#131,18,Idle / Antic / Hop 1 / Hop 2 / Hop 3 / Lunge Air / Lunge Slash / Lunge Recover / Roar / Wound Air / Wound / Death / Wound Hit / Death Antic / Hop Land / Land / Wound Recover / Death Ready
+sharedassets128.assets#192,9,Attack Anticipate / Idle / Walk / Turn / Fall / Attack Lunge / Attack Cooldown / Death Air / Death Land
+sharedassets128.assets#202,5,Idle / Retract / Snap Ready / Snap / Death
+sharedassets128.assets#206,4,Fly / Idle 01 / Idle 02 / Idle 03
+sharedassets128.assets#220,7,Attack / Idle / Walk / Turn / Attack End / Death Air / Death Land
+sharedassets128.assets#222,8,Walk / Bury / Appear / Turn / Death Air / Death Land / Rest / Shake
+sharedassets133.assets#59,6,Hegemol Idle / Hegemol Cast / Monomon Idle / Monomon Cast / Lurien Idle / Lurien Cast
+sharedassets135.assets#23,11,Idle 1 / Idle 2 / Idle 3 / Push 2 / Push 1 / Push 3 / Dead 1 / Dead 2 / Dead 3 / Simple Idle / Simple Push
+sharedassets137.assets#87,12,Eyes Open / Eyes Idle / Fall / Land / Roar / Roar End / Give / Give End / Hangout Body / Head Idle / Head Talk / Head Talk End
+sharedassets137.assets#95,2,White Form / White Split
+sharedassets138.assets#135,12,Birth / Death Air / Idle / Jump / Run / TurnToRun / Turn / Bee Fly / Bee TurnToFly / Bee Death Air / Land / Jump Antic
+sharedassets138.assets#149,5,Death Air / Fly / TurnToFly / Bounce / Death Land
+sharedassets138.assets#160,7,Attack / Idle / Walk / Turn / Attack End / Death Air / Death Land
+sharedassets139.assets#37,11,Appear / Charge / Disappear / Stun / Get Up / TurnRun / Run / Escape / Death Air / Grass Burst / Death Land
+sharedassets140.assets#132,9,Idle / Cover / Shoot / Sleep / Wake / Stun / Death / Hide / Death Spurt
+sharedassets140.assets#154,7,Idle Orange / Impact Orange / Idle Blue / Impact Blue / Idle Grey / Impact Neutral / Spit Effect
+sharedassets140.assets#158,5,Walk / Turn / Death Air / Death Land / BounceToWalk
+sharedassets140.assets#165,10,Lil Fly / Death / Egg Wobble / Jump / Idle / Lil Startle / Zap / Egg Idle / Egg Empty / Death Burn
+sharedassets143.assets#14,5,Attack / Idle / Zap Antic / Zap / Zap End
+sharedassets147.assets#98,4,Fly / Attack / Death Air / Death Land
+sharedassets149.assets#104,30,Walk / Death Air / Death Land / Evade / Idle / Shield Front / Shield Front Bump / Wake / Dormant 1 / Dormant 2 / Shield Top / Shield Top Bump / Shoot / Slash / Slash Effect / Turn / Unshield Front / Unshield Top / Shoot End / Shield / Slash Quick / Slash Effect Quick / Sword / Sword Thunk / Death Stun / Shake / Lake Idle / Slash 2 / Slash 2 Effect / Slash End
+sharedassets151.assets#61,5,Land / Jump / Death Air / Jump Antic / Death Land
+sharedassets152.assets#27,10,Idle Small / Down Small / Drop Small / Raised Small / Raise Small / Idle Big / Down Big / Drop Big / Raise Big / Raised Big
+sharedassets154.assets#12,3,Fly / Glide / Turn
+sharedassets156.assets#309,14,Charge / Appear / Disappear 1 / Disappear 3 / Disappear 2 / Disappear 4 / Sleep / Shake / New Clip / Roar / Leap Antic / Leap / Death / Death Fall
+sharedassets161.assets#104,3,Appear / Idle / Disappear
+sharedassets161.assets#108,6,Idle / Attack Antic / Attack / Spear / Death / TurnToIdle
+sharedassets161.assets#114,4,Idle / Attack / Death / Head
+sharedassets164.assets#33,5,Emerge / Spit 1 / Spit 2 / Submerge / Idle
+sharedassets165.assets#24,3,Idle / Talk / Talk End
+sharedassets167.assets#134,7,Death / Float / Spit Antic / Turn / Spit / Spit Recover / Effect
+sharedassets167.assets#135,6,Attack / Idle / Walk / Turn / Death Air / Death Land
+sharedassets167.assets#154,9,Attack / Death Piece / Death / Explode / Idle 1 / Idle 2 / Sleep to Idle / Stun / Sleep
+sharedassets167.assets#180,3,Idle / TurnToIdle / Death
+sharedassets168.assets#48,4,Walk / Turn / Death Air / Death Land
+sharedassets168.assets#49,17,Lever Idle / Lever Hit / Lever Activated / Door Closed / Door Open 1 / Door Open 2 / Floor Idle / Floor Retract / Floor Extend / Gate Idle / Gate Open / Gate Close / Lever Unhit / Burst / Opened / Idle / Open
+sharedassets168.assets#55,6,Broken 1 / Broken 2 / Idle 1 / Idle 2 / Gleam 1 / Gleam 2
+sharedassets169.assets#210,19,Attack / Death to Roll / Idle / Mini Turn / Wake / Mini Rest to Wake 1 / Mini Rest to Wake 2 / Mini Rest to Wake 3 / Run / Startle / Turn / Death Air / Death Land / Sleep / Attack End / Turn To Idle / Mini Rest 1 / Mini Rest 2 / Mini Rest 3
+sharedassets169.assets#223,16,Antic / Bounce / Death Chunk 0 / Death Chunk 1 / Death Chunk 2 / Death Chunk 3 / Death Chunk 4 / Death Air / Wake / Run / Smash Loop / Smash to Run / Spit / Turn / Death Stun / Sleep
+sharedassets173.assets#12,14,Idle / Emerge / Jump / Jump Attack Antic / Jump Attack / Jump Attack Recover / Emerge Sad / Triumph Antic / Triumph / TurnToIdle / TurnL / TurnR / Idle Sad / Ghost
+sharedassets174.assets#29,9,Bob 1 / Idle 1 / Bounce 1 / Bob 2 / Bounce 2 / Idle 2 / Bounce Effect / Mini2 / Mini1
+sharedassets176.assets#177,19,Attack / Bow / Slash Recover / Quick Antic / Death Air / Idle / Turn / Up Attack Antic / Walk to Idle / Walk / Attack 1 / Walk B / Attack Antic / Attack 2 / Attack Recover / Up Attack Slash / Up Attack Recover / Bow End / Turn To Bow
+sharedassets176.assets#203,12,Attack / Death Chunk 0 / Death Chunk 1 / Death Chunk 2 / Death Chunk 3 / Death Chunk 4 / Fly / Rest / Turn To Fly / Attack Antic / Attack Recover / Startle
+sharedassets178.assets#21,12,Soul Tendrils / Monomon / Leap In / Mask Hold / Mask Tendrils / Mask Drop / Stand / Turn R / Turn L / Wounded / Wounded Talk / Wounded Talk End
+sharedassets180.assets#84,37,Wall Arrive / Dash Arrive / Dash Antic / Dash Attack / Dash Recover / Dash Leave / Throne Wounded / Wall Ready / Throne Idle / Throne Stand / Throne Leave / Dstab Arrive / Dstab Attack / Dstab Land / Dstab Leave / Throw Antic / Throw / Wall Leave 1 / Wall Leave 2 / Lance / Projectile Break / Knight Challenge 1 / Knight Challenge 2 / Death Air / Death Land / Death Leave / Throne Bow / Throne Look / Throne Gesture 1 / Throne Look Up / Throne Look Down / Throne Gesture 2 / Mantis Air Projectile / Death New 1 / Death New 2 / Triple Gesture 1 / Triple Gesture 2
+sharedassets187.assets#53,2,Dazed / Wake
+sharedassets188.assets#84,6,Broken 1 / Broken 2 / Gleam 1 / Gleam 2 / Idle 1 / Idle 2
+sharedassets188.assets#87,3,DP Idle / DP Emerge / DP Hide
+sharedassets189.assets#123,9,Idle / IdleToLookLeft / LeftToRight / RightToLeft / Talk Left / Left / Right / Talk Right / ToRest
+sharedassets192.assets#132,8,Dash / Dash Antic / Death / Idle / Tele In / Tele Out / Throw Antic / Throw
+sharedassets194.assets#95,9,Idle / Attack Antic / Attack / Death / Ring Antic 1 / Ring Down / Ring Impact 1 / Ring Impact 2 / Ring Antic 2
+sharedassets196.assets#38,9,Eat / EatToIdle / IdleToEat / LookLeft / LookRight / Idle / Left / Mush Idle / Mush Eat
+sharedassets197.assets#35,1,Idle
+sharedassets200.assets#16,7,Death Air / Appear / Fly / Shake / TurnToFly / Rest / Death Land
+sharedassets203.assets#86,3,Fire / Impact / Break
+sharedassets203.assets#98,13,Attack Start / Attack / Idle / Death Land / Walk / Turn / Attack Recover / Death Air / Burst Antic / Burst / Spawn Idle / Spawn Antic / Spawn
+sharedassets209.assets#67,23,Attack Antic / Attack 1 / Attack 2 / Attack Recover / Enter / Roar / Land / Antic / Walk / Turn / Jump Antic / Jump / DSlash Antic / DSlash / Death / Idle / Walk B / DSlash Land / Sickle Throw Antic / Sickle Throw Attack / Shockwave Antic / Shockwave Attack / Shockwave Recover
+sharedassets209.assets#69,5,Stab Antic / Stab / Smash Antic / Smash Hold / Smash End
+sharedassets218.assets#243,6,Sign Idle / Sign Fall / Sign Fallen / Stand Idle / Stand Fall / Stand Fallen
+sharedassets219.assets#131,14,Death Air / Idle / Jump Land / Run / Turn / Death Land / Jump Air / Jump Start / Rest / Look At /  / Look Back /  / Look Jump Antic
+sharedassets219.assets#132,4,Preach / Hide / Emerge / Idle
+sharedassets221.assets#34,6,Idle / Roll Start / Roll / Roll End / Death / TurnToIdle
+sharedassets225.assets#305,2,Idle / Bow
+sharedassets225.assets#353,9,Fall / Idle Right / Turn Left / Idle Left / Turn Right / Dazed / Idle Flower / Turn Left Flower / Turn Right Flower
+sharedassets229.assets#80,4,Closed / Open / Opened / Close
+sharedassets229.assets#82,10,Idle / Attack / Wound / Recover Antic / Recover / Quirrel Arrive / Quirrel Leave / Slash Antic / Slash / Quirrel Watch
+sharedassets236.assets#60,8,Torch Idle / Torch Look / Torch Return / Torch Give / Torch End / Stab Antic / Stab / Break
+sharedassets238.assets#37,4,Idle / Attack / Attack End / Death
+sharedassets242.assets#48,6,Warp In / DN Item / DN Get 1 / DN Get 2 / DN Get 3 / DN End
+sharedassets242.assets#52,6,Idle / Look Left / Look Right / Ghost / Cast / Lean Back
+sharedassets243.assets#56,5,Tele Out / Slash / Slash Antic / Tele In / Slash Tele
+sharedassets245.assets#55,6,Broken 1 / Broken 2 / Idle 1 / Idle 2 / Gleam 2 / Gleam 1
+sharedassets245.assets#60,9,Attack Anticipate / Death Air / Attack Lunge / Attack Cooldown / Walk / Turn / Fall / Idle / Death Land
+sharedassets248.assets#47,2,Idle / Shake
+sharedassets249.assets#88,5,Death Land / Head Bounce / Turn / Walk / Death Air
+sharedassets249.assets#92,9,Idle 1 / Idle 3 / Idle 2 / Gleam 1 / Gleam 2 / Gleam 3 / Broken 1 / Broken 2 / Broken 3
+sharedassets251.assets#78,8,Attack / Death Air / Fly / Turn To Fly / Death Land / Attack Recover / Crystal Grow / Crystal Smash
+sharedassets252.assets#56,8,Death Air / Shoot / Turn / Walk / Wound / Death Land / Stun / Stationary
+sharedassets252.assets#65,7,Ball Antic / Ball Shoot / Ball End / Impact / Beam Antic / Beam Shoot / Beam End
+sharedassets256.assets#50,7,Walk / Death Air / Death Land / Turn / Attack Antic / Attack / Attack Recover
+sharedassets259.assets#12,10,Glimmer Up / Flip Down 1 / Flip Up 1 / Glimmer Down / Shake Up / Idle Down / Idle Up / Flip Down 2 / Flip Up 2 / Flip Up 1N
+sharedassets261.assets#34,20,Sleep / Wake / Idle / Roar Start / Run / Shoot Antic / Shoot Loop / Shoot End / Turn / Death Stun / Death Air / Death Land / Roar End / Roar Loop / Jump Antic / Jump Air / Jump Land / Escape Antic / Escape / Big Roar Loop
+sharedassets278.assets#85,20,Appear / Death / Dig / Leap Antic / Roll / TurnToWalk / Walk / Wall Climb / WallToWalk / WalkToWall / Climb Over / Above / Leap / Land / Fall / Wall Antic / Death Air / Death Land / Unroll / Appear Vuln
+sharedassets279.assets#47,11,Death Air / Death Land / Retreat / Run / Spit Antic / Turn / Spit Fire / Spit Antic 2 / Glow Antic / Glow Antic 2 / Glow Fire
+sharedassets280.assets#41,9,Burst / Jump Antic / Jump / Run / Burst Antic / Death Air / Death Land / Climb / Idle
+sharedassets280.assets#52,9,Burst / Run / Turn / Jump / Jump Antic / Burst Antic / Death Air / Death Land / Climb
+sharedassets286.assets#73,6,Birth Antic / Birth / Angry / TurnToAngry / Idle / TurnToIdle
+sharedassets290.assets#94,21,Death / Antic / Jump / Run / Roar Init / Transform / Turn / Idle / Land / Hollow Idle / Roar Loop / Roar Finish / Transform 1 / Transform 2 / Transform 3 / Transform 4 / Transform 5 / Charge Antic / Charge Antic 1 / Charge Antic 2 / Charge Antic 3
+sharedassets290.assets#100,4,BG Close / BG Closed / BG Open / BG Opened
+sharedassets291.assets#54,6,Walk / Turn / Spawn Air / Spawn Land / Death Air / Death Land
+sharedassets292.assets#52,22,Attack Antic 1 / Block / Death Mask 01 / Death Mask 02 / Death Land / Idle / Rest to Run / Retreat / Run / Snap / Death Air / Rest / Turn / Attack Antic 2 / Attack Recover 1 / Attack 1 / Attack 2 / Attack 3 / Attack 4 / Attack 5 / Attack Recover 2 / Attack Antic Quick
+sharedassets297.assets#112,7,Chase / Death Air / Death Land / Idle / Spawn / TurnToChase / TurnToIdle
+sharedassets298.assets#61,11,Idle / Attack Antic / Attack / AttackToIdle / Stun / TurnToIdle / Weapon Idle / Weapon Spin / Death / Attack Full / AttackFullIdle
+sharedassets299.assets#28,9,Appear / Idle / Antic / Attack / Attack Recover / Retreat / IdleToAntic / Attack Idle / Quick Retreat
+sharedassets304.assets#49,9,Sit Idle / Struggle Left / Return Left / Struggle Right / Return Right / Shake / Web Idle / Web Struggle / Web Cut
+sharedassets304.assets#50,8,Short Idle / Short LookLeft / Short LookRight / Short Shuffle / Tall Idle / Tall LookLeft / Tall LookRight / Tall Shuffle
+sharedassets306.assets#70,5,BounceToFly / Death Air / Fly / TurnToFly / Death Land
+sharedassets308.assets#114,6,Corpse Fall 1 / Corpse Fall 2 / Corpse Fall 3 / Corpse Land 1 / Corpse Land 2 / Corpse Land 3
+sharedassets309.assets#89,8,Tail Idle / Tail Hit / Sleep / Wake / Idle / Look Right / To Sleep / Look Left
+sharedassets314.assets#87,5,Idle / Attack / Attack End / Death / Shield
+sharedassets316.assets#9,4,Anim 1 / Anim 2 / Anim 3 / Anim 4
+sharedassets321.assets#10,5,Idle / Heavy Hit R / Light Hit R / Heavy Hit L / Light Hit L
+sharedassets322.assets#152,3,Broken 1 / Idle 1 / Gleam 1
+sharedassets324.assets#61,4,Open / Opened / Close / Closed
+sharedassets332.assets#143,4,Walk / Turn / Death Air / Death Land
+sharedassets334.assets#97,15,Blob / Form / Startle 1 / Fly 1 / TurnToFly 1 / Startle 2 / Fly 2 / TurnToFly 2 / Startle 3 / Fly 3 / TurnToFly 3 / Startle 4 / Fly 4 / TurnToFly 4 / Unform
+sharedassets334.assets#101,4,Idle / Open Antic / Disappear / Opening
+sharedassets336.assets#194,3,Up / Down / Idle
+sharedassets337.assets#55,6,Fall / Emerge / Shake / Rise / Shaking / Emerge 2
+sharedassets338.assets#15,3,Orb / Absorb / Return
+sharedassets339.assets#22,24,Knight Collapse / Climb 1 / Climb 2 / Climb 3 / Climb 4 / Corpse Fall 1 / Corpse Fall 2 / Corpse Fall 3 / Corpse Land 1 / Corpse Land 2 / Corpse Land 3 / Ground Idle / Ground Shake / King Idle / King Turn / King Walk / HK Idle / HK Walk / HK Stop / HK Look / HK Look End / Knight Grab / Knight Falter / Knight Fall
+sharedassets343.assets#135,2,Idle / Bow
+sharedassets343.assets#148,5,Spawn / Chase / Death / TurnToChase / Leave
+sharedassets343.assets#150,45,Dash Antic 1 / Dash Antic 2 / Dash Antic 3 / Dash Attack 2 / Dash Attack 1 / Dash Attack 3 / Dash Recover / Dash Slash / Death 2 / Death / Death Air / Death Land / Downstab / Downstab Antic / Downstab Land / Downstab Slam / Evade / Evade Antic 2 / Evade Antic / Evade Recover / Fall / Idle / Jump / Jump Antic / Land / Overhead Antic / Overhead Recover / Overhead Slash / Overhead Slashing / Roar End / Roar Loop / Roar Start / Shake Antic / Shake End / Shake Loop / Sleep / Stun / Stun Air / Stun Recover / TurnToWalk / Walk / Wake 1 / Wake 2 / Wake 3 / Downstab Antic Quick
+sharedassets344.assets#120,9,Death / Death Stun / Death Chunk 01 / Death Chunk 02 / Sleep / Death Chunk 03 / Death Chunk 04 / Active / Death Instant
+sharedassets345.assets#19,2,DJ Get / DJ Get End
+sharedassets348.assets#58,4,Idle / Blink / Sleep / Wake
+sharedassets349.assets#155,8,Death / Inflate / Inflate Bounce / Inflate Idle / Inflate TurnToIdle / Small Idle / Small TurnToIdle / Deflate
+sharedassets349.assets#158,10,Death Land / Flip / Side A Turn / Side B Hop / Side B Turn / Up Crawl / Death Air / Flip B / Hop Start / Hop Recover
+sharedassets350.assets#92,16,Top Cry / Idle / Run / Startle / Bot Climb / Walk / Bot Air / Bot Land / Bot Revive / Bot Run / Bot Turn / Bot TurnToRun / Top Fall / Top Fly / Drown / Turn
+sharedassets350.assets#93,5,Attack / Idle / Startle / Turn / To Idle
+sharedassets351.assets#41,4,ThrowToIdle / Talk / Talk End / Idle
+sharedassets354.assets#53,39,Idle / Erupt Up / Erupt Down / Throw 1 / Dive Attack / Back Roll / Ball Burst / Ball Idle / Throw Antic 1 / Roar / Roll / Stun Air / Stun / Dive In 1 / Antic / Antic R / Dive In 2 / Burrow Effect / Burrow End / Throw Antic 2 / Throw Antic 3 / Roll End / TurnToIdle / Dolphin Dive / Dolphin Antic / Evade / Evade Ball / Stun Recover / Throw 2 / Death Fly / Death Splat / Death Sink / NPC Emerge / NPC LookRight / NPC LookLeft / NPC TurnLeft / NPC TurnRight / NPC TalkRight / NPC TalkLeft
+sharedassets354.assets#55,3,Lever Activated / Lever Hit / Lever Idle
+sharedassets354.assets#56,7,NPC Emerge / NPC LookLeft / NPC LookRight / NPC TalkLeft / NPC TalkRight / NPC TurnLeft / NPC TurnRight
+sharedassets360.assets#8,8,Death Head / Vine Twitch / Rage Idle / Rest Idle / Roar / Vine Idle / Vine Rage / Remains Hit
+sharedassets364.assets#36,6,TalkRight / IdleRight / TalkLeft / IdleLeft / TurnRight / TurnLeft
+sharedassets365.assets#63,2,Fly / Wound
+sharedassets366.assets#142,14,Attack Slash / Attack Throw / Death Land / Evade / Idle / Projectile Sickle / Wake / Run / Turn / Rest / Death Air / Attack Throw Catch / Attack Slash Antic / Attack Slash Recover
+sharedassets366.assets#149,2,Lever Idle / Lever Hit
+sharedassets367.assets#94,5,Lever Idle / Lever Hit / Lever Activated / BG Idle / BG Open
+sharedassets367.assets#98,6,Idle Back / Bow Back / Idle Fat / Bow Fat / Idle Horn / Bow Horn
+sharedassets373.assets#39,3,Idle / Hit / Break
+sharedassets384.assets#170,9,Death Land / Fly / Attack Antic / Spawn / TurnToFly / Attack End / Death Air / Attack / Drill Effect
+sharedassets386.assets#32,8,Bounce / Attack / Death Air / Fly / TurnToFly / Attack Start / Attack Loop / Death Land
+sharedassets389.assets#100,4,Idle / Looking / LookToIdle / LookDown
+sharedassets389.assets#107,36,Idle / Antic / Recover / Stab Antic / Stab / Stab End / Tele Out 1 / Tele In 2 / Tele Slash 1 / Tele Out 2 / Tele In 1 / Tele Slash 2 / Tele Slash Recover / Air / Stun Air / Stun Land / TurnToIdle / G Stab Antic 1 / G Stab / G Stab Antic 2 / Glob Up / Glob Form 1 / Glob Burst / Glob Form 2 / Roar Antic / Roar / Roar Recover / Bee Dropper / BG Close / BG Open / Intro / Death In / Death Land / Death Collapse / Death Air / Dead
+sharedassets390.assets#34,25,B1 Idle / B1 Bob / B2 Idle / B2 Bob / B3 Idle / B3 Bob / B4 Idle / B4 Bob / B5 Idle / B5 Bob / B6 Idle / B6 Bob / Grab / Eat / Idle / Poo / Sleep / Wake / Talk / Talk End / Intro / Eat Return / Eat End / Poo Loop / Poo Loop End
+sharedassets391.assets#302,3,Idle / Open / Opened
+sharedassets391.assets#310,2,Play / Play Fast
+sharedassets391.assets#314,14,Idle / Bow / Bow Return / Hand Click / Hand In / Hand Out / LookBack / LookBackReturn / Tele In / Tele Out / TeleToIdle / Absorb / Absorb End / Absorb Start
+sharedassets392.assets#131,57,LookBack / Idle / Slash Antic / Antic Return / Tele In / Tele Out / TeleToIdle / Cast Antic / Hand Out / Hand In / LookBackReturn / Cast / Cast Return / Bow / Bow Return / Hand Click / Slash 1 / Slash 2 / Slash 3 / Slash Recover / Firebat / Air Dash Antic / Air Dash / G Dash Antic / G Dash / Capespike Cast / Spike Ready / Capespike End / Spike Antic / Spike Up / Spike Down / Balloon Antic / Balloon / Balloon End / Absorb Start / Absorb / Roar Antic / Roar / Evade Antic / Evade / Evade End / Explode Antic / Explode / Bat Fly / Bat TurnToFly / Bat End / Reforming / Reform End / Spike Cancel / Death Stun / G Dash Effect / Absorb End / A Dash Effect / Uppercut Antic / Uppercut / Uppercut End / Pillar
+sharedassets393.assets#140,44,Death Stun / Idle / Slash Antic / Pillar Antic / Tele In / Tele Out / Pillar Burst / Cast Antic / Pillar End / Uppercut Antic / Uppercut / Cast / Uppercut End / Cast Return / Slash 1 / Slash 2 / Slash 3 / Slash Recover / Firebat / Air Dash Antic / Air Dash / G Dash Antic / G Dash / Capespike Cast / Spike Ready / Spike Antic / Spike Up / Spike Down / Balloon Antic / Balloon / Balloon End / Evade Antic / Evade / Evade End / Explode Antic / Explode / Bat Fly / Bat TurnToFly / Bat End / Reforming / Reform End / Spike Cancel / G Dash Effect / A Dash Effect
+sharedassets393.assets#149,2,Idle / Gasp
+sharedassets398.assets#272,39,Antic / Antic R / Back Roll / Ball Idle / Ball Burst / Burrow Effect / Burrow End / Dive Attack / Dive In 1 / Dive In 2 / Dolphin Dive / Dolphin Antic / Erupt Up / Erupt Down / Evade Ball / Evade / Idle / Roar / Roll / Roll End / Stun / Stun Air / Stun Recover / Throw 1 / Throw 2 / TurnToIdle / Throw Antic 1 / Throw Antic 2 / Throw Antic 3 / Ground Slam Antic / Ground Slam / Ground Slam Recover / Dung Pillar Up / Dung Pillar Idle / Dung Pillar Break / Air Dive Antic / Air Dive / Death Land / Death End
+sharedassets399.assets#170,13,Bretta Idle / Bretta Clap / Bretta Shock / Bretta Shock End / Bretta Collapse / Zote Idle / Zote L / Zote R / Zote Collapse / Zote Shock / Zote ShockEnd / Frond Idle / Frond Shock
+sharedassets399.assets#184,40,Idle / Enter 2 / Enter 3 / Roar / Antic / Antic R / Enter 1 / TurnToIdle / Roar End / Jump / Fall / Fall Recover / Charge Antic / Charge / C Fall 1 / C Fall 2 / Stomp Antic / Stomp / Stomp Slash / Stomp Slash End / Spit Antic / Stomp Shift / Spit / Zoteling Spit / Buzzer Idle / Buzzer TurnToIdle / Burst / Run / Hopper Jump / Hopper Land / Hopper Antic / Balloon Appear / Balloon Idle / Balloon Explode Antic / Balloon Burst / Stun / Stun Air / ChargeTurn / Spit Antic Q / Run Antic
+sharedassets400.assets#40,3,Idle / Hit / Wound
+sharedassets401.assets#8,3,Idle / Hit / Wound
+sharedassets402.assets#8,3,Idle / Wound / Hit
+sharedassets407.assets#262,18,Plat Thick Appear / Plat Thick Disappear / Plat Thick Idle / Plat Small Appear / Plat Small Idle / Plat Small Disappear / Plat Wide Appear / Plat Wide Idle / R Plat Thick Idle / Plat Wide Disappear / R Plat Small Appear / R Plat Small Disappear / R Plat Small Idle / R Plat Thick Appear / R Plat Wide Appear / R Plat Wide Disappear / R Plat Wide Idle / R Plat Thick Disappear
+sharedassets407.assets#264,56,Sun Antic / Idle / Antic / Cast / Legs / Tele Out / Tele In / Nail Antic / Nail Fly / Beam Antic / Recover / Beam / Beam End / Spike Floor Antic / Spike Floor Idle / Spike Floor End / Spike Up / Spike Down / Stun / Stun Rise / Tendril1 Up / Tendril1 Down / Tendril4 Up / Tendril4 Down / Tendril2 Up / Tendril2 Down / Tendril3 Up / Tendril3 Down / Tendril5 Up / Tendril5 Down / Nail End / Orb Appear / Orb End / BG Shade 1 / BG Shade 2 / BG Shade 3 / BG Shade 4 / Death / Knight Ball / Knight Split / HollowShade Rise / HollowShade 1 / HollowShade 2 / HollowShade 3 / HollowShade 4 / Knight Form / Knight Idle / Eye Struggle / Slash1 Antic / Slash1 / Slash2 Antic / Slash2 / Knight Unform / Knight Pull / Knight Hang / Knight Split Antic
+sharedassets409.assets#106,83,Idle / Rest LookL / Rest ReturnL / Rest LookR / Rest Shake / Rest ReturnR / Rest Break / Rest Fall / Rest Land / Roar Init / Rest Struggle / RoarToIdle / Revisit Ready / Antic / SmallShot Antic / SmallShot / SmallShot Recover / Slashes / Slash1 Antic / Slash1 / Slash1 Recover / Slash2 / Slash2 Recover / Slash3 / Slash3 Recover / Recover / Evade / Jump / DStab Antic / Dstab Stomp / DStab Land / Plume Antic / Plume Burst / Counter Antic / Counter Ready / Counter Block / Counter Slash Antic / Counter Flash / Counter End / Dash Antic / Dash / Dash Recover / Roar Antic / Roar / SelfStab Antic / SelfStab Thrust / SelfStab Rethrust / SelfStab Recover / SelfStab Reantic / ChestShot Antic / ChestShot / FallToStun / StunToIdle / Puppet Up / Puppet Down / Puppet Slam / Puppet End / Stun Air / Stun Land / Stun HitUp / Puppet ReUp / Puppet Antic / Turn / Walk / SmallShot Burst / ChestShot Burst / Death Steam / Death Collapse / Death ToSteam / Death Break / Tele Out / Tele In / Hornet Scene 1 / Hornet Thread / Hornet Scene 2 / Hornet Scene 3 / Hornet Scene 4 / Hornet Scene Collapsed / Hornet Dash / Hornet Hold / Hornet Flash / Hornet Wound Air / Hornet Wound
+sharedassets424.assets#616,12,Hornhead Sit Left / Hornhead Sit Right / Round FG Right / Round FG Left / Round Stand Right / Round Stand Left / Trihead Sit Left / Trihead Sit Right / Trihead Stand Left / Trihead Stand Right / Hornhead Stand Left / Hornhead Stand Right
+sharedassets424.assets#700,3,Lever Idle / Lever Hit / Lever Activated
+sharedassets425.assets#136,7,Front / LookL / ReturnL / LookR / ReturnR / LookUp / LookUpReturn
+sharedassets447.assets#163,62,Idle / Dart / Focus Antic / Focus Burst / Intro 1 / Intro 2 / Intro 3 / Intro 4 / Intro 5 / Roar Init / Intro 6 / RoarToIdle / Intro 7 / Antic / SmallShot Antic / SmallShot / SmallShot Recover / Tendril / Slash1 Antic / Slash1 / Slash1 Recover / Slash2 / Slash2 Recover / Slash3 / Slash3 Recover / Recover / Evade / Jump / DStab Antic / DStab Stomp / DStab Land / Plume Antic / Plume Burst / Counter Antic / Counter Ready / Counter Block / Counter Slash Antic / Counter Flash / Counter End / Dash Antic / Dash / Dash Recover / Roar Antic / Roar / DartShoot Antic / DartShoot / Stun LookUp / Dartbeam Up / ChestShot Antic / ChestShot / FallToStun / StunToIdle / Stun Air / Stun Land / Stun HitUp / Turn / SmallShot Burst / ChestShot Burst / Tele Out / Tele In / Evade Antic / Evade Recover
+sharedassets451.assets#93,28,Idle / LookBack / LookForward / Roar / Throw Antic / Throw / Wall Cling / Hop / DigIn 1 / DigIn 2 / Barb Ball / Barb Antic / Barb Spike / Barb Retract / Death Air / Death Land / Hop Antic / Turn / Land / Wallhop Antic / Fall / Slash Antic / Slash 1 / Slash 2 / Slash End / Slash Ball / DigOut / Barb Burst
+sharedassets454.assets#25,48,Idle / Combo Antic1 / Combo Slash1 / Combo Slash2 / Combo Antic2 / Combo Slash3 / Combo Slash4 / Combo Recover / Cyclone / Evade / Evade End / Dash Antic / Dash / Dash End / Jump / JA Antic / JA Attack1 / JA Attack2 / TurnToIdle / Stun Air / Stun / StunToRoar / Combo Antic3 / Dash Combo / Charge / Cyclone Start / Charge Effect / Charge Effect End / D Slash / D Slash Recover / Land / D Slash Slash / Jump Antic / Roar Antic / Roar / Stun Look 1 / Entry 1 / Entry 2 / Entry 3 / EntryToRoar / Eye Flash / Stun Look 2 / Bow / Rest / Wake / Block Stance / Block Hit / Block Turn
+sharedassets457.assets#161,44,Idle / TurnToIdle / Stun Air / Stun / Slash Antic / S1 / S2 / S3 / Slash Recover / Dash Antic / Dash / Dash Recover / Evade / Evade Recover / Jump Antic / Jump / Splash Blue / Stab Antic / Stab1 / Stab2 / StabEffect1 / StabEffect2 / StabEffect3 / Charge / JumpSlash2 / StompAntic / Stomp / Land / JumpSlash1 / JumpSlash3 / GreatSlash1 / GreatSlash2 / GreatSlash3 / GreatSlashRecover / Stomp Splash / Stomp Pillar / Roar Antic / Painting / Paint Look / Roar / Death Air / Death Land / Bow / Stun Recover
+sharedassets458.assets#71,6,Crawl / Roar / Turn / Charge / Death Air / Death Land
+sharedassets458.assets#72,4,Fall / Land / Wobble / Break
+sharedassets459.assets#82,3,Grab / Break / Leave
+sharedassets460.assets#44,51,Antic / Idle / Cyclone / Evade / Jump / Stomp Antic / Stomp / Slash Recover / Stun Air / Stun / Docile / Bow / Bow Return / Nail Call / Nail Catch / TurnToIdle / Run / Attack1 S1 / Attack1 S2 / Attack1 S3 / Attack2 Antic / Attack2 S1 / Attack2 S2 / Attack2 S3 / Attack2 S4 / Spin Slash / Spin Slash Recover / SpinStomp Antic / Evade Recover / Charge Ground / GSlash Effect / Shockwave / Jump Antic / Wall Land / Wall Charge / Dash / DSlash Effect / Fall / Nail Spin / Nail Ground / Nail Grab / Stun Leave / Land / Roar Recover / Thunk / Rest / Wake / Air Roar 1 / Air Roar 2 / Roof Land / GSlash End
+sharedassets471.assets#58,7,Idle / Stick Idle / Poke 1 / Poke 2 / Pray / Peer / Pray End
+sharedassets475.assets#11,8,Idle Left / Idle Right / Turn Right / Turn Left / Back / Looking Up / Looking Up Return / Look Up
+sharedassets481.assets#87,32,Ghost Idle / Ghost Burst / Ghost Appear / Skull Idle / Skull Fall / Skull Land / Skull Crack / Fat Idle / Fat TurnToIdle / Fat Antic / Fat Land / Fat Jump / Fluke Antic / Fluke Emerge 1 / Fluke Emerge 2 / Fluke Idle / Turret Emerge / Turret Idle / Turret Fire / Tall Attack / Tall Fall / Tall GetUp / Tall Air / Tall Roar / Tall TurnToIdle / Tall Antic / Tall Idle / Counter Appear / Turret Retract / Counter Tick / Counter Tick Gold / Turret Antic
+sharedassets485.assets#13,8,Fall / Land / Roar / Shield Antic / Shield Prepare / Crush / Corpse / Shield
+sharedassets487.assets#31,19,Death / Death Fall / Fly / Idle / Idle Hit / Roar / Snap / Snap Antic / Startle / Swoop / Swoop Antic / Turn Fly / Fly Up / Intro Idle / Intro Transform / Transform 1 / Transform 2 / Transform 3 / Transform 4

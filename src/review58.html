@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf-8><title>Test 58 · 刀光</title>
+<style>body{width:1240px;margin:14px auto;background:#101625;color:#ecf7fa;font:16px Microsoft YaHei}header{display:flex;justify-content:space-between;align-items:center}button,select{padding:7px 12px;background:#28344b;color:inherit;border:1px solid #537088;border-radius:5px;font:inherit}canvas{margin:12px 0}small{color:#acc0d0}</style>
+<header><b>刀光　/　Test 58</b><div><select id=kind><option>旋风斩</option><option>冲刺斩</option><option>大挥砍</option><option>普通</option><option>螳螂</option><option>愤怒</option></select> <button id=go>播放</button> <button id=speed>慢放</button> <button id=step>下一帧</button> <button id=flip>反向</button> <button id=bg>背景</button></div></header>
+<canvas width=1240 height=790></canvas><small>同一局部坐标与缩放比例。离线对照不含游戏后处理和额外闪光。剑技从第一张可见帧开始。</small>
+<script>
+const basic=BASIC,art=SWORDS,keys=KEYS,artKeys=ARTKEYS,g=document.querySelector('canvas').getContext('2d');
+let ms=0,run=false,slow=false,rev=false,last=0,b=0;
+const images=[];
+function load(src){let im=new Image;images.push(new Promise(ok=>{im.onload=ok;im.src=src}));return im}
+const pages=[57,58].map(v=>['MintSlash','NailArts'].map(n=>load('../../../dist/HazelKnight-1.0.0-test'+v+'/BepInEx/plugins/HazelKnight/'+n+'.png')));
+for(let c of [...basic,...art])for(let f of c.frames)f.im=load('../../../art/original-vfx/'+f.file);
+function render(row,f,a){
+ let [l,low,r,t]=f.worldBounds;
+ if(!row){g.drawImage(f.im,l*64,-t*64,(r-l)*64,(t-low)*64);return}
+ let i=(a?artKeys:keys).indexOf(f.sprite);if(i<0)return;
+ let j=i,w=288,h=256,cols=7,y=0,scale=2;
+ if(a){
+  if(false){}
+  else{j=i<6?i:i<13?i-6:i-13;w=i<6?512:i<13?704:560;h=i<6?320:i<13?160:120;cols=i<13?2:3;y=i<6?0:i<13?960:1600}
+ }
+ g.drawImage(pages[row-1][+a],j%cols*w*scale,(y+Math.floor(j/cols)*h)*scale,w*scale,h*scale,a?-w/2:-184,-h/2,w,h)
+}
+function draw(){
+ let k=kind.selectedIndex,isArt=k<3;
+ for(let r=0;r<3;r++){
+  let y=r*264;g.fillStyle=['#202c48','#536982','#0b1022'][b];g.fillRect(0,y,1240,261);g.fillStyle='#182236';g.fillRect(0,y,96,261);
+  g.font='bold 16px Microsoft YaHei';g.fillStyle=r===2?'#aff1dc':'#eef3ff';g.textAlign='center';g.fillText(['原版','Test 57','Test 58'][r],48,y+133);
+  for(let d=0;d<(isArt?1:4);d++){
+    let c=isArt?art[2-k]:basic[3*d+k-3],fs=k===0?[...c.frames,...art[3].frames]:k===2?c.frames.slice(6):c.frames;
+    let n=Math.floor(ms*c.fps/1000)%(fs.length+3),f=fs[n];if(!f)continue;
+    let z=isArt?[1.57,1.52,.86][k]:1.15;
+    g.save();g.translate(isArt?666:240+d*285+(d<2?(rev?-56:56):0),y+131+(k===2?7:0));g.scale(rev?-z:z,z);render(r,f,isArt);g.restore()
+  }
+ }
+}
+function loop(now){if(run&&last){ms+=(now-last)/(slow?5:1);draw()}last=now;requestAnimationFrame(loop)}
+go.onclick=()=>{run=!run;go.textContent=run?'暂停':'播放'};
+speed.onclick=()=>{slow=!slow;speed.textContent=slow?'原速':'慢放'};
+step.onclick=()=>{run=false;go.textContent='播放';let dt=1000/(kind.selectedIndex<3?art[2-kind.selectedIndex].fps:40);ms=(Math.floor(ms/dt)+1)*dt;draw()};
+flip.onclick=()=>{rev=!rev;draw()};bg.onclick=()=>{b=(b+1)%3;draw()};
+kind.onchange=()=>{ms=kind.selectedIndex>=3?50:0;draw()};
+kind.selectedIndex=0;ms=100;
+Promise.all(images).then(()=>{draw();requestAnimationFrame(loop)})
+</script>
+

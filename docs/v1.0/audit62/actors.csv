@@ -1,0 +1,121 @@
+﻿场景或预制体文件,对象ID,对象名,动画库,初始集合,初始帧ID,判定
+resources.assets,3916,Knight,resources.assets#20600,resources.assets#20598,397,本体或死亡，已有规则
+resources.assets,6436,Corpse Head,resources.assets#20600,resources.assets#20598,111,本体或死亡，已有规则
+resources.assets,6517,Knight Spike Death,resources.assets#20600,resources.assets#20598,139,本体或死亡，已有规则
+resources.assets,5707,Hero Death,resources.assets#20600,resources.assets#20598,87,本体或死亡，已有规则
+resources.assets,5764,Knight Acid Death,resources.assets#20600,resources.assets#20598,135,本体或死亡，已有规则
+resources.assets,7512,Hero Death,resources.assets#20600,resources.assets#20598,87,本体或死亡，已有规则
+sharedassets486.assets,5,Knight Idle,resources.assets#20600,resources.assets#20598,7,拟态单审，不自动改敌人
+Knight_Pickup,161,Knight,resources.assets#20600,resources.assets#20598,397,本体或死亡，已有规则
+Knight_Pickup,169,Hero Death,resources.assets#20600,resources.assets#20598,87,本体或死亡，已有规则
+Room_nailmaster,82,Knight Sit,sharedassets13.assets#119,sharedassets13.assets#121,137,专用坐姿未接
+Room_Fungus_Shaman,163,Knight Cutscene Animator,resources.assets#20600,resources.assets#20598,380,法术演员已接
+Crossroads_ShamanTemple,2553,Knight Cutscene Animator,resources.assets#20600,resources.assets#20598,380,法术演员已接
+Crossroads_50,367,Knight Sit,sharedassets13.assets#119,sharedassets13.assets#121,137,专用坐姿未接
+Ruins_Bathhouse,28,Knight Sit,sharedassets13.assets#119,sharedassets13.assets#121,137,专用坐姿未接
+Ruins1_24,266,Knight Cutscene Animator,resources.assets#20600,resources.assets#20598,380,法术演员已接
+Ruins1_24_boss,83,Knight Cutscene Animator,resources.assets#20600,resources.assets#20598,380,法术演员已接
+Fungus1_04_boss,34,Knight Lift,resources.assets#20600,resources.assets#20598,373,独立演员未接，复用 Collect Magical 3
+RestingGrounds_04,598,Knight Lift,resources.assets#20600,resources.assets#20598,373,独立演员未接，复用 Collect Magical 3
+RestingGrounds_07,37,Knight Dummy,sharedassets242.assets#48,sharedassets242.assets#49,6,已接可见人物，详见逐帧表
+Deepnest_30,368,Mimic Spider Fake4,resources.assets#20600,sharedassets19.assets#92,26,拟态单审，不自动改敌人
+Deepnest_31,375,Mimic Spider Fake1,resources.assets#20600,resources.assets#20598,2,拟态单审，不自动改敌人
+Deepnest_31,1138,Mimic Spider Fake3,resources.assets#20600,resources.assets#20598,32,拟态单审，不自动改敌人
+Deepnest_31,2517,Mimic Spider Fake2,resources.assets#20600,resources.assets#20598,65,拟态单审，不自动改敌人
+Deepnest_32,402,Knight Idle,resources.assets#20600,resources.assets#20598,7,拟态单审，不自动改敌人
+Deepnest_Spider_Town,2651,Knight Anim,sharedassets304.assets#49,sharedassets304.assets#48,25,蛛网未接
+Deepnest_Spider_Town,2650,Webbed Knight,sharedassets304.assets#49,sharedassets304.assets#48,18,蛛网未接
+Abyss_10,397,Knight Dummy,sharedassets337.assets#55,sharedassets337.assets#54,31,已接可见人物，详见逐帧表
+Abyss_12,230,Cutscene Knight,sharedassets338.assets#15,sharedassets338.assets#14,1,已接可见人物，详见逐帧表
+Abyss_15,622,Knight Dummy,sharedassets339.assets#22,sharedassets339.assets#23,57,剧情未接，场景被过滤
+Abyss_21,539,Knight Cutscene,sharedassets345.assets#19,sharedassets345.assets#18,8,已接可见人物，详见逐帧表
+White_Palace_03_hub,1954,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+White_Palace_11,82,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Grimm_Nightmare,560,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Nailcollection,656,Knight Dummy,sharedassets242.assets#48,sharedassets242.assets#49,6,同库画稿已做，此场景被过滤
+Dream_01_False_Knight,906,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_02_Mage_Lord,371,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_03_Infected_Knight,304,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_04_White_Defender,54,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Mighty_Zote,118,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Guardian_Hegemol,92,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Guardian_Lurien,94,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Guardian_Monomon,100,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Backer_Shrine,327,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Abyss,447,Dummy,sharedassets339.assets#22,sharedassets339.assets#23,49,剧情未接，场景被过滤
+Dream_Abyss,914,Dummy Over,sharedassets339.assets#22,sharedassets339.assets#23,34,剧情未接，场景被过滤
+Dream_Abyss,2557,Dummy,sharedassets339.assets#22,sharedassets339.assets#23,57,剧情未接，场景被过滤
+Dream_Final_Boss,165,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+Dream_Final_Boss,294,Knight Ball,sharedassets407.assets#264,sharedassets407.assets#267,172,终战逐镜判断
+Dream_Final_Boss,516,Knight Split,sharedassets407.assets#264,sharedassets407.assets#267,191,终战逐镜判断
+Dream_Final_Boss,468,Knight Ball,sharedassets407.assets#264,sharedassets407.assets#267,129,终战逐镜判断
+GG_Atrium,553,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Broken_Vessel,585,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Brooding_Mawlek,183,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Collector,201,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Crystal_Guardian,235,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Crystal_Guardian_2,221,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Dung_Defender,591,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Failed_Champion,174,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_False_Knight,183,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Flukemarm,546,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Galien,287,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Gorb,456,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Hu,641,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Markoth,193,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Marmu,445,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_No_Eyes,636,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Xero,289,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_God_Tamer,265,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Grey_Prince_Zote,271,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Grimm,299,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Grimm_Nightmare,772,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Gruz_Mother,164,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Hive_Knight,316,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Hollow_Knight,450,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Hornet_1,129,Knight Lift,resources.assets#20600,resources.assets#20598,373,独立演员未接，复用 Collect Magical 3
+GG_Hornet_1,222,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Hornet_2,257,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Lost_Kin,532,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Mantis_Lords,249,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Mega_Moss_Charger,656,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Nailmasters,360,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Nosk,71,Knight Idle,resources.assets#20600,resources.assets#20598,7,拟态单审，不自动改敌人
+GG_Nosk,318,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Oblobbles,169,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Painter,329,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Radiance,633,Knight Ball,sharedassets407.assets#264,sharedassets407.assets#267,172,终战逐镜判断
+GG_Radiance,938,Knight Ball,sharedassets407.assets#264,sharedassets407.assets#267,129,终战逐镜判断
+GG_Radiance,947,Knight Split,sharedassets407.assets#264,sharedassets407.assets#267,191,终战逐镜判断
+GG_Radiance,867,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Sly,342,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Soul_Master,270,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Soul_Tyrant,215,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Spa,601,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Traitor_Lord,373,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Uumuu,667,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Vengefly,148,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Watcher_Knights,790,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_White_Defender,405,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Engine,170,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Engine_Prime,267,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Engine_Root,244,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Mage_Knight,408,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Vengefly_V,150,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Mighty_Zote,494,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Gruz_Mother_V,483,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Brooding_Mawlek_V,199,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Mantis_Lords_V,252,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Nosk_Hornet,519,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Uumuu_V,642,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Gorb_V,407,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Markoth_V,324,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Marmu_V,607,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_No_Eyes_V,644,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Ghost_Xero_V,485,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Mage_Knight_V,626,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Collector_V,201,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Nosk_V,94,Knight Idle,resources.assets#20600,resources.assets#20598,7,拟态单审，不自动改敌人
+GG_Nosk_V,388,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Wyrm,560,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序
+GG_Unn,310,Knight Dream Arrival,sharedassets242.assets#48,sharedassets242.assets#50,0,已登记，检查场景加载时序

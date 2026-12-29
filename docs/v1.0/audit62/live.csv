@@ -1,0 +1,1966 @@
+﻿asset,library,slot,clip,frame,collectionID,spriteID,sprite
+resources.assets,20600,0,Idle,0,20598,7,idle_still_020000
+resources.assets,20600,0,Idle,1,20598,2,idle_still_020001
+resources.assets,20600,0,Idle,2,20598,8,idle_still_020002
+resources.assets,20600,0,Idle,3,20598,0,idle_still_020003
+resources.assets,20600,0,Idle,4,20598,6,idle_still_020004
+resources.assets,20600,0,Idle,5,20598,4,idle_still_020005
+resources.assets,20600,0,Idle,6,20598,3,idle_still_020006
+resources.assets,20600,0,Idle,7,20598,1,idle_still_020007
+resources.assets,20600,0,Idle,8,20598,5,idle_still_020008
+resources.assets,20600,1,Dash,0,20598,514,dash_v020001
+resources.assets,20600,1,Dash,1,20598,515,dash_v020002
+resources.assets,20600,1,Dash,2,20598,516,dash_v020003
+resources.assets,20600,1,Dash,3,20598,517,dash_v020004
+resources.assets,20600,1,Dash,4,20598,518,dash_v020005
+resources.assets,20600,1,Dash,5,20598,519,dash_v020006
+resources.assets,20600,1,Dash,6,20598,520,dash_v020007
+resources.assets,20600,1,Dash,7,20598,520,dash_v020007
+resources.assets,20600,1,Dash,8,20598,520,dash_v020007
+resources.assets,20600,1,Dash,9,20598,520,dash_v020007
+resources.assets,20600,1,Dash,10,20598,520,dash_v020007
+resources.assets,20600,1,Dash,11,20598,520,dash_v020007
+resources.assets,20600,2,Airborne,0,20598,22,jump_01
+resources.assets,20600,2,Airborne,1,20598,17,jump_02
+resources.assets,20600,2,Airborne,2,20598,19,jump_03
+resources.assets,20600,2,Airborne,3,20598,21,jump_04
+resources.assets,20600,2,Airborne,4,20598,20,jump_05
+resources.assets,20600,2,Airborne,5,20598,18,jump_06
+resources.assets,20600,2,Airborne,6,20598,23,fall_01
+resources.assets,20600,2,Airborne,7,20598,26,fall_02
+resources.assets,20600,2,Airborne,8,20598,27,fall_03
+resources.assets,20600,2,Airborne,9,20598,24,fall_04
+resources.assets,20600,2,Airborne,10,20598,25,fall_05
+resources.assets,20600,2,Airborne,11,20598,28,fall_06
+resources.assets,20600,3,SlashAlt,0,20598,152,slash_left_longer0006
+resources.assets,20600,3,SlashAlt,1,20598,149,slash_left_longer0007
+resources.assets,20600,3,SlashAlt,2,20598,157,slash_left_longer0008
+resources.assets,20600,3,SlashAlt,3,20598,159,slash_left_longer0009
+resources.assets,20600,3,SlashAlt,4,20598,159,slash_left_longer0009
+resources.assets,20600,3,SlashAlt,5,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,6,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,7,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,8,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,9,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,10,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,11,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,12,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,13,20598,153,slash_left_longer0010
+resources.assets,20600,3,SlashAlt,14,20598,153,slash_left_longer0010
+resources.assets,20600,4,Run,0,20598,32,idle_to_run0000
+resources.assets,20600,4,Run,1,20598,31,idle_to_run0001
+resources.assets,20600,4,Run,2,20598,30,idle_to_run0002
+resources.assets,20600,4,Run,3,20598,33,idle_to_run0003
+resources.assets,20600,4,Run,4,20598,29,idle_to_run0004
+resources.assets,20600,4,Run,5,20598,14,run0000
+resources.assets,20600,4,Run,6,20598,10,run0001
+resources.assets,20600,4,Run,7,20598,15,run0002
+resources.assets,20600,4,Run,8,20598,16,run0003
+resources.assets,20600,4,Run,9,20598,9,run0004
+resources.assets,20600,4,Run,10,20598,11,run0005
+resources.assets,20600,4,Run,11,20598,13,run0006
+resources.assets,20600,4,Run,12,20598,12,run0007
+resources.assets,20600,5,Slash,0,20598,148,slash_left_longer0000
+resources.assets,20600,5,Slash,1,20598,158,slash_left_longer0002
+resources.assets,20600,5,Slash,2,20598,154,slash_left_longer0003
+resources.assets,20600,5,Slash,3,20598,155,slash_left_longer0004
+resources.assets,20600,5,Slash,4,20598,155,slash_left_longer0004
+resources.assets,20600,5,Slash,5,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,6,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,7,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,8,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,9,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,10,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,11,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,12,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,13,20598,156,slash_left_longer0005
+resources.assets,20600,5,Slash,14,20598,156,slash_left_longer0005
+resources.assets,20600,6,SlashEffect,0,20598,44,slashes_effect0000
+resources.assets,20600,6,SlashEffect,1,20598,45,slashes_effect0003
+resources.assets,20600,6,SlashEffect,2,20598,51,slashes_effect0001
+resources.assets,20600,6,SlashEffect,3,20598,51,slashes_effect0001
+resources.assets,20600,6,SlashEffect,4,20598,46,slashes_effect0002
+resources.assets,20600,6,SlashEffect,5,20598,46,slashes_effect0002
+resources.assets,20600,7,SlashEffectAlt,0,20598,53,slashes_effect0004
+resources.assets,20600,7,SlashEffectAlt,1,20598,41,slashes_effect0007
+resources.assets,20600,7,SlashEffectAlt,2,20598,54,slashes_effect0005
+resources.assets,20600,7,SlashEffectAlt,3,20598,54,slashes_effect0005
+resources.assets,20600,7,SlashEffectAlt,4,20598,48,slashes_effect0006
+resources.assets,20600,7,SlashEffectAlt,5,20598,48,slashes_effect0006
+resources.assets,20600,8,UpSlash,0,20598,81,up_slash0000
+resources.assets,20600,8,UpSlash,1,20598,86,up_slash0001
+resources.assets,20600,8,UpSlash,2,20598,83,up_slash0002
+resources.assets,20600,8,UpSlash,3,20598,82,up_slash0003
+resources.assets,20600,8,UpSlash,4,20598,82,up_slash0003
+resources.assets,20600,8,UpSlash,5,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,6,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,7,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,8,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,9,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,10,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,11,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,12,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,13,20598,146,up_slash0004
+resources.assets,20600,8,UpSlash,14,20598,146,up_slash0004
+resources.assets,20600,9,DownSlash,0,20598,100,down_slash_v02000
+resources.assets,20600,9,DownSlash,1,20598,99,down_slash_v02001
+resources.assets,20600,9,DownSlash,2,20598,98,down_slash_v02002
+resources.assets,20600,9,DownSlash,3,20598,97,down_slash_v02003
+resources.assets,20600,9,DownSlash,4,20598,97,down_slash_v02003
+resources.assets,20600,9,DownSlash,5,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,6,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,7,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,8,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,9,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,10,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,11,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,12,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,13,20598,147,down_slash_v02004
+resources.assets,20600,9,DownSlash,14,20598,147,down_slash_v02004
+resources.assets,20600,10,Land,0,20598,75,land0000
+resources.assets,20600,10,Land,1,20598,73,land0001
+resources.assets,20600,10,Land,2,20598,74,land0002
+resources.assets,20600,11,HardLand,0,20598,78,hard_land0000
+resources.assets,20600,11,HardLand,1,20598,78,hard_land0000
+resources.assets,20600,11,HardLand,2,20598,77,hard_land0001
+resources.assets,20600,11,HardLand,3,20598,77,hard_land0001
+resources.assets,20600,11,HardLand,4,20598,79,hard_land0002
+resources.assets,20600,11,HardLand,5,20598,79,hard_land0002
+resources.assets,20600,11,HardLand,6,20598,79,hard_land0002
+resources.assets,20600,11,HardLand,7,20598,80,hard_land0003
+resources.assets,20600,11,HardLand,8,20598,80,hard_land0003
+resources.assets,20600,11,HardLand,9,20598,76,hard_land0004
+resources.assets,20600,12,LookDown,0,20598,69,look_down0000
+resources.assets,20600,12,LookDown,1,20598,67,look_down0001
+resources.assets,20600,12,LookDown,2,20598,72,look_down0002
+resources.assets,20600,12,LookDown,3,20598,70,look_down0003
+resources.assets,20600,12,LookDown,4,20598,68,look_down0004
+resources.assets,20600,12,LookDown,5,20598,71,look_down0005
+resources.assets,20600,13,LookUp,0,20598,63,look_up0000
+resources.assets,20600,13,LookUp,1,20598,65,look_up0001
+resources.assets,20600,13,LookUp,2,20598,61,look_up0002
+resources.assets,20600,13,LookUp,3,20598,66,look_up0003
+resources.assets,20600,13,LookUp,4,20598,64,look_up0004
+resources.assets,20600,13,LookUp,5,20598,62,look_up0005
+resources.assets,20600,14,UpSlashEffect,0,20598,95,up_slash_effect0000_0
+resources.assets,20600,14,UpSlashEffect,1,20598,96,up_slash_effect0002
+resources.assets,20600,14,UpSlashEffect,2,20598,85,up_slash_effect0000
+resources.assets,20600,14,UpSlashEffect,3,20598,85,up_slash_effect0000
+resources.assets,20600,14,UpSlashEffect,4,20598,84,up_slash_effect0001
+resources.assets,20600,14,UpSlashEffect,5,20598,84,up_slash_effect0001
+resources.assets,20600,15,DownSlashEffect,0,20598,107,down_slash_effect0000
+resources.assets,20600,15,DownSlashEffect,1,20598,110,down_slash_effect0003
+resources.assets,20600,15,DownSlashEffect,2,20598,108,down_slash_effect0001
+resources.assets,20600,15,DownSlashEffect,3,20598,108,down_slash_effect0001
+resources.assets,20600,15,DownSlashEffect,4,20598,109,down_slash_effect0002
+resources.assets,20600,15,DownSlashEffect,5,20598,109,down_slash_effect0002
+resources.assets,20600,16,Death,0,20598,87,death_anim0001
+resources.assets,20600,16,Death,1,20598,105,death_anim0002
+resources.assets,20600,16,Death,2,20598,103,death_anim0003
+resources.assets,20600,16,Death,3,20598,93,death_anim0004
+resources.assets,20600,16,Death,4,20598,102,death_anim0005
+resources.assets,20600,16,Death,5,20598,92,death_anim0006
+resources.assets,20600,16,Death,6,20598,106,death_anim0007
+resources.assets,20600,16,Death,7,20598,106,death_anim0007
+resources.assets,20600,16,Death,8,20598,89,death_anim0008
+resources.assets,20600,16,Death,9,20598,89,death_anim0008
+resources.assets,20600,16,Death,10,20598,101,death_anim0009
+resources.assets,20600,16,Death,11,20598,101,death_anim0009
+resources.assets,20600,16,Death,12,20598,90,death_anim0010
+resources.assets,20600,16,Death,13,20598,90,death_anim0010
+resources.assets,20600,16,Death,14,20598,94,death_anim0011
+resources.assets,20600,16,Death,15,20598,94,death_anim0011
+resources.assets,20600,16,Death,16,20598,91,death_anim0012
+resources.assets,20600,16,Death,17,20598,91,death_anim0012
+resources.assets,20600,17,SD Crys Grow,0,20598,55,superdash_crystal0000
+resources.assets,20600,17,SD Crys Grow,1,20598,49,superdash_crystal0001
+resources.assets,20600,17,SD Crys Grow,2,20598,161,superdash_crystal0002
+resources.assets,20600,18,Death Head Normal,0,20598,111,head_clean_option
+resources.assets,20600,19,Death Head Cracked,0,20598,112,head_cracked_option
+resources.assets,20600,20,Recoil,0,20598,60,stun0000
+resources.assets,20600,20,Recoil,1,20598,60,stun0000
+resources.assets,20600,20,Recoil,2,20598,56,stun0001
+resources.assets,20600,20,Recoil,3,20598,56,stun0001
+resources.assets,20600,20,Recoil,4,20598,57,stun0002
+resources.assets,20600,20,Recoil,5,20598,59,stun0003
+resources.assets,20600,20,Recoil,6,20598,58,stun0004
+resources.assets,20600,20,Recoil,7,20598,58,stun0004
+resources.assets,20600,21,DN Charge,0,20598,227,nail_slash0004
+resources.assets,20600,21,DN Charge,1,20598,230,nail_slash0005
+resources.assets,20600,21,DN Charge,2,20598,233,nail_slash0006
+resources.assets,20600,21,DN Charge,3,20598,229,nail_slash0007
+resources.assets,20600,21,DN Charge,4,20598,218,nail_slash0008
+resources.assets,20600,21,DN Charge,5,20598,219,nail_slash0009
+resources.assets,20600,21,DN Charge,6,20598,217,nail_slash0010
+resources.assets,20600,22,Lantern Idle,0,20598,546,lantern_idle0000
+resources.assets,20600,22,Lantern Idle,1,20598,547,lantern_idle0001
+resources.assets,20600,22,Lantern Idle,2,20598,543,lantern_idle0002
+resources.assets,20600,22,Lantern Idle,3,20598,548,lantern_idle0003
+resources.assets,20600,22,Lantern Idle,4,20598,550,lantern_idle0004
+resources.assets,20600,22,Lantern Idle,5,20598,541,lantern_idle0005
+resources.assets,20600,22,Lantern Idle,6,20598,540,lantern_idle0006
+resources.assets,20600,22,Lantern Idle,7,20598,549,lantern_idle0007
+resources.assets,20600,22,Lantern Idle,8,20598,545,lantern_idle0008
+resources.assets,20600,22,Lantern Idle,9,20598,551,lantern_idle0009
+resources.assets,20600,22,Lantern Idle,10,20598,542,lantern_idle0010
+resources.assets,20600,22,Lantern Idle,11,20598,544,lantern_idle0011
+resources.assets,20600,23,Acid Death,0,20598,135,acid_death000
+resources.assets,20600,23,Acid Death,1,20598,136,acid_death001
+resources.assets,20600,23,Acid Death,2,20598,137,acid_death002
+resources.assets,20600,23,Acid Death,3,20598,133,acid_death003
+resources.assets,20600,23,Acid Death,4,20598,134,acid_death004
+resources.assets,20600,23,Acid Death,5,20598,138,acid_death005
+resources.assets,20600,24,Spike Death,0,20598,139,spike_death000
+resources.assets,20600,24,Spike Death,1,20598,143,spike_death001
+resources.assets,20600,24,Spike Death,2,20598,140,spike_death002
+resources.assets,20600,24,Spike Death,3,20598,145,spike_death003
+resources.assets,20600,24,Spike Death,4,20598,141,spike_death004
+resources.assets,20600,24,Spike Death,5,20598,142,spike_death005
+resources.assets,20600,24,Spike Death,6,20598,144,spike_death006
+resources.assets,20600,24,Spike Death,7,20598,499,spike_death007
+resources.assets,20600,25,Hit Crack Appear,0,20598,155,slash_left_longer0004
+resources.assets,20600,25,Hit Crack Appear,1,20598,151,superdash_crystal0006
+resources.assets,20600,25,Hit Crack Appear,2,20598,156,slash_left_longer0005
+resources.assets,20600,25,Hit Crack Appear,3,20598,153,slash_left_longer0010
+resources.assets,20600,25,Hit Crack Appear,4,20598,152,slash_left_longer0006
+resources.assets,20600,25,Hit Crack Appear,5,20598,150,superdash_crystal0004
+resources.assets,20600,26,DN Cancel,0,20598,47,dream_nail_cancel0000
+resources.assets,20600,26,DN Cancel,1,20598,42,dream_nail_cancel0001
+resources.assets,20600,26,DN Cancel,2,20598,43,dream_nail_cancel0002
+resources.assets,20600,27,Collect Magical 1,0,20598,164,collect_magical0000
+resources.assets,20600,27,Collect Magical 1,1,20598,171,collect_magical0001
+resources.assets,20600,27,Collect Magical 1,2,20598,170,collect_magical0002
+resources.assets,20600,27,Collect Magical 1,3,20598,163,collect_magical0003
+resources.assets,20600,27,Collect Magical 1,4,20598,162,collect_magical0004
+resources.assets,20600,27,Collect Magical 1,5,20598,172,collect_magical0005
+resources.assets,20600,28,Collect Magical 2,0,20598,357,v020006
+resources.assets,20600,28,Collect Magical 2,1,20598,298,v020007
+resources.assets,20600,28,Collect Magical 2,2,20598,384,v020008
+resources.assets,20600,28,Collect Magical 2,3,20598,367,v020009
+resources.assets,20600,28,Collect Magical 2,4,20598,383,v020010
+resources.assets,20600,28,Collect Magical 2,5,20598,364,v020011
+resources.assets,20600,28,Collect Magical 2,6,20598,300,v020012
+resources.assets,20600,28,Collect Magical 2,7,20598,301,v020013
+resources.assets,20600,28,Collect Magical 2,8,20598,370,v020014
+resources.assets,20600,28,Collect Magical 2,9,20598,366,v020015
+resources.assets,20600,28,Collect Magical 2,10,20598,369,v020016
+resources.assets,20600,29,Collect Magical 3,0,20598,387,v020018
+resources.assets,20600,29,Collect Magical 3,1,20598,378,v020019
+resources.assets,20600,29,Collect Magical 3,2,20598,373,v020020
+resources.assets,20600,29,Collect Magical 3,3,20598,371,v020021
+resources.assets,20600,29,Collect Magical 3,4,20598,372,v020022
+resources.assets,20600,29,Collect Magical 3,5,20598,365,v020023
+resources.assets,20600,29,Collect Magical 3,6,20598,368,v020024
+resources.assets,20600,29,Collect Magical 3,7,20598,358,v020025
+resources.assets,20600,29,Collect Magical 3,8,20598,381,v020026
+resources.assets,20600,30,Collect Normal 1,0,20598,195,collect_normal0000
+resources.assets,20600,30,Collect Normal 1,1,20598,191,collect_normal0001
+resources.assets,20600,30,Collect Normal 1,2,20598,196,collect_normal0002
+resources.assets,20600,30,Collect Normal 1,3,20598,199,collect_normal0003
+resources.assets,20600,30,Collect Normal 1,4,20598,198,collect_normal0004
+resources.assets,20600,30,Collect Normal 1,5,20598,194,collect_normal0005
+resources.assets,20600,30,Collect Normal 1,6,20598,185,collect_normal0006
+resources.assets,20600,30,Collect Normal 1,7,20598,205,collect_normal0007
+resources.assets,20600,31,Collect Normal 2,0,20598,193,collect_normal0011
+resources.assets,20600,31,Collect Normal 2,1,20598,188,collect_normal0012
+resources.assets,20600,31,Collect Normal 2,2,20598,200,collect_normal0013
+resources.assets,20600,31,Collect Normal 2,3,20598,205,collect_normal0007
+resources.assets,20600,32,Collect Normal 3,0,20598,186,collect_normal0021
+resources.assets,20600,32,Collect Normal 3,1,20598,183,collect_normal0022
+resources.assets,20600,32,Collect Normal 3,2,20598,192,collect_normal0023
+resources.assets,20600,32,Collect Normal 3,3,20598,189,collect_normal0024
+resources.assets,20600,32,Collect Normal 3,4,20598,187,collect_normal0025
+resources.assets,20600,33,NA Charge,0,20598,184,first_charge_effect0000
+resources.assets,20600,33,NA Charge,1,20598,203,first_charge_effect0001
+resources.assets,20600,33,NA Charge,2,20598,202,first_charge_effect0002
+resources.assets,20600,33,NA Charge,3,20598,182,first_charge_effect0003
+resources.assets,20600,33,NA Charge,4,20598,181,first_charge_effect0004
+resources.assets,20600,33,NA Charge,5,20598,190,first_charge_effect0005
+resources.assets,20600,33,NA Charge,6,20598,197,first_charge_effect0006
+resources.assets,20600,33,NA Charge,7,20598,180,first_charge_effect0007
+resources.assets,20600,33,NA Charge,8,20598,201,first_charge_effect0008
+resources.assets,20600,35,Idle Wind,0,20598,245,hungry knight_side0000
+resources.assets,20600,35,Idle Wind,1,20598,249,hungry knight_side0001
+resources.assets,20600,35,Idle Wind,2,20598,248,hungry knight_side0002
+resources.assets,20600,35,Idle Wind,3,20598,247,hungry knight_side0003
+resources.assets,20600,35,Idle Wind,4,20598,246,hungry knight_side0004
+resources.assets,20600,36,Enter,0,20598,257,into_door0000
+resources.assets,20600,36,Enter,1,20598,252,into_door0001
+resources.assets,20600,36,Enter,2,20598,255,into_door0002
+resources.assets,20600,36,Enter,3,20598,258,into_door0003
+resources.assets,20600,36,Enter,4,20598,254,into_door0004
+resources.assets,20600,36,Enter,5,20598,251,into_door0005
+resources.assets,20600,36,Enter,6,20598,250,into_door0006
+resources.assets,20600,36,Enter,7,20598,259,into_door0007
+resources.assets,20600,36,Enter,8,20598,256,into_door0008
+resources.assets,20600,36,Enter,9,20598,253,into_door0009
+resources.assets,20600,37,Roar Lock,0,20598,287,roar_lock0003
+resources.assets,20600,37,Roar Lock,1,20598,280,roar_lock0004
+resources.assets,20600,37,Roar Lock,2,20598,282,roar_lock0005
+resources.assets,20600,37,Roar Lock,3,20598,285,roar_lock0006
+resources.assets,20600,37,Roar Lock,4,20598,281,roar_lock0007
+resources.assets,20600,37,Roar Lock,5,20598,283,roar_lock0008
+resources.assets,20600,38,Sit,0,20598,291,sit0000
+resources.assets,20600,38,Sit,1,20598,292,sit0001
+resources.assets,20600,38,Sit,2,20598,288,sit0002
+resources.assets,20600,39,Sit Lean,0,20598,296,sit_lean0000
+resources.assets,20600,39,Sit Lean,1,20598,293,sit_lean0001
+resources.assets,20600,39,Sit Lean,2,20598,294,sit_lean0002
+resources.assets,20600,41,Wake,0,20598,330,wake0001
+resources.assets,20600,41,Wake,1,20598,331,wake0002
+resources.assets,20600,41,Wake,2,20598,328,wake0003
+resources.assets,20600,41,Wake,3,20598,327,wake0004
+resources.assets,20600,41,Wake,4,20598,327,wake0004
+resources.assets,20600,41,Wake,5,20598,327,wake0004
+resources.assets,20600,41,Wake,6,20598,327,wake0004
+resources.assets,20600,41,Wake,7,20598,327,wake0004
+resources.assets,20600,41,Wake,8,20598,327,wake0004
+resources.assets,20600,41,Wake,9,20598,290,sit0003
+resources.assets,20600,41,Wake,10,20598,289,sit0004
+resources.assets,20600,41,Wake,11,20598,75,land0000
+resources.assets,20600,41,Wake,12,20598,73,land0001
+resources.assets,20600,41,Wake,13,20598,74,land0002
+resources.assets,20600,42,Get Off,0,20598,290,sit0003
+resources.assets,20600,42,Get Off,1,20598,289,sit0004
+resources.assets,20600,42,Get Off,2,20598,75,land0000
+resources.assets,20600,42,Get Off,3,20598,73,land0001
+resources.assets,20600,42,Get Off,4,20598,74,land0002
+resources.assets,20600,43,Sitting Asleep,0,20598,329,wake0000
+resources.assets,20600,44,Prostrate,0,20598,343,wake_up_ground0000
+resources.assets,20600,45,Prostrate Rise,0,20598,348,wake_up_ground0003
+resources.assets,20600,45,Prostrate Rise,1,20598,337,wake_up_ground0004
+resources.assets,20600,45,Prostrate Rise,2,20598,350,wake_up_ground0005
+resources.assets,20600,45,Prostrate Rise,3,20598,338,wake_up_ground0006
+resources.assets,20600,45,Prostrate Rise,4,20598,334,wake_up_ground0007
+resources.assets,20600,45,Prostrate Rise,5,20598,341,wake_up_ground0008
+resources.assets,20600,45,Prostrate Rise,6,20598,349,wake_up_ground0009
+resources.assets,20600,45,Prostrate Rise,7,20598,342,wake_up_ground0010
+resources.assets,20600,45,Prostrate Rise,8,20598,340,wake_up_ground0011
+resources.assets,20600,45,Prostrate Rise,9,20598,340,wake_up_ground0011
+resources.assets,20600,45,Prostrate Rise,10,20598,340,wake_up_ground0011
+resources.assets,20600,45,Prostrate Rise,11,20598,340,wake_up_ground0011
+resources.assets,20600,45,Prostrate Rise,12,20598,333,wake_up_ground0012
+resources.assets,20600,45,Prostrate Rise,13,20598,347,wake_up_ground0013
+resources.assets,20600,45,Prostrate Rise,14,20598,351,wake_up_ground0014
+resources.assets,20600,45,Prostrate Rise,15,20598,335,wake_up_ground0015
+resources.assets,20600,45,Prostrate Rise,16,20598,344,wake_up_ground0016
+resources.assets,20600,45,Prostrate Rise,17,20598,332,wake_up_ground0017
+resources.assets,20600,45,Prostrate Rise,18,20598,336,wake_up_ground0018
+resources.assets,20600,45,Prostrate Rise,19,20598,345,wake_up_ground0019
+resources.assets,20600,45,Prostrate Rise,20,20598,339,wake_up_ground0020
+resources.assets,20600,46,Stun,0,20598,60,stun0000
+resources.assets,20600,47,Turn,0,20598,326,turn001
+resources.assets,20600,47,Turn,1,20598,325,turn000
+resources.assets,20600,48,Run To Idle,0,20598,391,run_to_idle000
+resources.assets,20600,48,Run To Idle,1,20598,388,run_to_idle001
+resources.assets,20600,48,Run To Idle,2,20598,389,run_to_idle002
+resources.assets,20600,48,Run To Idle,3,20598,390,run_to_idle003
+resources.assets,20600,48,Run To Idle,4,20598,420,run_to_idle004
+resources.assets,20600,48,Run To Idle,5,20598,421,run_to_idle005
+resources.assets,20600,49,Focus,0,20598,464,focus_v020000
+resources.assets,20600,49,Focus,1,20598,453,focus_v020001
+resources.assets,20600,49,Focus,2,20598,456,focus_v020002
+resources.assets,20600,49,Focus,3,20598,461,focus_v020003
+resources.assets,20600,49,Focus,4,20598,455,focus_v020004
+resources.assets,20600,49,Focus,5,20598,462,focus_v020005
+resources.assets,20600,49,Focus,6,20598,459,focus_v020006
+resources.assets,20600,50,Focus Get,0,20598,458,focus_v020007
+resources.assets,20600,50,Focus Get,1,20598,458,focus_v020007
+resources.assets,20600,50,Focus Get,2,20598,454,focus_v020008
+resources.assets,20600,50,Focus Get,3,20598,457,focus_v020009
+resources.assets,20600,50,Focus Get,4,20598,463,focus_v020010
+resources.assets,20600,50,Focus Get,5,20598,460,focus_v020011
+resources.assets,20600,50,Focus Get,6,20598,456,focus_v020002
+resources.assets,20600,50,Focus Get,7,20598,461,focus_v020003
+resources.assets,20600,50,Focus Get,8,20598,455,focus_v020004
+resources.assets,20600,50,Focus Get,9,20598,462,focus_v020005
+resources.assets,20600,50,Focus Get,10,20598,459,focus_v020006
+resources.assets,20600,51,Focus End,0,20598,456,focus_v020002
+resources.assets,20600,51,Focus End,1,20598,453,focus_v020001
+resources.assets,20600,51,Focus End,2,20598,464,focus_v020000
+resources.assets,20600,52,Wake Up Ground,0,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,1,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,2,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,3,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,4,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,5,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,6,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,7,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,8,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,9,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,10,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,11,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,12,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,13,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,14,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,15,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,16,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,17,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,18,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,19,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,20,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,21,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,22,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,23,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,24,20598,343,wake_up_ground0000
+resources.assets,20600,52,Wake Up Ground,25,20598,352,wake_up_ground0001
+resources.assets,20600,52,Wake Up Ground,26,20598,346,wake_up_ground0002
+resources.assets,20600,52,Wake Up Ground,27,20598,348,wake_up_ground0003
+resources.assets,20600,52,Wake Up Ground,28,20598,337,wake_up_ground0004
+resources.assets,20600,52,Wake Up Ground,29,20598,350,wake_up_ground0005
+resources.assets,20600,52,Wake Up Ground,30,20598,338,wake_up_ground0006
+resources.assets,20600,52,Wake Up Ground,31,20598,334,wake_up_ground0007
+resources.assets,20600,52,Wake Up Ground,32,20598,341,wake_up_ground0008
+resources.assets,20600,52,Wake Up Ground,33,20598,349,wake_up_ground0009
+resources.assets,20600,52,Wake Up Ground,34,20598,349,wake_up_ground0009
+resources.assets,20600,52,Wake Up Ground,35,20598,349,wake_up_ground0009
+resources.assets,20600,52,Wake Up Ground,36,20598,349,wake_up_ground0009
+resources.assets,20600,52,Wake Up Ground,37,20598,349,wake_up_ground0009
+resources.assets,20600,52,Wake Up Ground,38,20598,347,wake_up_ground0013
+resources.assets,20600,52,Wake Up Ground,39,20598,351,wake_up_ground0014
+resources.assets,20600,52,Wake Up Ground,40,20598,335,wake_up_ground0015
+resources.assets,20600,52,Wake Up Ground,41,20598,344,wake_up_ground0016
+resources.assets,20600,52,Wake Up Ground,42,20598,332,wake_up_ground0017
+resources.assets,20600,52,Wake Up Ground,43,20598,336,wake_up_ground0018
+resources.assets,20600,52,Wake Up Ground,44,20598,345,wake_up_ground0019
+resources.assets,20600,52,Wake Up Ground,45,20598,7,idle_still_020000
+resources.assets,20600,53,Focus Get Once,0,20598,458,focus_v020007
+resources.assets,20600,53,Focus Get Once,1,20598,454,focus_v020008
+resources.assets,20600,53,Focus Get Once,2,20598,457,focus_v020009
+resources.assets,20600,53,Focus Get Once,3,20598,463,focus_v020010
+resources.assets,20600,53,Focus Get Once,4,20598,460,focus_v020011
+resources.assets,20600,54,Hazard Respawn,0,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,1,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,2,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,3,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,4,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,5,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,6,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,7,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,8,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,9,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,10,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,11,20598,349,wake_up_ground0009
+resources.assets,20600,54,Hazard Respawn,12,20598,347,wake_up_ground0013
+resources.assets,20600,54,Hazard Respawn,13,20598,351,wake_up_ground0014
+resources.assets,20600,54,Hazard Respawn,14,20598,335,wake_up_ground0015
+resources.assets,20600,54,Hazard Respawn,15,20598,344,wake_up_ground0016
+resources.assets,20600,54,Hazard Respawn,16,20598,332,wake_up_ground0017
+resources.assets,20600,54,Hazard Respawn,17,20598,336,wake_up_ground0018
+resources.assets,20600,54,Hazard Respawn,18,20598,345,wake_up_ground0019
+resources.assets,20600,54,Hazard Respawn,19,20598,7,idle_still_020000
+resources.assets,20600,55,Walk,0,20598,430,walk0001
+resources.assets,20600,55,Walk,1,20598,432,walk0002
+resources.assets,20600,55,Walk,2,20598,428,walk0003
+resources.assets,20600,55,Walk,3,20598,427,walk0004
+resources.assets,20600,55,Walk,4,20598,426,walk0005
+resources.assets,20600,55,Walk,5,20598,433,walk0006
+resources.assets,20600,55,Walk,6,20598,429,walk0007
+resources.assets,20600,56,Respawn Wake,0,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,1,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,2,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,3,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,4,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,5,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,6,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,7,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,8,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,9,20598,329,wake0000
+resources.assets,20600,56,Respawn Wake,10,20598,330,wake0001
+resources.assets,20600,56,Respawn Wake,11,20598,331,wake0002
+resources.assets,20600,56,Respawn Wake,12,20598,328,wake0003
+resources.assets,20600,56,Respawn Wake,13,20598,327,wake0004
+resources.assets,20600,57,Sit Fall Asleep,0,20598,330,wake0001
+resources.assets,20600,57,Sit Fall Asleep,1,20598,329,wake0000
+resources.assets,20600,58,Map Idle,0,20598,438,idle_map0003
+resources.assets,20600,58,Map Idle,1,20598,434,idle_map0004
+resources.assets,20600,58,Map Idle,2,20598,440,idle_map0005
+resources.assets,20600,58,Map Idle,3,20598,442,idle_map0006
+resources.assets,20600,58,Map Idle,4,20598,441,idle_map0007
+resources.assets,20600,58,Map Idle,5,20598,437,idle_map0008
+resources.assets,20600,58,Map Idle,6,20598,436,idle_map0002
+resources.assets,20600,59,Map Away,0,20598,435,idle_map0001
+resources.assets,20600,59,Map Away,1,20598,439,idle_map0000
+resources.assets,20600,60,Fall,0,20598,23,fall_01
+resources.assets,20600,60,Fall,1,20598,26,fall_02
+resources.assets,20600,60,Fall,2,20598,27,fall_03
+resources.assets,20600,60,Fall,3,20598,24,fall_04
+resources.assets,20600,60,Fall,4,20598,25,fall_05
+resources.assets,20600,60,Fall,5,20598,28,fall_06
+resources.assets,20600,61,TurnToIdle,0,20598,326,turn001
+resources.assets,20600,61,TurnToIdle,1,20598,325,turn000
+resources.assets,20600,61,TurnToIdle,2,20598,7,idle_still_020000
+resources.assets,20600,61,TurnToIdle,3,20598,2,idle_still_020001
+resources.assets,20600,61,TurnToIdle,4,20598,8,idle_still_020002
+resources.assets,20600,61,TurnToIdle,5,20598,0,idle_still_020003
+resources.assets,20600,61,TurnToIdle,6,20598,6,idle_still_020004
+resources.assets,20600,61,TurnToIdle,7,20598,4,idle_still_020005
+resources.assets,20600,61,TurnToIdle,8,20598,3,idle_still_020006
+resources.assets,20600,61,TurnToIdle,9,20598,1,idle_still_020007
+resources.assets,20600,61,TurnToIdle,10,20598,5,idle_still_020008
+resources.assets,20600,62,Collect Magical Fall,0,20598,374,v020027
+resources.assets,20600,62,Collect Magical Fall,1,20598,359,v020028
+resources.assets,20600,62,Collect Magical Fall,2,20598,362,v020029
+resources.assets,20600,62,Collect Magical Fall,3,20598,380,v020030
+resources.assets,20600,62,Collect Magical Fall,4,20598,386,v020031
+resources.assets,20600,63,Collect Magical Land,0,20598,302,v020032
+resources.assets,20600,63,Collect Magical Land,1,20598,363,v020033
+resources.assets,20600,64,LookUpEnd,0,20598,65,look_up0001
+resources.assets,20600,64,LookUpEnd,1,20598,63,look_up0000
+resources.assets,20600,64,LookUpEnd,2,20598,7,idle_still_020000
+resources.assets,20600,65,Idle Hurt,0,20598,191,collect_normal0001
+resources.assets,20600,65,Idle Hurt,1,20598,196,collect_normal0002
+resources.assets,20600,65,Idle Hurt,2,20598,467,idle_low_health000
+resources.assets,20600,65,Idle Hurt,3,20598,466,idle_low_health001
+resources.assets,20600,65,Idle Hurt,4,20598,470,idle_low_health002
+resources.assets,20600,65,Idle Hurt,5,20598,471,idle_low_health003
+resources.assets,20600,65,Idle Hurt,6,20598,472,idle_low_health004
+resources.assets,20600,65,Idle Hurt,7,20598,468,idle_low_health005
+resources.assets,20600,65,Idle Hurt,8,20598,465,idle_low_health006
+resources.assets,20600,65,Idle Hurt,9,20598,474,idle_low_health007
+resources.assets,20600,65,Idle Hurt,10,20598,469,idle_low_health008
+resources.assets,20600,65,Idle Hurt,11,20598,473,idle_low_health009
+resources.assets,20600,66,LookDownEnd,0,20598,67,look_down0001
+resources.assets,20600,66,LookDownEnd,1,20598,69,look_down0000
+resources.assets,20600,67,Collect Heart Piece,0,20598,357,v020006
+resources.assets,20600,67,Collect Heart Piece,1,20598,298,v020007
+resources.assets,20600,67,Collect Heart Piece,2,20598,384,v020008
+resources.assets,20600,67,Collect Heart Piece,3,20598,367,v020009
+resources.assets,20600,67,Collect Heart Piece,4,20598,383,v020010
+resources.assets,20600,67,Collect Heart Piece,5,20598,364,v020011
+resources.assets,20600,67,Collect Heart Piece,6,20598,300,v020012
+resources.assets,20600,67,Collect Heart Piece,7,20598,301,v020013
+resources.assets,20600,67,Collect Heart Piece,8,20598,370,v020014
+resources.assets,20600,68,Collect Heart Piece End,0,20598,178,collect_magical0017
+resources.assets,20600,68,Collect Heart Piece End,1,20598,173,collect_magical0007
+resources.assets,20600,68,Collect Heart Piece End,2,20598,176,collect_magical0006
+resources.assets,20600,69,Fireball1 Cast,0,20598,475,cast_v030005
+resources.assets,20600,69,Fireball1 Cast,1,20598,488,cast_v030006
+resources.assets,20600,69,Fireball1 Cast,2,20598,481,cast_v030007
+resources.assets,20600,69,Fireball1 Cast,3,20598,486,cast_v030008
+resources.assets,20600,69,Fireball1 Cast,4,20598,485,cast_v030009
+resources.assets,20600,69,Fireball1 Cast,5,20598,484,cast_v030013
+resources.assets,20600,70,Fireball Antic,0,20598,476,cast_v030001
+resources.assets,20600,70,Fireball Antic,1,20598,478,cast_v030003
+resources.assets,20600,70,Fireball Antic,2,20598,480,cast_v030004
+resources.assets,20600,72,SD Crys Idle,0,20598,161,superdash_crystal0002
+resources.assets,20600,73,Scream 2 Get,0,20598,747,scream_cast_lvl_020001
+resources.assets,20600,73,Scream 2 Get,1,20598,748,scream_cast_lvl_020002
+resources.assets,20600,73,Scream 2 Get,2,20598,749,scream_cast_lvl_020003
+resources.assets,20600,73,Scream 2 Get,3,20598,750,scream_cast_lvl_020004
+resources.assets,20600,73,Scream 2 Get,4,20598,751,scream_cast_lvl_020005
+resources.assets,20600,73,Scream 2 Get,5,20598,752,scream_cast_lvl_020006
+resources.assets,20600,73,Scream 2 Get,6,20598,753,scream_cast_lvl_020007
+resources.assets,20600,73,Scream 2 Get,7,20598,751,scream_cast_lvl_020005
+resources.assets,20600,73,Scream 2 Get,8,20598,752,scream_cast_lvl_020006
+resources.assets,20600,73,Scream 2 Get,9,20598,753,scream_cast_lvl_020007
+resources.assets,20600,73,Scream 2 Get,10,20598,754,scream_cast_lvl_020008
+resources.assets,20600,75,Sit Map Open,0,20598,510,sit_map_look0026
+resources.assets,20600,75,Sit Map Open,1,20598,512,sit_map_look0027
+resources.assets,20600,75,Sit Map Open,2,20598,509,sit_map_look0028
+resources.assets,20600,75,Sit Map Open,3,20598,511,sit_map_look0029
+resources.assets,20600,76,Wake To Sit,0,20598,330,wake0001
+resources.assets,20600,76,Wake To Sit,1,20598,331,wake0002
+resources.assets,20600,76,Wake To Sit,2,20598,328,wake0003
+resources.assets,20600,76,Wake To Sit,3,20598,327,wake0004
+resources.assets,20600,76,Wake To Sit,4,20598,327,wake0004
+resources.assets,20600,76,Wake To Sit,5,20598,327,wake0004
+resources.assets,20600,76,Wake To Sit,6,20598,327,wake0004
+resources.assets,20600,76,Wake To Sit,7,20598,327,wake0004
+resources.assets,20600,76,Wake To Sit,8,20598,327,wake0004
+resources.assets,20600,77,Sit Map Close,0,20598,511,sit_map_look0029
+resources.assets,20600,77,Sit Map Close,1,20598,509,sit_map_look0028
+resources.assets,20600,77,Sit Map Close,2,20598,512,sit_map_look0027
+resources.assets,20600,77,Sit Map Close,3,20598,510,sit_map_look0026
+resources.assets,20600,77,Sit Map Close,4,20598,288,sit0002
+resources.assets,20600,78,Dash To Idle,0,20598,521,dash_v020008
+resources.assets,20600,78,Dash To Idle,1,20598,522,dash_v020009
+resources.assets,20600,78,Dash To Idle,2,20598,523,dash_v020010
+resources.assets,20600,78,Dash To Idle,3,20598,524,dash_v020011
+resources.assets,20600,79,Dash Down,0,20598,525,dash_down0000
+resources.assets,20600,79,Dash Down,1,20598,526,dash_down0001
+resources.assets,20600,79,Dash Down,2,20598,527,dash_down0002
+resources.assets,20600,79,Dash Down,3,20598,528,dash_down0003
+resources.assets,20600,79,Dash Down,4,20598,529,dash_down0004
+resources.assets,20600,80,Dash Down Land,0,20598,334,wake_up_ground0007
+resources.assets,20600,80,Dash Down Land,1,20598,186,collect_normal0021
+resources.assets,20600,80,Dash Down Land,2,20598,183,collect_normal0022
+resources.assets,20600,80,Dash Down Land,3,20598,192,collect_normal0023
+resources.assets,20600,81,Dash Effect,0,20598,535,dash_effect0000
+resources.assets,20600,81,Dash Effect,1,20598,536,dash_effect0001
+resources.assets,20600,81,Dash Effect,2,20598,534,dash_effect0002
+resources.assets,20600,81,Dash Effect,3,20598,533,dash_effect0003
+resources.assets,20600,81,Dash Effect,4,20598,532,dash_effect0004
+resources.assets,20600,81,Dash Effect,5,20598,537,dash_effect0005
+resources.assets,20600,81,Dash Effect,6,20598,538,dash_effect0006
+resources.assets,20600,81,Dash Effect,7,20598,539,dash_effect0007
+resources.assets,20600,82,Lantern Run,0,20598,554,lantern_run0000
+resources.assets,20600,82,Lantern Run,1,20598,557,lantern_run0001
+resources.assets,20600,82,Lantern Run,2,20598,558,lantern_run0002
+resources.assets,20600,82,Lantern Run,3,20598,552,lantern_run0003
+resources.assets,20600,82,Lantern Run,4,20598,559,lantern_run0004
+resources.assets,20600,82,Lantern Run,5,20598,555,lantern_run0005
+resources.assets,20600,82,Lantern Run,6,20598,553,lantern_run0006
+resources.assets,20600,82,Lantern Run,7,20598,556,lantern_run0007
+resources.assets,20600,83,Wall Slide,0,20598,353,wall_slide0000
+resources.assets,20600,83,Wall Slide,1,20598,355,wall_slide0001
+resources.assets,20600,83,Wall Slide,2,20598,356,wall_slide0002
+resources.assets,20600,83,Wall Slide,3,20598,354,wall_slide0003
+resources.assets,20600,84,SD Charge Ground,0,20598,314,superdash0000
+resources.assets,20600,84,SD Charge Ground,1,20598,312,superdash0001
+resources.assets,20600,84,SD Charge Ground,2,20598,317,superdash0002
+resources.assets,20600,84,SD Charge Ground,3,20598,306,superdash0003
+resources.assets,20600,84,SD Charge Ground,4,20598,311,superdash0004
+resources.assets,20600,84,SD Charge Ground,5,20598,305,superdash0005
+resources.assets,20600,84,SD Charge Ground,6,20598,313,superdash0006
+resources.assets,20600,84,SD Charge Ground,7,20598,309,superdash0007
+resources.assets,20600,85,SD Dash,0,20598,315,superdash0011
+resources.assets,20600,85,SD Dash,1,20598,310,superdash0012
+resources.assets,20600,85,SD Dash,2,20598,307,superdash0013
+resources.assets,20600,85,SD Dash,3,20598,308,superdash0014
+resources.assets,20600,86,SD Fx Charge,0,20598,568,charge_v010000
+resources.assets,20600,86,SD Fx Charge,1,20598,572,charge_v010001
+resources.assets,20600,86,SD Fx Charge,2,20598,576,charge_v010002
+resources.assets,20600,86,SD Fx Charge,3,20598,581,charge_v010003
+resources.assets,20600,86,SD Fx Charge,4,20598,575,charge_v010004
+resources.assets,20600,86,SD Fx Charge,5,20598,577,charge_v010005
+resources.assets,20600,86,SD Fx Charge,6,20598,569,charge_v010006
+resources.assets,20600,86,SD Fx Charge,7,20598,579,charge_v010007
+resources.assets,20600,86,SD Fx Charge,8,20598,580,charge_v010008
+resources.assets,20600,86,SD Fx Charge,9,20598,571,charge_v010009
+resources.assets,20600,86,SD Fx Charge,10,20598,578,charge_v010010
+resources.assets,20600,86,SD Fx Charge,11,20598,582,charge_v010011
+resources.assets,20600,86,SD Fx Charge,12,20598,567,charge_v010012
+resources.assets,20600,86,SD Fx Charge,13,20598,574,charge_v010013
+resources.assets,20600,86,SD Fx Charge,14,20598,573,charge_v010014
+resources.assets,20600,86,SD Fx Charge,15,20598,570,charge_v010015
+resources.assets,20600,87,SD Charge Ground End,0,20598,306,superdash0003
+resources.assets,20600,87,SD Charge Ground End,1,20598,317,superdash0002
+resources.assets,20600,87,SD Charge Ground End,2,20598,312,superdash0001
+resources.assets,20600,87,SD Charge Ground End,3,20598,314,superdash0000
+resources.assets,20600,88,SD Fx Bling,0,20598,583,bling0000
+resources.assets,20600,88,SD Fx Bling,1,20598,588,bling0001
+resources.assets,20600,88,SD Fx Bling,2,20598,585,bling0002
+resources.assets,20600,88,SD Fx Bling,3,20598,587,bling0003
+resources.assets,20600,88,SD Fx Bling,4,20598,589,bling0004
+resources.assets,20600,88,SD Fx Bling,5,20598,586,bling0005
+resources.assets,20600,88,SD Fx Bling,6,20598,584,bling0006
+resources.assets,20600,88,SD Fx Bling,7,20598,590,bling0007
+resources.assets,20600,88,SD Fx Bling,8,20598,597,bling0008
+resources.assets,20600,89,SD Fx Burst,0,20598,34,dash_burst0000
+resources.assets,20600,89,SD Fx Burst,1,20598,35,dash_burst0001
+resources.assets,20600,89,SD Fx Burst,2,20598,36,dash_burst0002
+resources.assets,20600,89,SD Fx Burst,3,20598,37,dash_burst0003
+resources.assets,20600,89,SD Fx Burst,4,20598,38,dash_burst0004
+resources.assets,20600,89,SD Fx Burst,5,20598,39,dash_burst0005
+resources.assets,20600,90,SD Hit Wall,0,20598,353,wall_slide0000
+resources.assets,20600,91,Quake Antic,0,20598,401,quake0000
+resources.assets,20600,91,Quake Antic,1,20598,392,quake0001
+resources.assets,20600,91,Quake Antic,2,20598,393,quake0003
+resources.assets,20600,91,Quake Antic,3,20598,396,quake0005
+resources.assets,20600,91,Quake Antic,4,20598,406,quake0006
+resources.assets,20600,92,Quake Fall,0,20598,397,quake0008
+resources.assets,20600,92,Quake Fall,1,20598,399,quake0009
+resources.assets,20600,92,Quake Fall,2,20598,404,quake0010
+resources.assets,20600,93,Quake Land,0,20598,394,quake0011
+resources.assets,20600,93,Quake Land,1,20598,398,quake0012
+resources.assets,20600,93,Quake Land,2,20598,398,quake0012
+resources.assets,20600,93,Quake Land,3,20598,398,quake0012
+resources.assets,20600,93,Quake Land,4,20598,398,quake0012
+resources.assets,20600,93,Quake Land,5,20598,398,quake0012
+resources.assets,20600,93,Quake Land,6,20598,398,quake0012
+resources.assets,20600,93,Quake Land,7,20598,403,quake0013
+resources.assets,20600,93,Quake Land,8,20598,402,quake0014
+resources.assets,20600,94,Map Walk,0,20598,446,walk_map0002
+resources.assets,20600,94,Map Walk,1,20598,448,walk_map0003
+resources.assets,20600,94,Map Walk,2,20598,452,walk_map0004
+resources.assets,20600,94,Map Walk,3,20598,443,walk_map0005
+resources.assets,20600,94,Map Walk,4,20598,451,walk_map0006
+resources.assets,20600,94,Map Walk,5,20598,445,walk_map0007
+resources.assets,20600,94,Map Walk,6,20598,450,walk_map0008
+resources.assets,20600,94,Map Walk,7,20598,449,walk_map0009
+resources.assets,20600,95,SD Air Brake,0,20598,599,air_break0000
+resources.assets,20600,95,SD Air Brake,1,20598,598,air_break0001
+resources.assets,20600,95,SD Air Brake,2,20598,601,air_break0002
+resources.assets,20600,95,SD Air Brake,3,20598,602,air_break0003
+resources.assets,20600,95,SD Air Brake,4,20598,600,air_break0004
+resources.assets,20600,95,SD Air Brake,5,20598,21,jump_04
+resources.assets,20600,95,SD Air Brake,6,20598,20,jump_05
+resources.assets,20600,95,SD Air Brake,7,20598,18,jump_06
+resources.assets,20600,96,SD Wall Charge,0,20598,607,wall_charge0000
+resources.assets,20600,96,SD Wall Charge,1,20598,611,wall_charge0001
+resources.assets,20600,96,SD Wall Charge,2,20598,604,wall_charge0002
+resources.assets,20600,96,SD Wall Charge,3,20598,612,wall_charge0003
+resources.assets,20600,96,SD Wall Charge,4,20598,609,wall_charge0004
+resources.assets,20600,96,SD Wall Charge,5,20598,605,wall_charge0005
+resources.assets,20600,96,SD Wall Charge,6,20598,603,wall_charge0007
+resources.assets,20600,96,SD Wall Charge,7,20598,610,wall_charge0008
+resources.assets,20600,96,SD Wall Charge,8,20598,606,wall_charge0009
+resources.assets,20600,97,Double Jump,0,20598,639,double_jump_v020000
+resources.assets,20600,97,Double Jump,1,20598,640,double_jump_v020001
+resources.assets,20600,97,Double Jump,2,20598,641,double_jump_v020002
+resources.assets,20600,97,Double Jump,3,20598,642,double_jump_v020003
+resources.assets,20600,97,Double Jump,4,20598,643,double_jump_v020004
+resources.assets,20600,97,Double Jump,5,20598,644,double_jump_v020005
+resources.assets,20600,97,Double Jump,6,20598,645,double_jump_v020006
+resources.assets,20600,97,Double Jump,7,20598,646,double_jump_v020007
+resources.assets,20600,99,Double Jump Wings 2,0,22572,22,double_jump_wings0000
+resources.assets,20600,99,Double Jump Wings 2,1,22572,23,double_jump_wings0001
+resources.assets,20600,99,Double Jump Wings 2,2,22572,24,double_jump_wings0002
+resources.assets,20600,99,Double Jump Wings 2,3,22572,25,double_jump_wings0003
+resources.assets,20600,99,Double Jump Wings 2,4,22572,26,double_jump_wings0004
+resources.assets,20600,99,Double Jump Wings 2,5,22572,27,double_jump_wings0005
+resources.assets,20600,100,Fireball2 Cast,0,20598,613,cast_level_020000
+resources.assets,20600,100,Fireball2 Cast,1,20598,614,cast_level_020001
+resources.assets,20600,100,Fireball2 Cast,2,20598,615,cast_level_020002
+resources.assets,20600,100,Fireball2 Cast,3,20598,616,cast_level_020003
+resources.assets,20600,100,Fireball2 Cast,4,20598,617,cast_level_020004
+resources.assets,20600,100,Fireball2 Cast,5,20598,621,cast_level_020008
+resources.assets,20600,101,Map Open,0,20598,439,idle_map0000
+resources.assets,20600,101,Map Open,1,20598,435,idle_map0001
+resources.assets,20600,101,Map Open,2,20598,436,idle_map0002
+resources.assets,20600,102,NA Big Slash,0,20598,658,charge_slash0000
+resources.assets,20600,102,NA Big Slash,1,20598,659,charge_slash0001
+resources.assets,20600,102,NA Big Slash,2,20598,660,charge_slash0002
+resources.assets,20600,102,NA Big Slash,3,20598,661,charge_slash0003
+resources.assets,20600,102,NA Big Slash,4,20598,662,charge_slash0004
+resources.assets,20600,102,NA Big Slash,5,20598,663,charge_slash0005
+resources.assets,20600,102,NA Big Slash,6,20598,664,charge_slash0006
+resources.assets,20600,102,NA Big Slash,7,20598,665,charge_slash0007
+resources.assets,20600,103,NA Big Slash Effect,0,20598,666,charge_slash_effect0000
+resources.assets,20600,103,NA Big Slash Effect,1,20598,666,charge_slash_effect0000
+resources.assets,20600,103,NA Big Slash Effect,2,20598,666,charge_slash_effect0000
+resources.assets,20600,103,NA Big Slash Effect,3,20598,666,charge_slash_effect0000
+resources.assets,20600,103,NA Big Slash Effect,4,20598,666,charge_slash_effect0000
+resources.assets,20600,103,NA Big Slash Effect,5,20598,666,charge_slash_effect0000
+resources.assets,20600,103,NA Big Slash Effect,6,20598,667,charge_slash_effect0001
+resources.assets,20600,103,NA Big Slash Effect,7,20598,667,charge_slash_effect0001
+resources.assets,20600,103,NA Big Slash Effect,8,20598,668,charge_slash_effect0002
+resources.assets,20600,103,NA Big Slash Effect,9,20598,668,charge_slash_effect0002
+resources.assets,20600,103,NA Big Slash Effect,10,20598,669,charge_slash_effect0003
+resources.assets,20600,103,NA Big Slash Effect,11,20598,669,charge_slash_effect0003
+resources.assets,20600,103,NA Big Slash Effect,12,20598,670,charge_slash_effect0004
+resources.assets,20600,103,NA Big Slash Effect,13,20598,670,charge_slash_effect0004
+resources.assets,20600,103,NA Big Slash Effect,14,20598,672,charge_slash_effect0006
+resources.assets,20600,103,NA Big Slash Effect,15,20598,673,charge_slash_effect0007
+resources.assets,20600,104,TurnToBG,0,20598,257,into_door0000
+resources.assets,20600,104,TurnToBG,1,20598,252,into_door0001
+resources.assets,20600,104,TurnToBG,2,20598,254,into_door0004
+resources.assets,20600,105,NA Charged Effect,0,20598,260,nail_charge_effect0000
+resources.assets,20600,105,NA Charged Effect,1,20598,261,nail_charge_effect0001
+resources.assets,20600,105,NA Charged Effect,2,20598,262,nail_charge_effect0002
+resources.assets,20600,105,NA Charged Effect,3,20598,263,nail_charge_effect0003
+resources.assets,20600,105,NA Charged Effect,4,20598,264,nail_charge_effect0004
+resources.assets,20600,105,NA Charged Effect,5,20598,265,nail_charge_effect0005
+resources.assets,20600,105,NA Charged Effect,6,20598,622,nail_charge_effect0006
+resources.assets,20600,105,NA Charged Effect,7,20598,623,nail_charge_effect0007
+resources.assets,20600,105,NA Charged Effect,8,20598,624,nail_charge_effect0008
+resources.assets,20600,105,NA Charged Effect,9,20598,625,nail_charge_effect0009
+resources.assets,20600,107,NA Cyclone,0,20598,678,cyclone_slash0003
+resources.assets,20600,107,NA Cyclone,1,20598,679,cyclone_slash0004
+resources.assets,20600,107,NA Cyclone,2,20598,680,cyclone_slash0005
+resources.assets,20600,107,NA Cyclone,3,20598,681,cyclone_slash0006
+resources.assets,20600,107,NA Cyclone,4,20598,682,cyclone_slash0007
+resources.assets,20600,108,NA Cyclone End,0,20598,683,cyclone_slash0008
+resources.assets,20600,108,NA Cyclone End,1,20598,684,cyclone_slash0009
+resources.assets,20600,108,NA Cyclone End,2,20598,685,cyclone_slash0010
+resources.assets,20600,109,NA Cyclone Start,0,20598,675,cyclone_slash0000
+resources.assets,20600,109,NA Cyclone Start,1,20598,676,cyclone_slash0001
+resources.assets,20600,109,NA Cyclone Start,2,20598,677,cyclone_slash0002
+resources.assets,20600,110,Quake Fall 2,0,20598,696,quake_cast_level_02_shadow0001
+resources.assets,20600,110,Quake Fall 2,1,20598,697,quake_cast_level_02_shadow0002
+resources.assets,20600,110,Quake Fall 2,2,20598,698,quake_cast_level_02_shadow0003
+resources.assets,20600,111,Quake Land 2,0,20598,700,quake_cast_level_02_shadow0005
+resources.assets,20600,111,Quake Land 2,1,20598,701,quake_cast_level_02_shadow0006
+resources.assets,20600,111,Quake Land 2,2,20598,702,quake_cast_level_02_shadow0007
+resources.assets,20600,111,Quake Land 2,3,20598,703,quake_cast_level_02_shadow0008
+resources.assets,20600,111,Quake Land 2,4,20598,704,quake_cast_level_02_shadow0009
+resources.assets,20600,111,Quake Land 2,5,20598,705,quake_cast_level_02_shadow0010
+resources.assets,20600,111,Quake Land 2,6,20598,706,quake_cast_level_02_shadow0011
+resources.assets,20600,111,Quake Land 2,7,20598,707,quake_cast_level_02_shadow0012
+resources.assets,20600,111,Quake Land 2,8,20598,708,quake_cast_level_02_shadow0013
+resources.assets,20600,111,Quake Land 2,9,20598,709,quake_cast_level_02_shadow0014
+resources.assets,20600,111,Quake Land 2,10,20598,710,quake_cast_level_02_shadow0015
+resources.assets,20600,111,Quake Land 2,11,20598,711,quake_cast_level_02_shadow0016
+resources.assets,20600,111,Quake Land 2,12,20598,712,quake_cast_level_02_shadow0017
+resources.assets,20600,111,Quake Land 2,13,20598,713,quake_cast_level_02_shadow0018
+resources.assets,20600,112,Scream,0,20598,738,cast0005
+resources.assets,20600,112,Scream,1,20598,739,cast0006
+resources.assets,20600,112,Scream,2,20598,740,cast0007
+resources.assets,20600,112,Scream,3,20598,741,cast0008
+resources.assets,20600,112,Scream,4,20598,742,cast0009
+resources.assets,20600,112,Scream,5,20598,743,cast0010
+resources.assets,20600,112,Scream,6,20598,744,cast0011
+resources.assets,20600,113,Scream End 2,0,20598,754,scream_cast_lvl_020008
+resources.assets,20600,114,Scream End,0,20598,745,cast0012
+resources.assets,20600,115,Scream Start,0,20598,734,cast0001
+resources.assets,20600,115,Scream Start,1,20598,736,cast0003
+resources.assets,20600,116,Scream 2,0,20598,747,scream_cast_lvl_020001
+resources.assets,20600,116,Scream 2,1,20598,748,scream_cast_lvl_020002
+resources.assets,20600,116,Scream 2,2,20598,749,scream_cast_lvl_020003
+resources.assets,20600,116,Scream 2,3,20598,750,scream_cast_lvl_020004
+resources.assets,20600,116,Scream 2,4,20598,751,scream_cast_lvl_020005
+resources.assets,20600,116,Scream 2,5,20598,752,scream_cast_lvl_020006
+resources.assets,20600,116,Scream 2,6,20598,753,scream_cast_lvl_020007
+resources.assets,20600,117,SD Break,0,20598,821,superdash_break_effect0000
+resources.assets,20600,117,SD Break,1,20598,822,superdash_break_effect0001
+resources.assets,20600,117,SD Break,2,20598,823,superdash_break_effect0002
+resources.assets,20600,117,SD Break,3,20598,824,superdash_break_effect0003
+resources.assets,20600,117,SD Break,4,20598,825,superdash_break_effect0004
+resources.assets,20600,118,SD Trail,0,20598,811,superdash_effect0000_appear
+resources.assets,20600,118,SD Trail,1,20598,812,superdash_effect0001_appear
+resources.assets,20600,118,SD Trail,2,20598,813,superdash_effect0002_appear
+resources.assets,20600,118,SD Trail,3,20598,814,superdash_effect0003
+resources.assets,20600,118,SD Trail,4,20598,815,superdash_effect0004
+resources.assets,20600,118,SD Trail,5,20598,816,superdash_effect0005
+resources.assets,20600,118,SD Trail,6,20598,817,superdash_effect0006
+resources.assets,20600,119,SD Trail End,0,20598,818,superdash_effect0007_disipate
+resources.assets,20600,119,SD Trail End,1,20598,819,superdash_effect0008_disipate
+resources.assets,20600,119,SD Trail End,2,20598,820,superdash_effect0009_disipate
+resources.assets,20600,119,SD Trail End,3,20598,597,bling0008
+resources.assets,20600,120,Shadow Dash,0,20598,756,shadow_dash0001
+resources.assets,20600,120,Shadow Dash,1,20598,757,shadow_dash0002
+resources.assets,20600,120,Shadow Dash,2,20598,758,shadow_dash0003
+resources.assets,20600,120,Shadow Dash,3,20598,759,shadow_dash0004
+resources.assets,20600,120,Shadow Dash,4,20598,760,shadow_dash0005
+resources.assets,20600,120,Shadow Dash,5,20598,761,shadow_dash0006
+resources.assets,20600,120,Shadow Dash,6,20598,762,shadow_dash0007
+resources.assets,20600,120,Shadow Dash,7,20598,762,shadow_dash0007
+resources.assets,20600,120,Shadow Dash,8,20598,762,shadow_dash0007
+resources.assets,20600,120,Shadow Dash,9,20598,762,shadow_dash0007
+resources.assets,20600,120,Shadow Dash,10,20598,762,shadow_dash0007
+resources.assets,20600,121,Shadow Dash Burst,0,20598,774,shadow_dash_trail0000
+resources.assets,20600,121,Shadow Dash Burst,1,20598,775,shadow_dash_trail0001
+resources.assets,20600,121,Shadow Dash Burst,2,20598,776,shadow_dash_trail0002
+resources.assets,20600,121,Shadow Dash Burst,3,20598,777,shadow_dash_trail0003
+resources.assets,20600,121,Shadow Dash Burst,4,20598,778,shadow_dash_trail0004
+resources.assets,20600,121,Shadow Dash Burst,5,20598,779,shadow_dash_trail0005
+resources.assets,20600,121,Shadow Dash Burst,6,20598,780,shadow_dash_trail0006
+resources.assets,20600,121,Shadow Dash Burst,7,20598,781,shadow_dash_trail0007
+resources.assets,20600,121,Shadow Dash Burst,8,20598,782,shadow_dash_trail0008
+resources.assets,20600,121,Shadow Dash Burst,9,20598,783,shadow_dash_trail0009
+resources.assets,20600,121,Shadow Dash Burst,10,20598,784,shadow_dash_trail0010
+resources.assets,20600,121,Shadow Dash Burst,11,20598,785,shadow_dash_trail0011
+resources.assets,20600,121,Shadow Dash Burst,12,20598,786,shadow_dash_trail0012
+resources.assets,20600,122,Shadow Dash Down,0,20598,767,shadow_dash_down0000
+resources.assets,20600,122,Shadow Dash Down,1,20598,768,shadow_dash_down0001
+resources.assets,20600,122,Shadow Dash Down,2,20598,769,shadow_dash_down0002
+resources.assets,20600,122,Shadow Dash Down,3,20598,770,shadow_dash_down0003
+resources.assets,20600,122,Shadow Dash Down,4,20598,771,shadow_dash_down0004
+resources.assets,20600,122,Shadow Dash Down,5,20598,772,shadow_dash_down0005
+resources.assets,20600,122,Shadow Dash Down,6,20598,773,shadow_dash_down0006
+resources.assets,20600,122,Shadow Dash Down,7,20598,773,shadow_dash_down0006
+resources.assets,20600,122,Shadow Dash Down,8,20598,773,shadow_dash_down0006
+resources.assets,20600,122,Shadow Dash Down,9,20598,773,shadow_dash_down0006
+resources.assets,20600,122,Shadow Dash Down,10,20598,773,shadow_dash_down0006
+resources.assets,20600,123,Shadow Recharge,0,20598,787,shadow_recharge0000
+resources.assets,20600,123,Shadow Recharge,1,20598,788,shadow_recharge0001
+resources.assets,20600,123,Shadow Recharge,2,20598,789,shadow_recharge0002
+resources.assets,20600,123,Shadow Recharge,3,20598,790,shadow_recharge0003
+resources.assets,20600,123,Shadow Recharge,4,20598,791,shadow_recharge0004
+resources.assets,20600,123,Shadow Recharge,5,20598,792,shadow_recharge0005
+resources.assets,20600,123,Shadow Recharge,6,20598,793,shadow_recharge0006
+resources.assets,20600,123,Shadow Recharge,7,20598,794,shadow_recharge0007
+resources.assets,20600,123,Shadow Recharge,8,20598,795,shadow_recharge0008
+resources.assets,20600,123,Shadow Recharge,9,20598,796,shadow_recharge0009
+resources.assets,20600,123,Shadow Recharge,10,20598,797,shadow_recharge0010
+resources.assets,20600,123,Shadow Recharge,11,20598,798,shadow_recharge0011
+resources.assets,20600,123,Shadow Recharge,12,20598,799,shadow_recharge0012
+resources.assets,20600,123,Shadow Recharge,13,20598,800,shadow_recharge0013
+resources.assets,20600,123,Shadow Recharge,14,20598,801,shadow_recharge0014
+resources.assets,20600,123,Shadow Recharge,15,20598,802,shadow_recharge0015
+resources.assets,20600,123,Shadow Recharge,16,20598,803,shadow_recharge0016
+resources.assets,20600,123,Shadow Recharge,17,20598,804,shadow_recharge0017
+resources.assets,20600,123,Shadow Recharge,18,20598,805,shadow_recharge0018
+resources.assets,20600,123,Shadow Recharge,19,20598,806,shadow_recharge0019
+resources.assets,20600,123,Shadow Recharge,20,20598,807,shadow_recharge0020
+resources.assets,20600,124,Wall Slash,0,20598,855,wall_slash0001
+resources.assets,20600,124,Wall Slash,1,20598,856,wall_slash0002
+resources.assets,20600,124,Wall Slash,2,20598,857,wall_slash0003
+resources.assets,20600,124,Wall Slash,3,20598,858,wall_slash0004
+resources.assets,20600,124,Wall Slash,4,20598,858,wall_slash0004
+resources.assets,20600,124,Wall Slash,5,20598,40,wall_slash0005
+resources.assets,20600,124,Wall Slash,6,20598,40,wall_slash0005
+resources.assets,20600,125,DG Set Charge,0,24416,6,Knight_Dream_Gate_Create0000
+resources.assets,20600,125,DG Set Charge,1,24416,7,Knight_Dream_Gate_Create0001
+resources.assets,20600,125,DG Set Charge,2,24416,2,Knight_Dream_Gate_Create0002
+resources.assets,20600,125,DG Set Charge,3,24416,3,Knight_Dream_Gate_Create0003
+resources.assets,20600,125,DG Set Charge,4,24416,0,Knight_Dream_Gate_Create0004
+resources.assets,20600,125,DG Set Charge,5,24416,5,Knight_Dream_Gate_Create0005
+resources.assets,20600,125,DG Set Charge,6,24416,22,Knight_Dream_Gate_Create0005_b
+resources.assets,20600,125,DG Set Charge,7,24416,23,Knight_Dream_Gate_Create0005_c
+resources.assets,20600,126,Cyclone Effect,0,20598,689,cyclone_slash_effect0003
+resources.assets,20600,126,Cyclone Effect,1,20598,690,cyclone_slash_effect0004
+resources.assets,20600,126,Cyclone Effect,2,20598,691,cyclone_slash_effect0005
+resources.assets,20600,126,Cyclone Effect,3,20598,692,cyclone_slash_effect0006
+resources.assets,20600,126,Cyclone Effect,4,20598,693,cyclone_slash_effect0007
+resources.assets,20600,127,Cyclone Effect End,0,20598,694,cyclone_slash_effect0008
+resources.assets,20600,128,Surface Swim,0,20598,831,water_surface_swim0000
+resources.assets,20600,128,Surface Swim,1,20598,832,water_surface_swim0001
+resources.assets,20600,128,Surface Swim,2,20598,833,water_surface_swim0002
+resources.assets,20600,128,Surface Swim,3,20598,834,water_surface_swim0003
+resources.assets,20600,128,Surface Swim,4,20598,835,water_surface_swim0004
+resources.assets,20600,129,Surface Idle,0,20598,848,water_enter_to_idle0006
+resources.assets,20600,129,Surface Idle,1,20598,836,water_surface_idle0000
+resources.assets,20600,129,Surface Idle,2,20598,837,water_surface_idle0001
+resources.assets,20600,129,Surface Idle,3,20598,838,water_surface_idle0002
+resources.assets,20600,129,Surface Idle,4,20598,839,water_surface_idle0003
+resources.assets,20600,129,Surface Idle,5,20598,840,water_surface_idle0004
+resources.assets,20600,129,Surface Idle,6,20598,841,water_surface_idle0005
+resources.assets,20600,130,Surface In,0,20598,842,water_enter_to_idle0000
+resources.assets,20600,130,Surface In,1,20598,843,water_enter_to_idle0001
+resources.assets,20600,130,Surface In,2,20598,844,water_enter_to_idle0002
+resources.assets,20600,130,Surface In,3,20598,845,water_enter_to_idle0003
+resources.assets,20600,130,Surface In,4,20598,846,water_enter_to_idle0004
+resources.assets,20600,130,Surface In,5,20598,847,water_enter_to_idle0005
+resources.assets,20600,130,Surface In,6,20598,848,water_enter_to_idle0006
+resources.assets,20600,131,DG Set End,0,24416,1,Knight_Dream_Gate_Create0006
+resources.assets,20600,131,DG Set End,1,24416,4,Knight_Dream_Gate_Create0007
+resources.assets,20600,132,Walljump,0,20598,650,wall_jump0000
+resources.assets,20600,132,Walljump,1,20598,651,wall_jump0001
+resources.assets,20600,132,Walljump,2,20598,652,wall_jump0002
+resources.assets,20600,132,Walljump,3,20598,21,jump_04
+resources.assets,20600,132,Walljump,4,20598,21,jump_04
+resources.assets,20600,132,Walljump,5,20598,20,jump_05
+resources.assets,20600,132,Walljump,6,20598,20,jump_05
+resources.assets,20600,132,Walljump,7,20598,18,jump_06
+resources.assets,20600,132,Walljump,8,20598,18,jump_06
+resources.assets,20600,133,Walljump Puff,0,20598,862,wall_puff0000
+resources.assets,20600,133,Walljump Puff,1,20598,863,wall_puff0001
+resources.assets,20600,133,Walljump Puff,2,20598,864,wall_puff0002
+resources.assets,20600,133,Walljump Puff,3,20598,865,wall_puff0003
+resources.assets,20600,133,Walljump Puff,4,20598,866,wall_puff0004
+resources.assets,20600,133,Walljump Puff,5,20598,867,wall_puff0005
+resources.assets,20600,134,LookUpToIdle,0,20598,63,look_up0000
+resources.assets,20600,134,LookUpToIdle,1,20598,7,idle_still_020000
+resources.assets,20600,134,LookUpToIdle,2,20598,2,idle_still_020001
+resources.assets,20600,134,LookUpToIdle,3,20598,8,idle_still_020002
+resources.assets,20600,134,LookUpToIdle,4,20598,0,idle_still_020003
+resources.assets,20600,134,LookUpToIdle,5,20598,6,idle_still_020004
+resources.assets,20600,134,LookUpToIdle,6,20598,4,idle_still_020005
+resources.assets,20600,134,LookUpToIdle,7,20598,3,idle_still_020006
+resources.assets,20600,134,LookUpToIdle,8,20598,1,idle_still_020007
+resources.assets,20600,134,LookUpToIdle,9,20598,5,idle_still_020008
+resources.assets,20600,135,ToProne,0,20598,199,collect_normal0003
+resources.assets,20600,135,ToProne,1,20598,198,collect_normal0004
+resources.assets,20600,135,ToProne,2,20598,194,collect_normal0005
+resources.assets,20600,135,ToProne,3,20598,185,collect_normal0006
+resources.assets,20600,135,ToProne,4,20598,205,collect_normal0007
+resources.assets,20600,136,GetUpToIdle,0,20598,186,collect_normal0021
+resources.assets,20600,136,GetUpToIdle,1,20598,183,collect_normal0022
+resources.assets,20600,136,GetUpToIdle,2,20598,192,collect_normal0023
+resources.assets,20600,136,GetUpToIdle,3,20598,189,collect_normal0024
+resources.assets,20600,136,GetUpToIdle,4,20598,187,collect_normal0025
+resources.assets,20600,136,GetUpToIdle,5,20598,7,idle_still_020000
+resources.assets,20600,136,GetUpToIdle,6,20598,2,idle_still_020001
+resources.assets,20600,136,GetUpToIdle,7,20598,8,idle_still_020002
+resources.assets,20600,136,GetUpToIdle,8,20598,0,idle_still_020003
+resources.assets,20600,136,GetUpToIdle,9,20598,6,idle_still_020004
+resources.assets,20600,136,GetUpToIdle,10,20598,4,idle_still_020005
+resources.assets,20600,136,GetUpToIdle,11,20598,3,idle_still_020006
+resources.assets,20600,136,GetUpToIdle,12,20598,1,idle_still_020007
+resources.assets,20600,136,GetUpToIdle,13,20598,5,idle_still_020008
+resources.assets,20600,137,Challenge Start,0,20598,885,knight_challenge0000
+resources.assets,20600,137,Challenge Start,1,20598,880,knight_challenge0001
+resources.assets,20600,137,Challenge Start,2,20598,880,knight_challenge0001
+resources.assets,20600,137,Challenge Start,3,20598,880,knight_challenge0001
+resources.assets,20600,137,Challenge Start,4,20598,880,knight_challenge0001
+resources.assets,20600,137,Challenge Start,5,20598,882,knight_challenge0005
+resources.assets,20600,137,Challenge Start,6,20598,869,knight_challenge0006
+resources.assets,20600,137,Challenge Start,7,20598,873,knight_challenge0007
+resources.assets,20600,137,Challenge Start,8,20598,883,knight_challenge0008
+resources.assets,20600,137,Challenge Start,9,20598,875,knight_challenge0009
+resources.assets,20600,137,Challenge Start,10,20598,874,knight_challenge0010
+resources.assets,20600,137,Challenge Start,11,20598,881,knight_challenge0011
+resources.assets,20600,138,Collect Magical 3b,0,20598,387,v020018
+resources.assets,20600,138,Collect Magical 3b,1,20598,378,v020019
+resources.assets,20600,138,Collect Magical 3b,2,20598,383,v020010
+resources.assets,20600,138,Collect Magical 3b,3,20598,364,v020011
+resources.assets,20600,138,Collect Magical 3b,4,20598,300,v020012
+resources.assets,20600,138,Collect Magical 3b,5,20598,382,v020017
+resources.assets,20600,139,Challenge End,0,20598,877,knight_challenge0016
+resources.assets,20600,139,Challenge End,1,20598,879,knight_challenge0017
+resources.assets,20600,140,Collect SD 1,0,20598,868,collect_superdash0000
+resources.assets,20600,140,Collect SD 1,1,20598,870,collect_superdash0001
+resources.assets,20600,140,Collect SD 1,2,20598,871,collect_superdash0002
+resources.assets,20600,140,Collect SD 1,3,20598,872,collect_superdash0003
+resources.assets,20600,141,Collect SD 2,0,20598,876,collect_superdash0004
+resources.assets,20600,141,Collect SD 2,1,20598,878,collect_superdash0005
+resources.assets,20600,141,Collect SD 2,2,20598,599,air_break0000
+resources.assets,20600,141,Collect SD 2,3,20598,598,air_break0001
+resources.assets,20600,141,Collect SD 2,4,20598,601,air_break0002
+resources.assets,20600,141,Collect SD 2,5,20598,602,air_break0003
+resources.assets,20600,141,Collect SD 2,6,20598,600,air_break0004
+resources.assets,20600,142,Collect SD 3,0,20598,884,collect_superdash0006
+resources.assets,20600,143,Collect SD 4,0,20598,198,collect_normal0004
+resources.assets,20600,143,Collect SD 4,1,20598,194,collect_normal0005
+resources.assets,20600,143,Collect SD 4,2,20598,185,collect_normal0006
+resources.assets,20600,143,Collect SD 4,3,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,4,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,5,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,6,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,7,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,8,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,9,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,10,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,11,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,12,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,13,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,14,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,15,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,16,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,17,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,18,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,19,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,20,20598,205,collect_normal0007
+resources.assets,20600,143,Collect SD 4,21,20598,193,collect_normal0011
+resources.assets,20600,143,Collect SD 4,22,20598,188,collect_normal0012
+resources.assets,20600,143,Collect SD 4,23,20598,200,collect_normal0013
+resources.assets,20600,143,Collect SD 4,24,20598,205,collect_normal0007
+resources.assets,20600,144,Thorn Attack,0,20598,886,thorn_counter0000
+resources.assets,20600,144,Thorn Attack,1,20598,887,thorn_counter0001
+resources.assets,20600,144,Thorn Attack,2,20598,888,thorn_counter0002
+resources.assets,20600,144,Thorn Attack,3,20598,888,thorn_counter0002
+resources.assets,20600,144,Thorn Attack,4,20598,889,thorn_counter0003
+resources.assets,20600,144,Thorn Attack,5,20598,890,thorn_counter0004
+resources.assets,20600,146,DN Slash Antic,0,20598,220,nail_slash0011
+resources.assets,20600,146,DN Slash Antic,1,20598,226,nail_slash0012
+resources.assets,20600,146,DN Slash Antic,2,20598,224,nail_slash0013
+resources.assets,20600,146,DN Slash Antic,3,20598,232,nail_slash0014
+resources.assets,20600,146,DN Slash Antic,4,20598,214,nail_slash0015
+resources.assets,20600,147,DN Slash,0,20598,216,nail_slash0016
+resources.assets,20600,147,DN Slash,1,20598,237,nail_slash0017
+resources.assets,20600,147,DN Slash,2,20598,225,nail_slash0018
+resources.assets,20600,147,DN Slash,3,20598,223,nail_slash0019
+resources.assets,20600,147,DN Slash,4,20598,213,nail_slash0020
+resources.assets,20600,147,DN Slash,5,20598,236,nail_slash0021
+resources.assets,20600,147,DN Slash,6,20598,231,nail_slash0022
+resources.assets,20600,147,DN Slash,7,20598,212,nail_slash0023
+resources.assets,20600,147,DN Slash,8,20598,222,nail_slash0024
+resources.assets,20600,147,DN Slash,9,20598,215,nail_slash0025
+resources.assets,20600,148,Collect Shadow,0,20598,321,collect_shadow_dash025
+resources.assets,20600,148,Collect Shadow,1,20598,320,collect_shadow_dash026
+resources.assets,20600,148,Collect Shadow,2,20598,319,collect_shadow_dash027
+resources.assets,20600,148,Collect Shadow,3,20598,322,collect_shadow_dash028
+resources.assets,20600,148,Collect Shadow,4,20598,323,collect_shadow_dash029
+resources.assets,20600,148,Collect Shadow,5,20598,318,collect_shadow_dash030
+resources.assets,20600,148,Collect Shadow,6,20598,194,collect_normal0005
+resources.assets,20600,148,Collect Shadow,7,20598,185,collect_normal0006
+resources.assets,20600,148,Collect Shadow,8,20598,205,collect_normal0007
+resources.assets,20600,149,NA Dash Slash,0,20598,410,dash_slash0002
+resources.assets,20600,149,NA Dash Slash,1,20598,415,dash_slash0003
+resources.assets,20600,149,NA Dash Slash,2,20598,413,dash_slash0004
+resources.assets,20600,149,NA Dash Slash,3,20598,408,dash_slash0005
+resources.assets,20600,149,NA Dash Slash,4,20598,419,dash_slash0006
+resources.assets,20600,150,NA Dash Slash Effect,0,20598,414,dash_slash_effect0002
+resources.assets,20600,150,NA Dash Slash Effect,1,20598,417,dash_slash_effect0003
+resources.assets,20600,150,NA Dash Slash Effect,2,20598,395,dash_slash_effect0004
+resources.assets,20600,150,NA Dash Slash Effect,3,20598,324,dash_slash_effect0005
+resources.assets,20600,150,NA Dash Slash Effect,4,20598,411,dash_slash_effect0006
+resources.assets,20600,150,NA Dash Slash Effect,5,20598,416,dash_slash_effect0007
+resources.assets,20600,150,NA Dash Slash Effect,6,20598,400,dash_slash_effect0008
+resources.assets,20600,151,Slug Idle,0,21844,5,knight_slug_idle0000
+resources.assets,20600,151,Slug Idle,1,21844,7,knight_slug_idle0001
+resources.assets,20600,151,Slug Idle,2,21844,4,knight_slug_idle0002
+resources.assets,20600,151,Slug Idle,3,21844,6,knight_slug_idle0003
+resources.assets,20600,151,Slug Idle,4,21844,3,knight_slug_idle0004
+resources.assets,20600,152,UpSlashEffect M,0,20598,95,up_slash_effect0000_0
+resources.assets,20600,152,UpSlashEffect M,1,20598,96,up_slash_effect0002
+resources.assets,20600,152,UpSlashEffect M,2,20598,117,mantis_up_slash0000
+resources.assets,20600,152,UpSlashEffect M,3,20598,117,mantis_up_slash0000
+resources.assets,20600,152,UpSlashEffect M,4,20598,118,mantis_up_slash0001
+resources.assets,20600,152,UpSlashEffect M,5,20598,118,mantis_up_slash0001
+resources.assets,20600,153,DownSlashEffect M,0,20598,107,down_slash_effect0000
+resources.assets,20600,153,DownSlashEffect M,1,20598,110,down_slash_effect0003
+resources.assets,20600,153,DownSlashEffect M,2,20598,114,mantis_down_slash0001
+resources.assets,20600,153,DownSlashEffect M,3,20598,114,mantis_down_slash0001
+resources.assets,20600,153,DownSlashEffect M,4,20598,116,mantis_down_slash0002
+resources.assets,20600,153,DownSlashEffect M,5,20598,116,mantis_down_slash0002
+resources.assets,20600,154,SlashEffect M,0,20598,44,slashes_effect0000
+resources.assets,20600,154,SlashEffect M,1,20598,45,slashes_effect0003
+resources.assets,20600,154,SlashEffect M,2,20598,120,mantis_slash_left0001
+resources.assets,20600,154,SlashEffect M,3,20598,120,mantis_slash_left0001
+resources.assets,20600,154,SlashEffect M,4,20598,115,mantis_slash_left0002
+resources.assets,20600,154,SlashEffect M,5,20598,115,mantis_slash_left0002
+resources.assets,20600,155,Slug Walk Quick,0,21844,20,knight_slug_walk0000
+resources.assets,20600,155,Slug Walk Quick,1,21844,18,knight_slug_walk0001
+resources.assets,20600,155,Slug Walk Quick,2,21844,23,knight_slug_walk0002
+resources.assets,20600,155,Slug Walk Quick,3,21844,19,knight_slug_walk0003
+resources.assets,20600,155,Slug Walk Quick,4,21844,22,knight_slug_walk0004
+resources.assets,20600,155,Slug Walk Quick,5,21844,21,knight_slug_walk0005
+resources.assets,20600,156,Slug Turn,0,21844,17,knight_slug_turn0000
+resources.assets,20600,156,Slug Turn,1,21844,15,knight_slug_turn0001
+resources.assets,20600,156,Slug Turn,2,21844,16,knight_slug_turn0002
+resources.assets,20600,156,Slug Turn,3,21844,20,knight_slug_walk0000
+resources.assets,20600,156,Slug Turn,4,21844,18,knight_slug_walk0001
+resources.assets,20600,156,Slug Turn,5,21844,23,knight_slug_walk0002
+resources.assets,20600,156,Slug Turn,6,21844,19,knight_slug_walk0003
+resources.assets,20600,156,Slug Turn,7,21844,22,knight_slug_walk0004
+resources.assets,20600,156,Slug Turn,8,21844,21,knight_slug_walk0005
+resources.assets,20600,157,SlashEffectAlt M,0,20598,53,slashes_effect0004
+resources.assets,20600,157,SlashEffectAlt M,1,20598,41,slashes_effect0007
+resources.assets,20600,157,SlashEffectAlt M,2,20598,119,mantis_slash_left0005
+resources.assets,20600,157,SlashEffectAlt M,3,20598,119,mantis_slash_left0005
+resources.assets,20600,157,SlashEffectAlt M,4,20598,113,mantis_slash_left0006
+resources.assets,20600,157,SlashEffectAlt M,5,20598,113,mantis_slash_left0006
+resources.assets,20600,158,SlashEffect F,0,20598,44,slashes_effect0000
+resources.assets,20600,158,SlashEffect F,1,20598,45,slashes_effect0003
+resources.assets,20600,158,SlashEffect F,2,20598,128,rage_slash_left0001
+resources.assets,20600,158,SlashEffect F,3,20598,128,rage_slash_left0001
+resources.assets,20600,158,SlashEffect F,4,20598,129,rage_slash_left0002
+resources.assets,20600,158,SlashEffect F,5,20598,129,rage_slash_left0002
+resources.assets,20600,158,SlashEffect F,6,20598,131,rage_slash_left0003
+resources.assets,20600,159,SlashEffectAlt F,0,20598,53,slashes_effect0004
+resources.assets,20600,159,SlashEffectAlt F,1,20598,41,slashes_effect0007
+resources.assets,20600,159,SlashEffectAlt F,2,20598,130,rage_slash_left0005
+resources.assets,20600,159,SlashEffectAlt F,3,20598,130,rage_slash_left0005
+resources.assets,20600,159,SlashEffectAlt F,4,20598,127,rage_slash_left0006
+resources.assets,20600,159,SlashEffectAlt F,5,20598,127,rage_slash_left0006
+resources.assets,20600,159,SlashEffectAlt F,6,20598,132,rage_slash_left0007
+resources.assets,20600,160,UpSlashEffect F,0,20598,95,up_slash_effect0000_0
+resources.assets,20600,160,UpSlashEffect F,1,20598,96,up_slash_effect0002
+resources.assets,20600,160,UpSlashEffect F,2,20598,124,rage_slash_up0000
+resources.assets,20600,160,UpSlashEffect F,3,20598,124,rage_slash_up0000
+resources.assets,20600,160,UpSlashEffect F,4,20598,125,rage_slash_up0001
+resources.assets,20600,160,UpSlashEffect F,5,20598,125,rage_slash_up0001
+resources.assets,20600,160,UpSlashEffect F,6,20598,126,rage_slash_up0002
+resources.assets,20600,161,DownSlashEffect F,0,20598,107,down_slash_effect0000
+resources.assets,20600,161,DownSlashEffect F,1,20598,110,down_slash_effect0003
+resources.assets,20600,161,DownSlashEffect F,2,20598,121,rage_slash_down0001
+resources.assets,20600,161,DownSlashEffect F,3,20598,121,rage_slash_down0001
+resources.assets,20600,161,DownSlashEffect F,4,20598,122,rage_slash_down0002
+resources.assets,20600,161,DownSlashEffect F,5,20598,122,rage_slash_down0002
+resources.assets,20600,161,DownSlashEffect F,6,20598,123,rage_slash_down0003
+resources.assets,20600,162,DN Start,0,20598,228,nail_slash0000
+resources.assets,20600,162,DN Start,1,20598,234,nail_slash0001
+resources.assets,20600,162,DN Start,2,20598,235,nail_slash0002
+resources.assets,20600,162,DN Start,3,20598,221,nail_slash0003
+resources.assets,20600,163,Death Dream,0,20598,87,death_anim0001
+resources.assets,20600,163,Death Dream,1,20598,105,death_anim0002
+resources.assets,20600,163,Death Dream,2,20598,103,death_anim0003
+resources.assets,20600,163,Death Dream,3,20598,93,death_anim0004
+resources.assets,20600,163,Death Dream,4,20598,102,death_anim0005
+resources.assets,20600,163,Death Dream,5,20598,370,v020014
+resources.assets,20600,163,Death Dream,6,20598,366,v020015
+resources.assets,20600,163,Death Dream,7,20598,369,v020016
+resources.assets,20600,164,Dreamer Land,0,20598,198,collect_normal0004
+resources.assets,20600,164,Dreamer Land,1,20598,194,collect_normal0005
+resources.assets,20600,164,Dreamer Land,2,20598,185,collect_normal0006
+resources.assets,20600,164,Dreamer Land,3,20598,205,collect_normal0007
+resources.assets,20600,165,Dreamer Lift,0,20598,373,v020020
+resources.assets,20600,165,Dreamer Lift,1,20598,371,v020021
+resources.assets,20600,165,Dreamer Lift,2,20598,372,v020022
+resources.assets,20600,165,Dreamer Lift,3,20598,365,v020023
+resources.assets,20600,165,Dreamer Lift,4,20598,368,v020024
+resources.assets,20600,165,Dreamer Lift,5,20598,358,v020025
+resources.assets,20600,166,SD Crys Flash,0,20598,52,superdash_crystal0003
+resources.assets,20600,166,SD Crys Flash,1,20598,150,superdash_crystal0004
+resources.assets,20600,166,SD Crys Flash,2,20598,50,superdash_crystal0005
+resources.assets,20600,166,SD Crys Flash,3,20598,151,superdash_crystal0006
+resources.assets,20600,166,SD Crys Flash,4,20598,160,superdash_crystal0007
+resources.assets,20600,167,SD Crys Shrink,0,20598,49,superdash_crystal0001
+resources.assets,20600,167,SD Crys Shrink,1,20598,55,superdash_crystal0000
+resources.assets,20600,168,DJ Get Land,0,20598,198,collect_normal0004
+resources.assets,20600,168,DJ Get Land,1,20598,194,collect_normal0005
+resources.assets,20600,168,DJ Get Land,2,20598,185,collect_normal0006
+resources.assets,20600,168,DJ Get Land,3,20598,205,collect_normal0007
+resources.assets,20600,168,DJ Get Land,4,20598,205,collect_normal0007
+resources.assets,20600,168,DJ Get Land,5,20598,205,collect_normal0007
+resources.assets,20600,168,DJ Get Land,6,20598,205,collect_normal0007
+resources.assets,20600,169,Collect Acid,0,20598,872,collect_superdash0003
+resources.assets,20600,169,Collect Acid,1,20598,872,collect_superdash0003
+resources.assets,20600,169,Collect Acid,2,20598,872,collect_superdash0003
+resources.assets,20600,169,Collect Acid,3,20598,872,collect_superdash0003
+resources.assets,20600,169,Collect Acid,4,20598,872,collect_superdash0003
+resources.assets,20600,169,Collect Acid,5,20598,871,collect_superdash0002
+resources.assets,20600,169,Collect Acid,6,20598,870,collect_superdash0001
+resources.assets,20600,169,Collect Acid,7,20598,868,collect_superdash0000
+resources.assets,20600,169,Collect Acid,8,20598,7,idle_still_020000
+resources.assets,20600,169,Collect Acid,9,20598,2,idle_still_020001
+resources.assets,20600,169,Collect Acid,10,20598,8,idle_still_020002
+resources.assets,20600,169,Collect Acid,11,20598,0,idle_still_020003
+resources.assets,20600,169,Collect Acid,12,20598,6,idle_still_020004
+resources.assets,20600,169,Collect Acid,13,20598,4,idle_still_020005
+resources.assets,20600,169,Collect Acid,14,20598,3,idle_still_020006
+resources.assets,20600,169,Collect Acid,15,20598,1,idle_still_020007
+resources.assets,20600,169,Collect Acid,16,20598,5,idle_still_020008
+resources.assets,20600,170,Shadow Dash Sharp,0,20598,756,shadow_dash0001
+resources.assets,20600,170,Shadow Dash Sharp,1,20598,490,sharp_shade_dash_front0002
+resources.assets,20600,170,Shadow Dash Sharp,2,20598,479,sharp_shade_dash_front0003
+resources.assets,20600,170,Shadow Dash Sharp,3,20598,424,sharp_shade_dash_front0004
+resources.assets,20600,170,Shadow Dash Sharp,4,20598,483,sharp_shade_dash_front0005
+resources.assets,20600,170,Shadow Dash Sharp,5,20598,761,shadow_dash0006
+resources.assets,20600,170,Shadow Dash Sharp,6,20598,762,shadow_dash0007
+resources.assets,20600,170,Shadow Dash Sharp,7,20598,762,shadow_dash0007
+resources.assets,20600,170,Shadow Dash Sharp,8,20598,762,shadow_dash0007
+resources.assets,20600,170,Shadow Dash Sharp,9,20598,762,shadow_dash0007
+resources.assets,20600,170,Shadow Dash Sharp,10,20598,762,shadow_dash0007
+resources.assets,20600,171,Shadow Dash Down Sharp,0,20598,767,shadow_dash_down0000
+resources.assets,20600,171,Shadow Dash Down Sharp,1,20598,489,sharp_shade_down_dash0001
+resources.assets,20600,171,Shadow Dash Down Sharp,2,20598,425,sharp_shade_down_dash0002
+resources.assets,20600,171,Shadow Dash Down Sharp,3,20598,422,sharp_shade_down_dash0003
+resources.assets,20600,171,Shadow Dash Down Sharp,4,20598,423,sharp_shade_down_dash0004
+resources.assets,20600,171,Shadow Dash Down Sharp,5,20598,772,shadow_dash_down0005
+resources.assets,20600,171,Shadow Dash Down Sharp,6,20598,773,shadow_dash_down0006
+resources.assets,20600,171,Shadow Dash Down Sharp,7,20598,773,shadow_dash_down0006
+resources.assets,20600,171,Shadow Dash Down Sharp,8,20598,773,shadow_dash_down0006
+resources.assets,20600,171,Shadow Dash Down Sharp,9,20598,773,shadow_dash_down0006
+resources.assets,20600,171,Shadow Dash Down Sharp,10,20598,773,shadow_dash_down0006
+resources.assets,20600,172,Slug Burst,0,21844,2,knight_slug_focus_burst0000
+resources.assets,20600,172,Slug Burst,1,21844,1,knight_slug_focus_burst0001
+resources.assets,20600,172,Slug Burst,2,21844,0,knight_slug_focus_burst0002
+resources.assets,20600,172,Slug Burst,3,21844,5,knight_slug_idle0000
+resources.assets,20600,172,Slug Burst,4,21844,7,knight_slug_idle0001
+resources.assets,20600,172,Slug Burst,5,21844,4,knight_slug_idle0002
+resources.assets,20600,172,Slug Burst,6,21844,6,knight_slug_idle0003
+resources.assets,20600,172,Slug Burst,7,21844,3,knight_slug_idle0004
+resources.assets,20600,173,Slug Down,0,21844,13,knight_slug_transform0000
+resources.assets,20600,173,Slug Down,1,21844,12,knight_slug_transform0001
+resources.assets,20600,173,Slug Down,2,21844,9,knight_slug_transform0002
+resources.assets,20600,173,Slug Down,3,21844,14,knight_slug_transform0003
+resources.assets,20600,173,Slug Down,4,21844,5,knight_slug_idle0000
+resources.assets,20600,173,Slug Down,5,21844,7,knight_slug_idle0001
+resources.assets,20600,173,Slug Down,6,21844,4,knight_slug_idle0002
+resources.assets,20600,173,Slug Down,7,21844,6,knight_slug_idle0003
+resources.assets,20600,173,Slug Down,8,21844,3,knight_slug_idle0004
+resources.assets,20600,174,Slug Up,0,21844,8,knight_slug_transform_back0000
+resources.assets,20600,174,Slug Up,1,21844,10,knight_slug_transform_back0001
+resources.assets,20600,174,Slug Up,2,21844,11,knight_slug_transform_back0002
+resources.assets,20600,174,Slug Up,3,21844,13,knight_slug_transform0000
+resources.assets,20600,175,Slug Turn Quick,0,21844,17,knight_slug_turn0000
+resources.assets,20600,175,Slug Turn Quick,1,21844,15,knight_slug_turn0001
+resources.assets,20600,175,Slug Turn Quick,2,21844,16,knight_slug_turn0002
+resources.assets,20600,175,Slug Turn Quick,3,21844,20,knight_slug_walk0000
+resources.assets,20600,175,Slug Turn Quick,4,21844,18,knight_slug_walk0001
+resources.assets,20600,175,Slug Turn Quick,5,21844,23,knight_slug_walk0002
+resources.assets,20600,175,Slug Turn Quick,6,21844,19,knight_slug_walk0003
+resources.assets,20600,175,Slug Turn Quick,7,21844,22,knight_slug_walk0004
+resources.assets,20600,175,Slug Turn Quick,8,21844,21,knight_slug_walk0005
+resources.assets,20600,176,Slug Walk,0,21844,20,knight_slug_walk0000
+resources.assets,20600,176,Slug Walk,1,21844,18,knight_slug_walk0001
+resources.assets,20600,176,Slug Walk,2,21844,23,knight_slug_walk0002
+resources.assets,20600,176,Slug Walk,3,21844,19,knight_slug_walk0003
+resources.assets,20600,176,Slug Walk,4,21844,22,knight_slug_walk0004
+resources.assets,20600,176,Slug Walk,5,21844,21,knight_slug_walk0005
+resources.assets,20600,177,Slug Idle S,0,21844,47,shroom_slug0000
+resources.assets,20600,177,Slug Idle S,1,21844,44,shroom_slug0001
+resources.assets,20600,177,Slug Idle S,2,21844,40,shroom_slug0002
+resources.assets,20600,177,Slug Idle S,3,21844,42,shroom_slug0003
+resources.assets,20600,177,Slug Idle S,4,21844,48,shroom_slug0004
+resources.assets,20600,178,Slug Idle B,0,21844,66,blocker_slug0000
+resources.assets,20600,178,Slug Idle B,1,21844,64,blocker_slug0001
+resources.assets,20600,178,Slug Idle B,2,21844,71,blocker_slug0002
+resources.assets,20600,178,Slug Idle B,3,21844,58,blocker_slug0003
+resources.assets,20600,178,Slug Idle B,4,21844,70,blocker_slug0004
+resources.assets,20600,179,Slug Idle BS,0,21844,31,combo_slug0000
+resources.assets,20600,179,Slug Idle BS,1,21844,27,combo_slug0001
+resources.assets,20600,179,Slug Idle BS,2,21844,32,combo_slug0002
+resources.assets,20600,179,Slug Idle BS,3,21844,37,combo_slug0003
+resources.assets,20600,179,Slug Idle BS,4,21844,35,combo_slug0004
+resources.assets,20600,180,Slug Turn B,0,21844,67,blocker_slug0012
+resources.assets,20600,180,Slug Turn B,1,21844,60,blocker_slug0011
+resources.assets,20600,180,Slug Turn B,2,21844,59,blocker_slug0010
+resources.assets,20600,180,Slug Turn B,3,21844,57,blocker_slug0005
+resources.assets,20600,180,Slug Turn B,4,21844,63,blocker_slug0006
+resources.assets,20600,180,Slug Turn B,5,21844,65,blocker_slug0007
+resources.assets,20600,180,Slug Turn B,6,21844,68,blocker_slug0008
+resources.assets,20600,180,Slug Turn B,7,21844,61,blocker_slug0009
+resources.assets,20600,181,Slug Turn B Quick,0,21844,67,blocker_slug0012
+resources.assets,20600,181,Slug Turn B Quick,1,21844,60,blocker_slug0011
+resources.assets,20600,181,Slug Turn B Quick,2,21844,59,blocker_slug0010
+resources.assets,20600,181,Slug Turn B Quick,3,21844,57,blocker_slug0005
+resources.assets,20600,181,Slug Turn B Quick,4,21844,63,blocker_slug0006
+resources.assets,20600,181,Slug Turn B Quick,5,21844,65,blocker_slug0007
+resources.assets,20600,181,Slug Turn B Quick,6,21844,68,blocker_slug0008
+resources.assets,20600,181,Slug Turn B Quick,7,21844,61,blocker_slug0009
+resources.assets,20600,182,Slug Turn S,0,21844,55,shroom_slug0011
+resources.assets,20600,182,Slug Turn S,1,21844,56,shroom_slug0012
+resources.assets,20600,182,Slug Turn S,2,21844,46,shroom_slug0013
+resources.assets,20600,182,Slug Turn S,3,21844,43,shroom_slug0005
+resources.assets,20600,182,Slug Turn S,4,21844,51,shroom_slug0006
+resources.assets,20600,182,Slug Turn S,5,21844,52,shroom_slug0007
+resources.assets,20600,182,Slug Turn S,6,21844,54,shroom_slug0008
+resources.assets,20600,182,Slug Turn S,7,21844,50,shroom_slug0009
+resources.assets,20600,182,Slug Turn S,8,21844,49,shroom_slug0010
+resources.assets,20600,183,Slug Turn S Quick,0,21844,55,shroom_slug0011
+resources.assets,20600,183,Slug Turn S Quick,1,21844,56,shroom_slug0012
+resources.assets,20600,183,Slug Turn S Quick,2,21844,46,shroom_slug0013
+resources.assets,20600,183,Slug Turn S Quick,3,21844,43,shroom_slug0005
+resources.assets,20600,183,Slug Turn S Quick,4,21844,51,shroom_slug0006
+resources.assets,20600,183,Slug Turn S Quick,5,21844,52,shroom_slug0007
+resources.assets,20600,183,Slug Turn S Quick,6,21844,54,shroom_slug0008
+resources.assets,20600,183,Slug Turn S Quick,7,21844,50,shroom_slug0009
+resources.assets,20600,183,Slug Turn S Quick,8,21844,49,shroom_slug0010
+resources.assets,20600,184,Slug Turn BS,0,21844,26,combo_slug0012
+resources.assets,20600,184,Slug Turn BS,1,21844,25,combo_slug0011
+resources.assets,20600,184,Slug Turn BS,2,21844,24,combo_slug0010
+resources.assets,20600,184,Slug Turn BS,3,21844,38,combo_slug0005
+resources.assets,20600,184,Slug Turn BS,4,21844,39,combo_slug0006
+resources.assets,20600,184,Slug Turn BS,5,21844,28,combo_slug0007
+resources.assets,20600,184,Slug Turn BS,6,21844,34,combo_slug0008
+resources.assets,20600,184,Slug Turn BS,7,21844,30,combo_slug0009
+resources.assets,20600,185,Map Update,0,20598,510,sit_map_look0026
+resources.assets,20600,185,Map Update,1,20598,512,sit_map_look0027
+resources.assets,20600,185,Map Update,2,20598,509,sit_map_look0028
+resources.assets,20600,185,Map Update,3,20598,511,sit_map_look0029
+resources.assets,20600,185,Map Update,4,20598,491,sit_map_write0000
+resources.assets,20600,185,Map Update,5,20598,492,sit_map_write0001
+resources.assets,20600,185,Map Update,6,20598,494,sit_map_write0002
+resources.assets,20600,185,Map Update,7,20598,493,sit_map_write0003
+resources.assets,20600,185,Map Update,8,20598,491,sit_map_write0000
+resources.assets,20600,185,Map Update,9,20598,492,sit_map_write0001
+resources.assets,20600,185,Map Update,10,20598,494,sit_map_write0002
+resources.assets,20600,185,Map Update,11,20598,493,sit_map_write0003
+resources.assets,20600,185,Map Update,12,20598,511,sit_map_look0029
+resources.assets,20600,185,Map Update,13,20598,509,sit_map_look0028
+resources.assets,20600,185,Map Update,14,20598,512,sit_map_look0027
+resources.assets,20600,185,Map Update,15,20598,510,sit_map_look0026
+resources.assets,20600,186,Slug Burst B,0,21844,72,blocker_slug0013
+resources.assets,20600,186,Slug Burst B,1,21844,62,blocker_slug0014
+resources.assets,20600,186,Slug Burst B,2,21844,69,blocker_slug0015
+resources.assets,20600,186,Slug Burst B,3,21844,66,blocker_slug0000
+resources.assets,20600,186,Slug Burst B,4,21844,64,blocker_slug0001
+resources.assets,20600,186,Slug Burst B,5,21844,71,blocker_slug0002
+resources.assets,20600,186,Slug Burst B,6,21844,58,blocker_slug0003
+resources.assets,20600,186,Slug Burst B,7,21844,70,blocker_slug0004
+resources.assets,20600,187,Slug Burst S,0,21844,45,shroom_slug0014
+resources.assets,20600,187,Slug Burst S,1,21844,53,shroom_slug0015
+resources.assets,20600,187,Slug Burst S,2,21844,41,shroom_slug0016
+resources.assets,20600,187,Slug Burst S,3,21844,47,shroom_slug0000
+resources.assets,20600,187,Slug Burst S,4,21844,44,shroom_slug0001
+resources.assets,20600,187,Slug Burst S,5,21844,40,shroom_slug0002
+resources.assets,20600,187,Slug Burst S,6,21844,42,shroom_slug0003
+resources.assets,20600,187,Slug Burst S,7,21844,48,shroom_slug0004
+resources.assets,20600,188,Slug Burst BS,0,21844,29,combo_slug0013
+resources.assets,20600,188,Slug Burst BS,1,21844,33,combo_slug0014
+resources.assets,20600,188,Slug Burst BS,2,21844,36,combo_slug0015
+resources.assets,20600,188,Slug Burst BS,3,21844,31,combo_slug0000
+resources.assets,20600,188,Slug Burst BS,4,21844,27,combo_slug0001
+resources.assets,20600,188,Slug Burst BS,5,21844,32,combo_slug0002
+resources.assets,20600,188,Slug Burst BS,6,21844,37,combo_slug0003
+resources.assets,20600,188,Slug Burst BS,7,21844,35,combo_slug0004
+resources.assets,20600,189,Slug Walk B,0,21844,57,blocker_slug0005
+resources.assets,20600,189,Slug Walk B,1,21844,63,blocker_slug0006
+resources.assets,20600,189,Slug Walk B,2,21844,65,blocker_slug0007
+resources.assets,20600,189,Slug Walk B,3,21844,68,blocker_slug0008
+resources.assets,20600,189,Slug Walk B,4,21844,61,blocker_slug0009
+resources.assets,20600,190,Slug Walk B Quick,0,21844,57,blocker_slug0005
+resources.assets,20600,190,Slug Walk B Quick,1,21844,63,blocker_slug0006
+resources.assets,20600,190,Slug Walk B Quick,2,21844,65,blocker_slug0007
+resources.assets,20600,190,Slug Walk B Quick,3,21844,68,blocker_slug0008
+resources.assets,20600,190,Slug Walk B Quick,4,21844,61,blocker_slug0009
+resources.assets,20600,191,Slug Walk S,0,21844,43,shroom_slug0005
+resources.assets,20600,191,Slug Walk S,1,21844,51,shroom_slug0006
+resources.assets,20600,191,Slug Walk S,2,21844,52,shroom_slug0007
+resources.assets,20600,191,Slug Walk S,3,21844,54,shroom_slug0008
+resources.assets,20600,191,Slug Walk S,4,21844,50,shroom_slug0009
+resources.assets,20600,191,Slug Walk S,5,21844,49,shroom_slug0010
+resources.assets,20600,192,Slug Walk S Quick,0,21844,43,shroom_slug0005
+resources.assets,20600,192,Slug Walk S Quick,1,21844,51,shroom_slug0006
+resources.assets,20600,192,Slug Walk S Quick,2,21844,52,shroom_slug0007
+resources.assets,20600,192,Slug Walk S Quick,3,21844,54,shroom_slug0008
+resources.assets,20600,192,Slug Walk S Quick,4,21844,50,shroom_slug0009
+resources.assets,20600,192,Slug Walk S Quick,5,21844,49,shroom_slug0010
+resources.assets,20600,193,Sit Idle,0,20598,288,sit0002
+resources.assets,20600,194,Slug Walk BS,0,21844,38,combo_slug0005
+resources.assets,20600,194,Slug Walk BS,1,21844,39,combo_slug0006
+resources.assets,20600,194,Slug Walk BS,2,21844,28,combo_slug0007
+resources.assets,20600,194,Slug Walk BS,3,21844,34,combo_slug0008
+resources.assets,20600,194,Slug Walk BS,4,21844,30,combo_slug0009
+resources.assets,20600,195,Slug Walk BS Quick,0,21844,38,combo_slug0005
+resources.assets,20600,195,Slug Walk BS Quick,1,21844,39,combo_slug0006
+resources.assets,20600,195,Slug Walk BS Quick,2,21844,28,combo_slug0007
+resources.assets,20600,195,Slug Walk BS Quick,3,21844,34,combo_slug0008
+resources.assets,20600,195,Slug Walk BS Quick,4,21844,30,combo_slug0009
+resources.assets,20600,196,Slug Turn BS Quick,0,21844,26,combo_slug0012
+resources.assets,20600,196,Slug Turn BS Quick,1,21844,25,combo_slug0011
+resources.assets,20600,196,Slug Turn BS Quick,2,21844,24,combo_slug0010
+resources.assets,20600,196,Slug Turn BS Quick,3,21844,38,combo_slug0005
+resources.assets,20600,196,Slug Turn BS Quick,4,21844,39,combo_slug0006
+resources.assets,20600,196,Slug Turn BS Quick,5,21844,28,combo_slug0007
+resources.assets,20600,196,Slug Turn BS Quick,6,21844,34,combo_slug0008
+resources.assets,20600,196,Slug Turn BS Quick,7,21844,30,combo_slug0009
+resources.assets,20600,197,Collect SD 1 Back,0,20598,871,collect_superdash0002
+resources.assets,20600,197,Collect SD 1 Back,1,20598,870,collect_superdash0001
+resources.assets,20600,197,Collect SD 1 Back,2,20598,868,collect_superdash0000
+resources.assets,20600,198,Collect StandToIdle,0,20598,871,collect_superdash0002
+resources.assets,20600,198,Collect StandToIdle,1,20598,870,collect_superdash0001
+resources.assets,20600,198,Collect StandToIdle,2,20598,868,collect_superdash0000
+resources.assets,20600,198,Collect StandToIdle,3,20598,7,idle_still_020000
+resources.assets,20600,198,Collect StandToIdle,4,20598,2,idle_still_020001
+resources.assets,20600,198,Collect StandToIdle,5,20598,8,idle_still_020002
+resources.assets,20600,198,Collect StandToIdle,6,20598,0,idle_still_020003
+resources.assets,20600,198,Collect StandToIdle,7,20598,6,idle_still_020004
+resources.assets,20600,198,Collect StandToIdle,8,20598,4,idle_still_020005
+resources.assets,20600,198,Collect StandToIdle,9,20598,3,idle_still_020006
+resources.assets,20600,198,Collect StandToIdle,10,20598,1,idle_still_020007
+resources.assets,20600,198,Collect StandToIdle,11,20598,5,idle_still_020008
+resources.assets,20600,199,TurnFromBG,0,20598,252,into_door0001
+resources.assets,20600,199,TurnFromBG,1,20598,257,into_door0000
+resources.assets,20600,200,Map Turn,0,20598,495,walk_map_turn0000
+resources.assets,20600,200,Map Turn,1,20598,496,walk_map_turn0001
+resources.assets,20600,201,Exit,0,20598,562,tram_leave0000
+resources.assets,20600,201,Exit,1,20598,498,tram_leave0001
+resources.assets,20600,201,Exit,2,20598,565,tram_leave0002
+resources.assets,20600,201,Exit,3,20598,497,tram_leave0003
+resources.assets,20600,201,Exit,4,20598,560,tram_leave0004
+resources.assets,20600,201,Exit,5,20598,563,tram_leave0005
+resources.assets,20600,201,Exit,6,20598,561,tram_leave0006
+resources.assets,20600,201,Exit,7,20598,564,tram_leave0007
+resources.assets,20600,202,Exit Door To Idle,0,20598,497,tram_leave0003
+resources.assets,20600,202,Exit Door To Idle,1,20598,560,tram_leave0004
+resources.assets,20600,202,Exit Door To Idle,2,20598,563,tram_leave0005
+resources.assets,20600,202,Exit Door To Idle,3,20598,561,tram_leave0006
+resources.assets,20600,202,Exit Door To Idle,4,20598,564,tram_leave0007
+resources.assets,20600,202,Exit Door To Idle,5,20598,498,tram_leave0001
+resources.assets,20600,202,Exit Door To Idle,6,20598,562,tram_leave0000
+resources.assets,20600,203,Super Hard Land,0,20598,198,collect_normal0004
+resources.assets,20600,203,Super Hard Land,1,20598,194,collect_normal0005
+resources.assets,20600,203,Super Hard Land,2,20598,185,collect_normal0006
+resources.assets,20600,203,Super Hard Land,3,20598,205,collect_normal0007
+resources.assets,20600,204,LookDownToIdle,0,20598,69,look_down0000
+resources.assets,20600,204,LookDownToIdle,1,20598,7,idle_still_020000
+resources.assets,20600,204,LookDownToIdle,2,20598,2,idle_still_020001
+resources.assets,20600,204,LookDownToIdle,3,20598,8,idle_still_020002
+resources.assets,20600,204,LookDownToIdle,4,20598,0,idle_still_020003
+resources.assets,20600,204,LookDownToIdle,5,20598,6,idle_still_020004
+resources.assets,20600,204,LookDownToIdle,6,20598,4,idle_still_020005
+resources.assets,20600,204,LookDownToIdle,7,20598,3,idle_still_020006
+resources.assets,20600,204,LookDownToIdle,8,20598,1,idle_still_020007
+resources.assets,20600,204,LookDownToIdle,9,20598,5,idle_still_020008
+resources.assets,20600,205,DG Warp Charge,0,24416,12,Knight_dream_gate_enter0000
+resources.assets,20600,205,DG Warp Charge,1,24416,21,Knight_dream_gate_enter0001
+resources.assets,20600,205,DG Warp Charge,2,24416,17,Knight_dream_gate_enter0002
+resources.assets,20600,205,DG Warp Charge,3,24416,18,Knight_dream_gate_enter0003
+resources.assets,20600,205,DG Warp Charge,4,24416,14,Knight_dream_gate_enter0004
+resources.assets,20600,205,DG Warp Charge,5,24416,19,Knight_dream_gate_enter0005
+resources.assets,20600,205,DG Warp Charge,6,24416,9,Knight_dream_gate_enter0006
+resources.assets,20600,205,DG Warp Charge,7,24416,8,Knight_dream_gate_enter0007
+resources.assets,20600,205,DG Warp Charge,8,24416,16,Knight_dream_gate_enter0008
+resources.assets,20600,206,DG Warp,0,24416,11,Knight_dream_gate_enter0009
+resources.assets,20600,206,DG Warp,1,24416,20,Knight_dream_gate_enter0010
+resources.assets,20600,206,DG Warp,2,24416,13,Knight_dream_gate_enter0011
+resources.assets,20600,206,DG Warp,3,24416,10,Knight_dream_gate_enter0012
+resources.assets,20600,206,DG Warp,4,24416,15,Knight_dream_gate_enter0013
+resources.assets,20600,207,DG Warp Cancel,0,24416,2,Knight_Dream_Gate_Create0002
+resources.assets,20600,207,DG Warp Cancel,1,24416,7,Knight_Dream_Gate_Create0001
+resources.assets,20600,207,DG Warp Cancel,2,24416,6,Knight_Dream_Gate_Create0000
+resources.assets,20600,208,DG Warp In,0,24416,15,Knight_dream_gate_enter0013
+resources.assets,20600,208,DG Warp In,1,24416,10,Knight_dream_gate_enter0012
+resources.assets,20600,208,DG Warp In,2,24416,13,Knight_dream_gate_enter0011
+resources.assets,20600,208,DG Warp In,3,24416,20,Knight_dream_gate_enter0010
+resources.assets,20600,208,DG Warp In,4,24416,11,Knight_dream_gate_enter0009
+resources.assets,20600,208,DG Warp In,5,24416,17,Knight_dream_gate_enter0002
+resources.assets,20600,209,Surface InToIdle,0,20598,842,water_enter_to_idle0000
+resources.assets,20600,209,Surface InToIdle,1,20598,843,water_enter_to_idle0001
+resources.assets,20600,209,Surface InToIdle,2,20598,844,water_enter_to_idle0002
+resources.assets,20600,209,Surface InToIdle,3,20598,845,water_enter_to_idle0003
+resources.assets,20600,209,Surface InToIdle,4,20598,846,water_enter_to_idle0004
+resources.assets,20600,209,Surface InToIdle,5,20598,847,water_enter_to_idle0005
+resources.assets,20600,209,Surface InToIdle,6,20598,848,water_enter_to_idle0006
+resources.assets,20600,209,Surface InToIdle,7,20598,836,water_surface_idle0000
+resources.assets,20600,209,Surface InToIdle,8,20598,837,water_surface_idle0001
+resources.assets,20600,209,Surface InToIdle,9,20598,838,water_surface_idle0002
+resources.assets,20600,209,Surface InToIdle,10,20598,839,water_surface_idle0003
+resources.assets,20600,209,Surface InToIdle,11,20598,840,water_surface_idle0004
+resources.assets,20600,209,Surface InToIdle,12,20598,841,water_surface_idle0005
+resources.assets,20600,210,Surface InToSwim,0,20598,844,water_enter_to_idle0002
+resources.assets,20600,210,Surface InToSwim,1,20598,845,water_enter_to_idle0003
+resources.assets,20600,210,Surface InToSwim,2,20598,846,water_enter_to_idle0004
+resources.assets,20600,210,Surface InToSwim,3,20598,847,water_enter_to_idle0005
+resources.assets,20600,210,Surface InToSwim,4,20598,831,water_surface_swim0000
+resources.assets,20600,210,Surface InToSwim,5,20598,832,water_surface_swim0001
+resources.assets,20600,210,Surface InToSwim,6,20598,833,water_surface_swim0002
+resources.assets,20600,210,Surface InToSwim,7,20598,834,water_surface_swim0003
+resources.assets,20600,210,Surface InToSwim,8,20598,835,water_surface_swim0004
+resources.assets,20600,211,Sprint,0,24416,30,Knight_idle_to_sprint0000
+resources.assets,20600,211,Sprint,1,24416,33,Knight_idle_to_sprint0001
+resources.assets,20600,211,Sprint,2,24416,31,Knight_idle_to_sprint0002
+resources.assets,20600,211,Sprint,3,24416,32,Knight_idle_to_sprint0003
+resources.assets,20600,211,Sprint,4,24416,24,knight_sprint0000
+resources.assets,20600,211,Sprint,5,24416,28,knight_sprint0001
+resources.assets,20600,211,Sprint,6,24416,25,knight_sprint0002
+resources.assets,20600,211,Sprint,7,24416,29,knight_sprint0003
+resources.assets,20600,211,Sprint,8,24416,26,knight_sprint0004
+resources.assets,20600,211,Sprint,9,24416,27,knight_sprint0005
+resources.assets,20600,212,Look At King,0,20598,885,knight_challenge0000
+resources.assets,20600,212,Look At King,1,20598,880,knight_challenge0001
+resources.assets,20600,213,Spike Death Antic,0,20598,139,spike_death000
+sharedassets242.assets,48,0,Warp In,0,50,10,dream_teleport0000
+sharedassets242.assets,48,0,Warp In,1,50,8,dream_teleport0001
+sharedassets242.assets,48,0,Warp In,2,50,18,dream_teleport0002
+sharedassets242.assets,48,0,Warp In,3,50,5,dream_teleport0003
+sharedassets242.assets,48,0,Warp In,4,50,9,dream_teleport0004
+sharedassets242.assets,48,0,Warp In,5,50,16,dream_teleport0005
+sharedassets242.assets,48,0,Warp In,6,50,4,dream_teleport0006
+sharedassets242.assets,48,0,Warp In,7,50,11,dream_teleport0007
+sharedassets242.assets,48,0,Warp In,8,50,15,dream_teleport0008
+sharedassets242.assets,48,0,Warp In,9,50,7,dream_teleport0009
+sharedassets242.assets,48,0,Warp In,10,50,17,dream_teleport0010
+sharedassets242.assets,48,0,Warp In,11,50,12,dream_teleport0011
+sharedassets242.assets,48,0,Warp In,12,50,3,dream_teleport0012
+sharedassets242.assets,48,0,Warp In,13,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,14,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,15,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,16,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,17,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,18,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,19,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,20,50,1,dream_teleport0013
+sharedassets242.assets,48,0,Warp In,21,50,2,dream_teleport0014
+sharedassets242.assets,48,0,Warp In,22,50,13,dream_teleport0015
+sharedassets242.assets,48,0,Warp In,23,50,6,dream_teleport0016
+sharedassets242.assets,48,0,Warp In,24,50,14,dream_teleport0017
+sharedassets242.assets,48,0,Warp In,25,50,0,dream_teleport0018
+sharedassets242.assets,48,1,DN Item,0,49,19,dream_nail_object0000
+sharedassets242.assets,48,1,DN Item,1,49,15,dream_nail_object0001
+sharedassets242.assets,48,1,DN Item,2,49,16,dream_nail_object0002
+sharedassets242.assets,48,2,DN Get 1,0,49,6,collect_dream_nail0000
+sharedassets242.assets,48,2,DN Get 1,1,49,10,collect_dream_nail0001
+sharedassets242.assets,48,2,DN Get 1,2,49,1,collect_dream_nail0002
+sharedassets242.assets,48,2,DN Get 1,3,49,7,collect_dream_nail0003
+sharedassets242.assets,48,3,DN Get 2,0,49,12,collect_dream_nail0004
+sharedassets242.assets,48,3,DN Get 2,1,49,4,collect_dream_nail0005
+sharedassets242.assets,48,3,DN Get 2,2,49,8,collect_dream_nail0006
+sharedassets242.assets,48,3,DN Get 2,3,49,14,collect_dream_nail0007
+sharedassets242.assets,48,3,DN Get 2,4,49,9,collect_dream_nail0008
+sharedassets242.assets,48,3,DN Get 2,5,49,11,collect_dream_nail0009
+sharedassets242.assets,48,4,DN Get 3,0,49,18,collect_dream_nail0010
+sharedassets242.assets,48,4,DN Get 3,1,49,13,collect_dream_nail0011
+sharedassets242.assets,48,4,DN Get 3,2,49,17,collect_dream_nail0012
+sharedassets242.assets,48,4,DN Get 3,3,49,5,collect_dream_nail0013
+sharedassets242.assets,48,4,DN Get 3,4,49,2,collect_dream_nail0014
+sharedassets242.assets,48,4,DN Get 3,5,49,20,collect_dream_nail0015
+sharedassets242.assets,48,4,DN Get 3,6,49,0,collect_dream_nail0016
+sharedassets242.assets,48,4,DN Get 3,7,49,3,collect_dream_nail0017
+sharedassets242.assets,48,7,DN End,0,49,4,collect_dream_nail0005
+sharedassets242.assets,48,7,DN End,1,49,12,collect_dream_nail0004
+sharedassets337.assets,55,0,Fall,0,54,5,collect_shadow_dash001
+sharedassets337.assets,55,0,Fall,1,54,25,collect_shadow_dash002
+sharedassets337.assets,55,0,Fall,2,54,19,collect_shadow_dash003
+sharedassets337.assets,55,0,Fall,3,54,31,collect_shadow_dash004
+sharedassets337.assets,55,0,Fall,4,54,16,collect_shadow_dash005
+sharedassets337.assets,55,1,Emerge,0,54,32,collect_shadow_dash011
+sharedassets337.assets,55,1,Emerge,1,54,35,collect_shadow_dash012
+sharedassets337.assets,55,1,Emerge,2,54,28,collect_shadow_dash013
+sharedassets337.assets,55,1,Emerge,3,54,14,collect_shadow_dash014
+sharedassets337.assets,55,1,Emerge,4,54,0,collect_shadow_dash015
+sharedassets337.assets,55,1,Emerge,5,54,6,collect_shadow_dash016
+sharedassets337.assets,55,1,Emerge,6,54,22,collect_shadow_dash017
+sharedassets337.assets,55,1,Emerge,7,54,20,collect_shadow_dash018
+sharedassets337.assets,55,1,Emerge,8,54,10,collect_shadow_dash019
+sharedassets337.assets,55,1,Emerge,9,54,13,collect_shadow_dash020
+sharedassets337.assets,55,1,Emerge,10,54,29,collect_shadow_dash021
+sharedassets337.assets,55,2,Shake,0,54,23,collect_shadow_dash009
+sharedassets337.assets,55,2,Shake,1,54,15,collect_shadow_dash010
+sharedassets337.assets,55,2,Shake,2,54,16,collect_shadow_dash005
+sharedassets337.assets,55,3,Rise,0,54,34,collect_shadow_dash033
+sharedassets337.assets,55,3,Rise,1,54,24,collect_shadow_dash034
+sharedassets337.assets,55,3,Rise,2,54,12,collect_shadow_dash035
+sharedassets337.assets,55,3,Rise,3,54,3,collect_shadow_dash036
+sharedassets337.assets,55,3,Rise,4,54,17,collect_shadow_dash037
+sharedassets337.assets,55,4,Shaking,0,54,23,collect_shadow_dash009
+sharedassets337.assets,55,4,Shaking,1,54,15,collect_shadow_dash010
+sharedassets337.assets,55,4,Shaking,2,54,16,collect_shadow_dash005
+sharedassets337.assets,55,5,Emerge 2,0,54,30,collect_shadow_dash022
+sharedassets337.assets,55,5,Emerge 2,1,54,2,collect_shadow_dash023
+sharedassets337.assets,55,5,Emerge 2,2,54,27,collect_shadow_dash024
+sharedassets337.assets,55,5,Emerge 2,3,54,21,collect_shadow_dash025
+sharedassets337.assets,55,5,Emerge 2,4,54,18,collect_shadow_dash026
+sharedassets337.assets,55,5,Emerge 2,5,54,7,collect_shadow_dash027
+sharedassets337.assets,55,5,Emerge 2,6,54,26,collect_shadow_dash028
+sharedassets337.assets,55,5,Emerge 2,7,54,37,collect_shadow_dash029
+sharedassets337.assets,55,5,Emerge 2,8,54,1,collect_shadow_dash030
+sharedassets337.assets,55,5,Emerge 2,9,54,9,collect_shadow_dash031
+sharedassets337.assets,55,5,Emerge 2,10,54,33,collect_shadow_dash032
+sharedassets338.assets,15,0,Orb,0,14,1,collect_scream_level_020000
+sharedassets338.assets,15,0,Orb,1,14,11,collect_scream_level_020001
+sharedassets338.assets,15,0,Orb,2,14,4,collect_scream_level_020002
+sharedassets338.assets,15,0,Orb,3,14,3,collect_scream_level_020003
+sharedassets338.assets,15,0,Orb,4,14,8,collect_scream_level_020004
+sharedassets338.assets,15,0,Orb,5,14,15,collect_scream_level_020005
+sharedassets338.assets,15,0,Orb,6,14,14,collect_scream_level_020006
+sharedassets338.assets,15,0,Orb,7,14,10,collect_scream_level_020007
+sharedassets338.assets,15,0,Orb,8,14,13,collect_scream_level_020008
+sharedassets338.assets,15,1,Absorb,0,14,2,collect_scream_level_020009
+sharedassets338.assets,15,1,Absorb,1,14,16,collect_scream_level_020010
+sharedassets338.assets,15,1,Absorb,2,14,12,collect_scream_level_020011
+sharedassets338.assets,15,1,Absorb,3,14,17,collect_scream_level_020012
+sharedassets338.assets,15,1,Absorb,4,14,5,collect_scream_level_020013
+sharedassets338.assets,15,1,Absorb,5,14,9,collect_scream_level_020014
+sharedassets338.assets,15,1,Absorb,6,14,6,collect_scream_level_020015
+sharedassets338.assets,15,1,Absorb,7,14,0,collect_scream_level_020016
+sharedassets338.assets,15,3,Return,0,14,2,collect_scream_level_020009
+sharedassets338.assets,15,3,Return,1,14,16,collect_scream_level_020010
+sharedassets338.assets,15,3,Return,2,14,12,collect_scream_level_020011
+sharedassets338.assets,15,3,Return,3,14,17,collect_scream_level_020012
+sharedassets338.assets,15,3,Return,4,14,5,collect_scream_level_020013
+sharedassets338.assets,15,3,Return,5,14,9,collect_scream_level_020014
+sharedassets338.assets,15,3,Return,6,14,6,collect_scream_level_020015
+sharedassets338.assets,15,3,Return,7,14,0,collect_scream_level_020016
+sharedassets338.assets,15,3,Return,8,14,7,collect_scream_level_020017
+sharedassets339.assets,22,0,Knight Collapse,0,23,57,knight_collapse0000
+sharedassets339.assets,22,0,Knight Collapse,1,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,2,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,3,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,4,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,5,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,6,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,7,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,8,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,9,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,10,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,11,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,12,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,13,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,14,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,15,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,16,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,17,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,18,23,25,knight_collapse0001
+sharedassets339.assets,22,0,Knight Collapse,19,23,22,knight_collapse0002
+sharedassets339.assets,22,0,Knight Collapse,20,23,17,knight_collapse0003
+sharedassets339.assets,22,0,Knight Collapse,21,23,12,knight_collapse0004
+sharedassets339.assets,22,0,Knight Collapse,22,23,33,knight_collapse0005
+sharedassets339.assets,22,0,Knight Collapse,23,23,27,knight_collapse0006
+sharedassets339.assets,22,0,Knight Collapse,24,23,54,knight_collapse0007
+sharedassets339.assets,22,0,Knight Collapse,25,23,29,knight_collapse0008
+sharedassets339.assets,22,0,Knight Collapse,26,23,35,knight_collapse0009
+sharedassets339.assets,22,0,Knight Collapse,27,23,21,knight_collapse0010
+sharedassets339.assets,22,1,Climb 1,0,23,71,grave_climb_out_cutscene0000
+sharedassets339.assets,22,1,Climb 1,1,23,61,grave_climb_out_cutscene0001
+sharedassets339.assets,22,1,Climb 1,2,23,70,grave_climb_out_cutscene0002
+sharedassets339.assets,22,1,Climb 1,3,23,60,grave_climb_out_cutscene0003
+sharedassets339.assets,22,1,Climb 1,4,23,69,grave_climb_out_cutscene0005
+sharedassets339.assets,22,1,Climb 1,5,23,68,grave_climb_out_cutscene0006
+sharedassets339.assets,22,2,Climb 2,0,23,78,grave_climb_out_cutscene0007
+sharedassets339.assets,22,2,Climb 2,1,23,80,grave_climb_out_cutscene0008
+sharedassets339.assets,22,2,Climb 2,2,23,63,grave_climb_out_cutscene0009
+sharedassets339.assets,22,3,Climb 3,0,23,77,grave_climb_out_cutscene0010
+sharedassets339.assets,22,3,Climb 3,1,23,76,grave_climb_out_cutscene0011
+sharedassets339.assets,22,3,Climb 3,2,23,62,grave_climb_out_cutscene0012
+sharedassets339.assets,22,3,Climb 3,3,23,66,grave_climb_out_cutscene0013
+sharedassets339.assets,22,3,Climb 3,4,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,5,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,6,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,7,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,8,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,9,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,10,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,11,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,12,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,13,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,14,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,15,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,16,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,17,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,18,23,73,grave_climb_out_cutscene0014
+sharedassets339.assets,22,3,Climb 3,19,23,74,grave_climb_out_cutscene0015
+sharedassets339.assets,22,3,Climb 3,20,23,79,grave_climb_out_cutscene0016
+sharedassets339.assets,22,3,Climb 3,21,23,67,grave_climb_out_cutscene0017
+sharedassets339.assets,22,3,Climb 3,22,23,72,grave_climb_out_cutscene0018
+sharedassets339.assets,22,3,Climb 3,23,23,65,grave_climb_out_cutscene0019
+sharedassets339.assets,22,3,Climb 3,24,23,64,grave_climb_out_cutscene0020
+sharedassets339.assets,22,4,Climb 4,0,23,74,grave_climb_out_cutscene0015
+sharedassets339.assets,22,4,Climb 4,1,23,79,grave_climb_out_cutscene0016
+sharedassets339.assets,22,4,Climb 4,2,23,67,grave_climb_out_cutscene0017
+sharedassets339.assets,22,4,Climb 4,3,23,72,grave_climb_out_cutscene0018
+sharedassets339.assets,22,4,Climb 4,4,23,65,grave_climb_out_cutscene0019
+sharedassets339.assets,22,4,Climb 4,5,23,64,grave_climb_out_cutscene0020
+sharedassets339.assets,22,5,Corpse Fall 1,0,23,81,corpse_collapse_010000
+sharedassets339.assets,22,6,Corpse Fall 2,0,23,87,corpse_collapse_020000
+sharedassets339.assets,22,7,Corpse Fall 3,0,23,95,corpse_collapse_030000
+sharedassets339.assets,22,8,Corpse Land 1,0,23,85,corpse_collapse_010001
+sharedassets339.assets,22,8,Corpse Land 1,1,23,93,corpse_collapse_010002
+sharedassets339.assets,22,8,Corpse Land 1,2,23,90,corpse_collapse_010003
+sharedassets339.assets,22,8,Corpse Land 1,3,23,84,corpse_collapse_010004
+sharedassets339.assets,22,9,Corpse Land 2,0,23,88,corpse_collapse_020001
+sharedassets339.assets,22,9,Corpse Land 2,1,23,94,corpse_collapse_020002
+sharedassets339.assets,22,9,Corpse Land 2,2,23,92,corpse_collapse_020003
+sharedassets339.assets,22,9,Corpse Land 2,3,23,82,corpse_collapse_020004
+sharedassets339.assets,22,10,Corpse Land 3,0,23,86,corpse_collapse_030001
+sharedassets339.assets,22,10,Corpse Land 3,1,23,91,corpse_collapse_030002
+sharedassets339.assets,22,10,Corpse Land 3,2,23,83,corpse_collapse_030003
+sharedassets339.assets,22,10,Corpse Land 3,3,23,89,corpse_collapse_030004
+sharedassets339.assets,22,11,Ground Idle,0,23,100,grave_skulls_combines0000
+sharedassets339.assets,22,12,Ground Shake,0,23,99,grave_skulls_combines0001
+sharedassets339.assets,22,12,Ground Shake,1,23,98,grave_skulls_combines0002
+sharedassets339.assets,22,12,Ground Shake,2,23,97,grave_skulls_combines0003
+sharedassets339.assets,22,12,Ground Shake,3,23,96,grave_skulls_combines0004
+sharedassets339.assets,22,12,Ground Shake,4,23,101,grave_skulls_combines0005
+sharedassets339.assets,22,12,Ground Shake,5,23,100,grave_skulls_combines0000
+sharedassets339.assets,22,13,King Idle,0,23,31,King_Walk0000
+sharedassets339.assets,22,14,King Turn,0,23,31,King_Walk0000
+sharedassets339.assets,22,14,King Turn,1,23,46,King_Walk0001
+sharedassets339.assets,22,14,King Turn,2,23,13,King_Walk0002
+sharedassets339.assets,22,14,King Turn,3,23,41,King_Walk0003
+sharedassets339.assets,22,15,King Walk,0,23,58,King_Walk0004
+sharedassets339.assets,22,15,King Walk,1,23,39,King_Walk0005
+sharedassets339.assets,22,15,King Walk,2,23,43,King_Walk0006
+sharedassets339.assets,22,15,King Walk,3,23,24,King_Walk0007
+sharedassets339.assets,22,15,King Walk,4,23,7,King_Walk0008
+sharedassets339.assets,22,15,King Walk,5,23,41,King_Walk0003
+sharedassets339.assets,22,16,HK Idle,0,23,30,Small_Hollow_Knight0017
+sharedassets339.assets,22,16,HK Idle,1,23,6,Small_Hollow_Knight0018
+sharedassets339.assets,22,16,HK Idle,2,23,42,Small_Hollow_Knight0019
+sharedassets339.assets,22,16,HK Idle,3,23,47,Small_Hollow_Knight0020
+sharedassets339.assets,22,16,HK Idle,4,23,16,Small_Hollow_Knight0021
+sharedassets339.assets,22,17,HK Walk,0,23,52,Small_Hollow_Knight0000
+sharedassets339.assets,22,17,HK Walk,1,23,38,Small_Hollow_Knight0001
+sharedassets339.assets,22,17,HK Walk,2,23,15,Small_Hollow_Knight0002
+sharedassets339.assets,22,17,HK Walk,3,23,10,Small_Hollow_Knight0003
+sharedassets339.assets,22,17,HK Walk,4,23,26,Small_Hollow_Knight0004
+sharedassets339.assets,22,17,HK Walk,5,23,48,Small_Hollow_Knight0005
+sharedassets339.assets,22,17,HK Walk,6,23,36,Small_Hollow_Knight0006
+sharedassets339.assets,22,17,HK Walk,7,23,53,Small_Hollow_Knight0007
+sharedassets339.assets,22,17,HK Walk,8,23,23,Small_Hollow_Knight0008
+sharedassets339.assets,22,17,HK Walk,9,23,51,Small_Hollow_Knight0009
+sharedassets339.assets,22,17,HK Walk,10,23,8,Small_Hollow_Knight0010
+sharedassets339.assets,22,17,HK Walk,11,23,5,Small_Hollow_Knight0011
+sharedassets339.assets,22,17,HK Walk,12,23,9,Small_Hollow_Knight0012
+sharedassets339.assets,22,17,HK Walk,13,23,40,Small_Hollow_Knight0013
+sharedassets339.assets,22,17,HK Walk,14,23,14,Small_Hollow_Knight0014
+sharedassets339.assets,22,18,HK Stop,0,23,18,Small_Hollow_Knight0015
+sharedassets339.assets,22,18,HK Stop,1,23,20,Small_Hollow_Knight0016
+sharedassets339.assets,22,18,HK Stop,2,23,30,Small_Hollow_Knight0017
+sharedassets339.assets,22,18,HK Stop,3,23,6,Small_Hollow_Knight0018
+sharedassets339.assets,22,18,HK Stop,4,23,42,Small_Hollow_Knight0019
+sharedassets339.assets,22,18,HK Stop,5,23,47,Small_Hollow_Knight0020
+sharedassets339.assets,22,18,HK Stop,6,23,16,Small_Hollow_Knight0021
+sharedassets339.assets,22,19,HK Look,0,23,37,Small_Hollow_Knight0022
+sharedassets339.assets,22,19,HK Look,1,23,0,Small_Hollow_Knight0023
+sharedassets339.assets,22,19,HK Look,2,23,1,Small_Hollow_Knight0024
+sharedassets339.assets,22,19,HK Look,3,23,56,Small_Hollow_Knight0025
+sharedassets339.assets,22,19,HK Look,4,23,45,Small_Hollow_Knight0026
+sharedassets339.assets,22,19,HK Look,5,23,32,Small_Hollow_Knight0027
+sharedassets339.assets,22,19,HK Look,6,23,3,Small_Hollow_Knight0028
+sharedassets339.assets,22,19,HK Look,7,23,4,Small_Hollow_Knight0029
+sharedassets339.assets,22,20,HK Look End,0,23,1,Small_Hollow_Knight0024
+sharedassets339.assets,22,20,HK Look End,1,23,0,Small_Hollow_Knight0023
+sharedassets339.assets,22,20,HK Look End,2,23,37,Small_Hollow_Knight0022
+sharedassets339.assets,22,21,Knight Grab,0,23,19,Knight_hang_on0003
+sharedassets339.assets,22,21,Knight Grab,1,23,49,Knight_hang_on0002
+sharedassets339.assets,22,21,Knight Grab,2,23,55,Knight_hang_on0000
+sharedassets339.assets,22,21,Knight Grab,3,23,44,Knight_hang_on0001
+sharedassets339.assets,22,22,Knight Falter,0,23,49,Knight_hang_on0002
+sharedassets339.assets,22,22,Knight Falter,1,23,19,Knight_hang_on0003
+sharedassets339.assets,22,22,Knight Falter,2,23,59,Knight_hang_on0004
+sharedassets339.assets,22,22,Knight Falter,3,23,28,Knight_hang_on0005
+sharedassets339.assets,22,22,Knight Falter,4,23,50,Knight_hang_on0006
+sharedassets339.assets,22,23,Knight Fall,0,23,34,Knight_hang_on0007
+sharedassets339.assets,22,23,Knight Fall,1,23,2,Knight_hang_on0008
+sharedassets339.assets,22,23,Knight Fall,2,23,11,Knight_hang_on0009
+sharedassets345.assets,19,0,DJ Get,0,18,8,collect_double_jump0000
+sharedassets345.assets,19,0,DJ Get,1,18,7,collect_double_jump0001
+sharedassets345.assets,19,0,DJ Get,2,18,4,collect_double_jump0002
+sharedassets345.assets,19,0,DJ Get,3,18,6,collect_double_jump0003
+sharedassets345.assets,19,0,DJ Get,4,18,0,collect_double_jump0004
+sharedassets345.assets,19,0,DJ Get,5,18,2,collect_double_jump0005
+sharedassets345.assets,19,1,DJ Get End,0,18,1,collect_double_jump0006
+sharedassets345.assets,19,1,DJ Get End,1,18,9,collect_double_jump0007
+sharedassets345.assets,19,1,DJ Get End,2,18,10,collect_double_jump0008
+sharedassets345.assets,19,1,DJ Get End,3,18,3,collect_double_jump0009
+sharedassets345.assets,19,1,DJ Get End,4,18,5,collect_double_jump0010
+sharedassets13.assets,119,10,Bench HeroSit,0,121,72,bench_idle0000
+sharedassets13.assets,119,10,Bench HeroSit,1,121,73,bench_idle0001
+sharedassets13.assets,119,10,Bench HeroSit,2,121,74,bench_idle0002
+sharedassets13.assets,119,10,Bench HeroSit,3,121,75,bench_idle0003
+sharedassets13.assets,119,10,Bench HeroSit,4,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,5,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,6,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,7,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,8,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,9,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,10,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,11,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,12,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,13,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,14,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,15,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,16,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,17,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,18,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,19,121,85,bench_turn_to_look0000
+sharedassets13.assets,119,10,Bench HeroSit,20,121,78,bench_turn_to_look0001
+sharedassets13.assets,119,10,Bench HeroSit,21,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,22,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,23,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,24,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,25,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,26,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,27,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,28,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,29,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,30,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,31,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,32,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,33,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,34,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,35,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,36,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,37,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,38,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,39,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,40,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,41,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,42,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,43,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,44,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,45,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,46,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,47,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,48,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,49,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,50,121,87,bench_turn_to_look0002
+sharedassets13.assets,119,10,Bench HeroSit,51,121,78,bench_turn_to_look0001
+sharedassets13.assets,119,10,Bench HeroSit,52,121,85,bench_turn_to_look0000
+sharedassets13.assets,119,10,Bench HeroSit,53,121,72,bench_idle0000
+sharedassets13.assets,119,10,Bench HeroSit,54,121,73,bench_idle0001
+sharedassets13.assets,119,10,Bench HeroSit,55,121,74,bench_idle0002
+sharedassets13.assets,119,10,Bench HeroSit,56,121,75,bench_idle0003
+sharedassets13.assets,119,10,Bench HeroSit,57,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,58,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,59,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,60,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,61,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,62,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,63,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,64,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,65,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,66,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,67,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,68,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,69,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,70,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,71,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,72,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,73,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,74,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,75,121,76,bench_idle0004
+sharedassets13.assets,119,10,Bench HeroSit,76,121,76,bench_idle0004
+sharedassets13.assets,119,21,Knight Sit,0,121,137,knight_sit000
+sharedassets13.assets,119,21,Knight Sit,1,121,107,knight_sit001
+sharedassets13.assets,119,21,Knight Sit,2,121,125,knight_sit002
+sharedassets13.assets,119,21,Knight Sit,3,121,135,knight_sit003
+sharedassets13.assets,119,21,Knight Sit,4,121,110,knight_sit004
+sharedassets13.assets,119,21,Knight Sit,5,121,115,knight_sit005
+sharedassets13.assets,119,21,Knight Sit,6,121,112,knight_sit006
+sharedassets13.assets,119,21,Knight Sit,7,121,130,knight_sit007
+sharedassets13.assets,119,21,Knight Sit,8,121,111,knight_sit008
+sharedassets13.assets,119,21,Knight Sit,9,121,128,knight_sit009
+sharedassets13.assets,119,21,Knight Sit,10,121,120,knight_sit010
+sharedassets13.assets,119,22,Knight Sit End,0,121,113,knight_sit011
+sharedassets13.assets,119,22,Knight Sit End,1,121,106,knight_sit012
+sharedassets13.assets,119,22,Knight Sit End,2,121,108,knight_sit013
+sharedassets180.assets,84,21,Knight Challenge 1,0,78,121,throne_hand_snap0004
+sharedassets180.assets,84,21,Knight Challenge 1,1,78,93,throne_hand_snap0003
+sharedassets180.assets,84,21,Knight Challenge 1,2,78,0,dash_attack0000
+sharedassets180.assets,84,21,Knight Challenge 1,3,78,92,throne_hand_snap0002
+sharedassets180.assets,84,21,Knight Challenge 1,4,78,0,dash_attack0000
+sharedassets180.assets,84,21,Knight Challenge 1,5,78,0,dash_attack0000
+sharedassets180.assets,84,21,Knight Challenge 1,6,78,123,throne_hand_snap0006
+sharedassets180.assets,84,21,Knight Challenge 1,7,78,125,throne_hand_snap0008
+sharedassets180.assets,84,21,Knight Challenge 1,8,78,0,dash_attack0000
+sharedassets180.assets,84,21,Knight Challenge 1,9,78,127,throne_sit_look_up0000
+sharedassets180.assets,84,21,Knight Challenge 1,10,78,126,throne_hand_snap0009
+sharedassets180.assets,84,21,Knight Challenge 1,11,78,0,dash_attack0000
+sharedassets180.assets,84,22,Knight Challenge 2,0,78,129,throne_sit_look_up0002
+sharedassets180.assets,84,22,Knight Challenge 2,1,78,131,throne_sit_look_up0004
+sharedassets304.assets,49,0,Sit Idle,0,48,25,sit0002
+sharedassets304.assets,49,1,Struggle Left,0,48,13,web_bench_strain_left0000
+sharedassets304.assets,49,1,Struggle Left,1,48,19,web_bench_strain_left0001
+sharedassets304.assets,49,1,Struggle Left,2,48,6,web_bench_strain_left0002
+sharedassets304.assets,49,1,Struggle Left,3,48,2,web_bench_strain_left0003
+sharedassets304.assets,49,1,Struggle Left,4,48,15,web_bench_strain_left0004
+sharedassets304.assets,49,2,Return Left,0,48,6,web_bench_strain_left0002
+sharedassets304.assets,49,2,Return Left,1,48,19,web_bench_strain_left0001
+sharedassets304.assets,49,2,Return Left,2,48,13,web_bench_strain_left0000
+sharedassets304.assets,49,2,Return Left,3,48,25,sit0002
+sharedassets304.assets,49,3,Struggle Right,0,48,16,web_bench_strain_right0000
+sharedassets304.assets,49,3,Struggle Right,1,48,3,web_bench_strain_right0001
+sharedassets304.assets,49,3,Struggle Right,2,48,23,web_bench_strain_right0002
+sharedassets304.assets,49,3,Struggle Right,3,48,20,web_bench_strain_right0003
+sharedassets304.assets,49,3,Struggle Right,4,48,10,web_bench_strain_right0004
+sharedassets304.assets,49,4,Return Right,0,48,23,web_bench_strain_right0002
+sharedassets304.assets,49,4,Return Right,1,48,3,web_bench_strain_right0001
+sharedassets304.assets,49,4,Return Right,2,48,16,web_bench_strain_right0000
+sharedassets304.assets,49,4,Return Right,3,48,25,sit0002
+sharedassets304.assets,49,5,Shake,0,48,21,web_bench_shake0000
+sharedassets304.assets,49,5,Shake,1,48,4,web_bench_shake0001
+sharedassets304.assets,49,5,Shake,2,48,8,web_bench_shake0002
+sharedassets304.assets,49,5,Shake,3,48,11,web_bench_shake0003
+sharedassets304.assets,49,5,Shake,4,48,25,sit0002
+sharedassets304.assets,49,6,Web Idle,0,48,18,webbed_knight_break0000
+sharedassets304.assets,49,7,Web Struggle,0,48,5,webbed_knight_break0001
+sharedassets304.assets,49,7,Web Struggle,1,48,24,webbed_knight_break0002
+sharedassets304.assets,49,7,Web Struggle,2,48,0,webbed_knight_break0003
+sharedassets304.assets,49,7,Web Struggle,3,48,17,webbed_knight_break0004
+sharedassets304.assets,49,8,Web Cut,0,48,9,webbed_knight_break0006
+sharedassets304.assets,49,8,Web Cut,1,48,12,webbed_knight_break0007
+sharedassets304.assets,49,8,Web Cut,2,48,22,webbed_knight_break0008
+sharedassets304.assets,49,8,Web Cut,3,48,7,webbed_knight_break0009
+sharedassets304.assets,49,8,Web Cut,4,48,14,webbed_knight_break0010
+sharedassets407.assets,264,38,Knight Ball,0,267,129,player_knight_appear000
+sharedassets407.assets,264,38,Knight Ball,1,267,168,player_knight_appear001
+sharedassets407.assets,264,38,Knight Ball,2,267,233,player_knight_appear002
+sharedassets407.assets,264,38,Knight Ball,3,267,141,player_knight_appear003
+sharedassets407.assets,264,39,Knight Split,0,267,281,hollow_knight_break_apart_v020012
+sharedassets407.assets,264,39,Knight Split,1,267,277,hollow_knight_break_apart_v020013
+sharedassets407.assets,264,39,Knight Split,2,267,269,hollow_knight_break_apart_v020014
+sharedassets407.assets,264,39,Knight Split,3,267,276,hollow_knight_break_apart_v020015
+sharedassets407.assets,264,45,Knight Form,0,267,228,player_knight_appear004
+sharedassets407.assets,264,45,Knight Form,1,267,139,player_knight_appear005
+sharedassets407.assets,264,45,Knight Form,2,267,177,player_knight_appear006
+sharedassets407.assets,264,45,Knight Form,3,267,153,player_knight_appear007
+sharedassets407.assets,264,45,Knight Form,4,267,223,player_knight_appear008
+sharedassets407.assets,264,45,Knight Form,5,267,163,player_knight_appear009
+sharedassets407.assets,264,45,Knight Form,6,267,197,player_knight_appear010
+sharedassets407.assets,264,45,Knight Form,7,267,150,player_knight_appear011
+sharedassets407.assets,264,45,Knight Form,8,267,212,player_knight_appear012
+sharedassets407.assets,264,45,Knight Form,9,267,203,player_knight_appear013
+sharedassets407.assets,264,45,Knight Form,10,267,208,player_knight_appear014
+sharedassets407.assets,264,45,Knight Form,11,267,184,player_knight_appear015
+sharedassets407.assets,264,45,Knight Form,12,267,175,player_knight_appear016
+sharedassets407.assets,264,45,Knight Form,13,267,217,player_knight_appear017
+sharedassets407.assets,264,45,Knight Form,14,267,156,player_knight_appear018
+sharedassets407.assets,264,46,Knight Idle,0,267,231,player_knight_appear019
+sharedassets407.assets,264,46,Knight Idle,1,267,236,player_knight_appear020
+sharedassets407.assets,264,46,Knight Idle,2,267,136,player_knight_appear021
+sharedassets407.assets,264,46,Knight Idle,3,267,179,player_knight_appear022
+sharedassets407.assets,264,46,Knight Idle,4,267,174,player_knight_appear023
+sharedassets407.assets,264,46,Knight Idle,5,267,121,player_knight_appear024
+sharedassets407.assets,264,46,Knight Idle,6,267,120,player_knight_appear025
+sharedassets407.assets,264,46,Knight Idle,7,267,137,player_knight_appear026
+sharedassets407.assets,264,48,Slash1 Antic,0,267,176,player_knight_slashes000
+sharedassets407.assets,264,48,Slash1 Antic,1,267,123,player_knight_slashes001
+sharedassets407.assets,264,48,Slash1 Antic,2,267,172,player_knight_slashes002
+sharedassets407.assets,264,49,Slash1,0,267,187,player_knight_slashes003
+sharedassets407.assets,264,49,Slash1,1,267,219,player_knight_slashes004
+sharedassets407.assets,264,50,Slash2 Antic,0,267,247,player_knight_slashes007
+sharedassets407.assets,264,50,Slash2 Antic,1,267,249,player_knight_slashes008
+sharedassets407.assets,264,50,Slash2 Antic,2,267,138,player_knight_slashes009
+sharedassets407.assets,264,51,Slash2,0,267,165,player_knight_slashes010
+sharedassets407.assets,264,51,Slash2,1,267,211,player_knight_slashes011
+sharedassets407.assets,264,52,Knight Unform,0,267,197,player_knight_appear010
+sharedassets407.assets,264,52,Knight Unform,1,267,163,player_knight_appear009
+sharedassets407.assets,264,52,Knight Unform,2,267,223,player_knight_appear008
+sharedassets407.assets,264,52,Knight Unform,3,267,153,player_knight_appear007
+sharedassets407.assets,264,52,Knight Unform,4,267,177,player_knight_appear006
+sharedassets407.assets,264,52,Knight Unform,5,267,139,player_knight_appear005
+sharedassets407.assets,264,52,Knight Unform,6,267,228,player_knight_appear004
+sharedassets407.assets,264,52,Knight Unform,7,267,141,player_knight_appear003
+sharedassets407.assets,264,52,Knight Unform,8,267,233,player_knight_appear002
+sharedassets407.assets,264,52,Knight Unform,9,267,168,player_knight_appear001
+sharedassets407.assets,264,53,Knight Pull,0,267,273,hollow_knight_break_apart_v020000
+sharedassets407.assets,264,54,Knight Hang,0,267,273,hollow_knight_break_apart_v020000
+sharedassets407.assets,264,54,Knight Hang,1,267,284,hollow_knight_break_apart_v020001
+sharedassets407.assets,264,54,Knight Hang,2,267,270,hollow_knight_break_apart_v020002
+sharedassets407.assets,264,54,Knight Hang,3,267,275,hollow_knight_break_apart_v020003
+sharedassets407.assets,264,54,Knight Hang,4,267,278,hollow_knight_break_apart_v020004
+sharedassets407.assets,264,54,Knight Hang,5,267,282,hollow_knight_break_apart_v020005
+sharedassets407.assets,264,54,Knight Hang,6,267,271,hollow_knight_break_apart_v020006
+sharedassets407.assets,264,54,Knight Hang,7,267,272,hollow_knight_break_apart_v020007
+sharedassets407.assets,264,55,Knight Split Antic,0,267,280,hollow_knight_break_apart_v020008
+sharedassets407.assets,264,55,Knight Split Antic,1,267,283,hollow_knight_break_apart_v020009
+sharedassets407.assets,264,55,Knight Split Antic,2,267,279,hollow_knight_break_apart_v020010
+sharedassets407.assets,264,55,Knight Split Antic,3,267,274,hollow_knight_break_apart_v020011

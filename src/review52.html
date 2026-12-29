@@ -1,0 +1,44 @@
+<!doctype html><meta charset="utf-8"><title>Test 52 · 薄荷铃兰</title>
+<style>body{margin:18px auto;width:960px;background:#111b2c;color:#edf6ff;font:15px 'Microsoft YaHei'}header{display:flex;align-items:center;justify-content:space-between}b{font-size:21px}small{color:#a7c3d8}button{color:white;background:#274159;border:1px solid #658395;padding:7px 16px;border-radius:6px}canvas{margin:14px 0}</style>
+<header><b>超冲　<small>Test 52　/　薄荷铃兰</small></b><div><button id="play">播放</button> <button id="step">下一帧</button> <button id="mirror">反向</button></div></header>
+<canvas width="960" height="675"></canvas><small>原版与模组使用相同的局部坐标。下方为地面和墙面示意，花丛分布由游戏决定。</small>
+<script>
+let data=CLIPS,g=document.querySelector('canvas').getContext('2d'),run=false,t=360,prev=0,flip=true;
+let orig=data.filter(c=>c.clip.startsWith('SD Crys')).flatMap(c=>c.frames),dash=data.find(c=>c.clip==='SD Dash').frames;
+let atlas=new Image,old=new Image,bell=new Image;
+function load(im,src){return new Promise(ok=>{im.onload=ok;im.src=src})}
+function file(v,p){return '../../../dist/HazelKnight-1.0.0-test'+v+'/BepInEx/plugins/HazelKnight/'+p+'.png'}
+Promise.all([load(atlas,file(52,'Hazel')),load(old,file(51,'Hazel')),load(bell,file(52,'MintBell')),...[...orig,...dash].map(f=>load(f.im=new Image,'../../../art/original-vfx/superdash/'+f.file))]).then(()=>{draw();requestAnimationFrame(loop)});
+function stock(f){let [l,b,r,u]=f.worldBounds;g.drawImage(f.im,l*64,-u*64,64*(r-l),64*(u-b))}
+function flower(i){g.drawImage(bell,(i%4)*192,Math.floor(i/4)*192,192,192,-48,-83,96,96)}
+function draw(){
+ g.fillStyle='#304359';g.fillRect(0,0,960,675);g.textAlign='center';g.font='bold 16px Microsoft YaHei';
+ let j=Math.floor(t/50)%4;
+ for(let i=0;i<3;i++){
+  g.fillStyle='#21344a';g.fillRect(i*320,0,318,36);g.fillStyle='#d9f2ef';g.fillText(['原版飞行','调整前','调整后'][i],160+i*320,24);
+  g.save();g.translate(160+i*320+(flip?31:-31),94);g.scale(flip?-1.55:1.55,1.55);
+  if(i===0)stock(dash[j]);else g.drawImage(i===1?old:atlas,1828+j*152,2668,144,160,-72,-54,144,160);g.restore()
+ }
+ g.fillStyle='#20324a';g.fillRect(0,222,960,34);g.fillStyle='#d9f2ef';g.fillText('蓄力生长　　　　　　　　　　　蓄满闪光与回落',480,245);
+ let n=Math.min(7,Math.floor(t*.012));
+ for(let i=0;i<8;i++){
+  g.save();g.translate(60+120*i,349);stock(orig[i]);g.translate(0,103);flower(i);g.restore()
+ }
+ g.fillStyle='#b4ead9';g.fillRect(n*120+25,464,70,2);
+ for(let w=0;w<2;w++){
+  g.save();g.translate(w*480,478);g.fillStyle='#1d2c42';g.fillRect(1,0,478,197);
+  g.fillStyle='#94b2c6';g.fillText(w?'墙面蓄力':'地面蓄力',70,30);
+  g.fillStyle='#0f1929';if(w)g.fillRect(281,0,198,197);else g.fillRect(0,165,479,32);
+  let f=Math.min(Math.floor(t/50),w?8:7);
+  for(let m of [-2,-1,1,2]){
+    g.save();if(w){g.translate(281,96+m*41);g.rotate(-Math.PI/2)}else g.translate(241+m*49,165);
+    g.rotate(m*.13);let s=w?(Math.abs(m)===2?.57:.66):(Math.abs(m)===2?.72:.95);g.scale(s,s);flower(Math.max(0,n-(Math.abs(m)-1)));g.restore()
+  }
+  g.drawImage(atlas,(w?764:4)+152*f,w?2836:2668,144,160,w?175:169,w?8:23,144,160);g.restore()
+ }
+}
+function loop(now){if(run&&prev){t=(t+now-prev)%900;draw()}prev=now;requestAnimationFrame(loop)}
+play.onclick=()=>{run=!run;play.textContent=run?'暂停':'播放'};
+step.onclick=()=>{run=false;play.textContent='播放';t=(t+50)%900;draw()};mirror.onclick=()=>{flip=!flip;draw()};
+</script>
+

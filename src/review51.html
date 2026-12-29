@@ -1,0 +1,36 @@
+<!doctype html><meta charset=utf-8><title>白波与黑波 · 水平飞行</title>
+<style>body{margin:16px auto;width:1060px;max-width:97%;background:#101827;color:#e9f5ff;font:15px 'Microsoft YaHei'}header{display:flex;justify-content:space-between;align-items:center}b{font-size:22px}button{background:#23364a;color:white;border:1px solid #52697f;border-radius:6px;padding:6px 12px;font:inherit;cursor:pointer}canvas{width:100%;margin:14px 0}small{color:#adbed1}</style>
+<header><b>白波与黑波　<small>水平飞行对照</small></b><div><button id="pause">暂停</button> <button id="step">下一帧</button> <button id="speed">慢放</button> <button id="flip">反向</button> <button id="travel">定点</button></div></header>
+<canvas width="1060" height="672"></canvas>
+<small>每帧 50 毫秒 · 横移为匀速演示，实际速度由游戏控制。末帧短暂停留后重新发射。</small>
+<script>
+const clips=DATA,g=document.querySelector('canvas').getContext('2d'),sheets=[new Image(),new Image()];
+let t=150,last=0,running=true,slow=false,reverse=false,move=true;
+function load(im,url){return new Promise(ok=>{im.onload=ok;im.src=url})}
+Promise.all([load(sheets[0],'__OLD__'),load(sheets[1],'__NEW__'),...clips.flatMap(c=>c.frames.map(f=>load(f.im=new Image(),'../../../art/original-vfx/'+f.file)))]).then(()=>{draw();requestAnimationFrame(loop)});
+function draw(){
+ g.fillStyle='#162239';g.fillRect(0,0,1060,672);g.font='bold 16px Microsoft YaHei';g.textAlign='center';
+ for(let k=0;k<2;k++){
+ let x=100+480*k,n=Math.min(Math.floor(t/50),clips[k].frames.length-1),f=clips[k].frames[n],j=n+4*k;
+ g.fillStyle='#bcecdc';g.fillText((k?'黑波':'白波')+'   /   0'+n,x+240,30);
+ for(let row=0;row<3;row++){
+ let y=46+209*row;
+ g.fillStyle=row===2?'#374e62':'#314359';g.fillRect(x,y,477,205);
+ g.fillStyle='#e2ecff';g.fillText(['原版','Test 50','Test 51'][row],49,y+108);
+ g.save();g.beginPath();g.rect(x,y,477,205);g.clip();
+ g.translate(x+(reverse?477:0),y+117);g.scale(reverse?-1:1,1);
+ g.translate(move?Math.round(-125+t*2.25):225,0);
+ if(row===0){let [l,b,r,u]=f.worldBounds;g.drawImage(f.im,l*64,-u*64,(r-l)*64,(u-b)*64)}
+ else g.drawImage(sheets[row-1],j%5*360,Math.floor(j/5)*200,360,200,-180,-112,360,200);
+ g.restore();
+ }
+ }
+}
+function loop(now){if(running&&last){t=(t+(now-last)/(slow?5:1))%(move?470:300);draw()}last=now;requestAnimationFrame(loop)}
+pause.onclick=()=>{running=!running;pause.textContent=running?'暂停':'播放'};
+step.onclick=()=>{running=false;pause.textContent='播放';t=(Math.floor(t/50)*50+50)%300;draw()};
+speed.onclick=()=>{slow=!slow;speed.textContent=slow?'恢复':'慢放'};
+flip.onclick=()=>{reverse=!reverse;draw()};
+travel.onclick=()=>{move=!move;t=150;travel.textContent=move?'定点':'横移';draw()};
+</script>
+

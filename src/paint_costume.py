@@ -4,7 +4,7 @@ from itertools import combinations
 
 import numpy as np
 from PIL import Image, ImageDraw
-from scipy.ndimage import distance_transform_edt, find_objects, label
+from scipy.ndimage import binary_dilation, distance_transform_edt, find_objects, label
 from scipy.sparse import coo_matrix
 from scipy.sparse.linalg import spsolve
 
@@ -38,7 +38,14 @@ def restore_tuft(pixels, erase):
     fill[:, 3] = np.clip((fill[:, 3] - .33) / .44, 0, 1)
     fixed = pixels.copy()
     fixed[rows, cols] = np.rint(np.clip(fill, 0, 1) * 255).astype(np.uint8)
-    edge = distance_transform_edt(fixed[:, :, 3] >= 105)
+    # Re-ink the silhouette across the whole repair, including both joins.
+    # A soft alpha ramp here leaves a grey gap against bright backgrounds.
+    band = binary_dilation(erase, iterations=2)
+    alpha = fixed[:, :, 3]
+    alpha[band] = np.clip((alpha[band].astype(float)-88)*3.2, 0, 255)
+    edge = distance_transform_edt(alpha >= 128)
+    rim = band & (alpha > 0) & (edge <= 3)
+    fixed[rim, :3] = (22, 19, 28)
     ink = np.clip((3.1 - edge[rows, cols]) / 1.65, 0, 1)[:, None]
     fixed[rows, cols, :3] = np.rint(fixed[rows, cols, :3] * (1-ink) + (24, 23, 34) * ink)
     return Image.fromarray(fixed)
@@ -93,15 +100,58 @@ def retie_cherries(pose, rear=False):
         return tuple(3 * (root + scale * (x * tangent + y * inward)))
 
     if not rear:
-        # Continue the edge of the tied lock into the original hair contour.
-        # The patch ends exactly where the unpainted ink takes over.
+        # Rebuild the small tied lock under the fruit. The original stem
+        # crossed the silhouette; interpolation alone blurs hair into mask.
+        # Split the fill at the mask seam instead of diffusing the dark
+        # edge of the horn into the pale face and the silver hair.
+        yy, xx = np.nonzero(erase)
+        uv = np.column_stack((xx, yy)) - root
+        u = uv @ tangent / scale
+        values = np.array(sprite)
+        border = distance_transform_edt(values[:, :, 3] >= 128)[yy, xx]
+        inside = border > 3
+        face = (u < -13) & inside
+        hair = (u >= -13) & inside
+        # Extend the mask colour from the undamaged part of each scanline.
+        # A constant skin swatch creates a visible circular patch on the mask.
+        for row in np.unique(yy[face]):
+            cols = xx[face & (yy == row)]
+            start = int(cols.min())
+            strip = pixels[row, max(0, start-9):start]
+            samples = strip[(strip[:, 3] > 225) & (strip[:, 0] > 162)]
+            if len(samples):
+                values[row, cols, :3] = np.median(samples[-4:, :3], axis=0)
+        values[yy[hair], xx[hair], :3] = (174, 160, 170)
+        sprite = Image.fromarray(values)
+        lock = Image.new('RGBA', paint.size)
+        brush = ImageDraw.Draw(lock)
+        outline = [point(x, y) for x, y in (
+            (-13, 9), (-15, 1), (-14, -6), (-9, -12), (-1, -15),
+            (8, -15), (15, -11), (19, -5), (20, 3), (16, 9), (7, 12))]
+        brush.polygon(outline, fill='#a798a3')
+        brush.line(outline[:9], fill=INK, width=round(9*scale), joint='curve')
+        brush.line([point(-9,-6), point(-4,-10), point(5,-11), point(12,-8)],
+                   fill='#d1bfc4', width=round(6*scale), joint='curve')
+        patch = np.array(lock.resize(sprite.size, Image.Resampling.LANCZOS))
+        edge = distance_transform_edt(np.asarray(sprite)[:, :, 3] >= 128)
+        patch[:, :, 3] = np.rint(patch[:, :, 3] * np.clip(edge - 2, 0, 1))
+        sprite.alpha_composite(Image.fromarray(patch))
+        # Join the contour at surviving ink on either side of the old fruit.
+        # Extending the line past the erased area avoids two one-pixel gaps.
+        iy, ix = np.nonzero((~erase) & (pixels[:, :, 3] > 180)
+                            & (pixels[:, :, :3].max(axis=2) < 65))
+
+        def join(y):
+            x0, y0 = np.array(point(-14, y)) / 3
+            dist = (ix-x0)**2 + (iy-y0)**2
+            index = dist.argmin()
+            return (3*ix[index], 3*iy[index]) if dist[index] < 13**2 else point(-14, y)
+
         seam = Image.new('RGBA', paint.size)
-        ImageDraw.Draw(seam).line([point(-7, -9), point(-11, -5), point(-13, 1),
-                                    point(-13, 8), point(-11, 16), point(-8, 22)],
-                                   fill='#4f414c', width=round(7 * scale), joint='curve')
-        seam = seam.resize(sprite.size, Image.Resampling.LANCZOS)
-        marks = np.array(seam)
-        marks[:, :, 3] = np.rint(marks[:, :, 3] * erase * (np.asarray(sprite)[:, :, 3] / 255))
+        path = [join(-15), point(-14, -7), point(-15, 0), point(-14, 8), join(15)]
+        ImageDraw.Draw(seam).line(path, fill=INK, width=round(10*scale), joint='curve')
+        marks = np.array(seam.resize(sprite.size, Image.Resampling.LANCZOS))
+        marks[:, :, 3] = np.minimum(marks[:, :, 3], np.asarray(sprite)[:, :, 3])
         sprite.alpha_composite(Image.fromarray(marks))
 
     # A low ribbon bends around the gathered lock. Both berries hang from it
@@ -116,7 +166,7 @@ def retie_cherries(pose, rear=False):
         draw.line(stem_path, fill='#9a515f', width=round(5 * scale), joint='curve')
         cx, cy = point(x, y)
         rr = 3 * scale * radius
-        draw.ellipse((cx-rr, cy-rr, cx+rr, cy+rr), fill=color, outline=INK, width=round(5 * scale))
+        draw.ellipse((cx-rr, cy-rr, cx+rr, cy+rr), fill=color, outline=INK, width=round(6 * scale))
         draw.ellipse((cx-rr*.52, cy-rr*.54, cx-rr*.10, cy-rr*.29), fill='#f3a39b')
     sprite.alpha_composite(paint.resize(sprite.size, Image.Resampling.LANCZOS))
     return sprite, ax, ay

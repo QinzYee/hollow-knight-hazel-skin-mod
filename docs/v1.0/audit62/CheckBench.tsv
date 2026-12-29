@@ -1,0 +1,10 @@
+Sit|3|sit0002	Sit|2|sit0002
+Sit Lean|3|sit_lean0002	Sit Lean|2|sit_lean0002
+Wake|14|land0002	Wake|13|land0002
+Get Off|5|land0002	Get Off|4|land0002
+Respawn Wake|14|wake0004	Respawn Wake|13|wake0004
+Sit Fall Asleep|2|wake0000	Sit Fall Asleep|1|wake0000
+Sit Map Open|4|sit_map_look0029	Sit Map Open|3|sit_map_look0029
+Wake To Sit|9|wake0004	Wake To Sit|8|wake0004
+Sit Map Close|5|sit0002	Sit Map Close|4|sit0002
+Map Update|16|sit_map_look0026	Map Update|15|sit_map_look0026

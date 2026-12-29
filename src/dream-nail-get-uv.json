@@ -1,0 +1,20 @@
+[
+  {"sprite": "collect_dream_nail0000", "atlasRect": [132, 517, 193, 647], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-0.4218750298023224, -1.390625, 0.5312498807907104, 0.6406250596046448], "pixelSize": [61, 130]},
+  {"sprite": "collect_dream_nail0001", "atlasRect": [616, 575, 679, 705], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-0.4687499403953552, -1.390625, 0.5156249403953552, 0.6406250596046448], "pixelSize": [63, 130]},
+  {"sprite": "collect_dream_nail0002", "atlasRect": [331, 593, 455, 654], "uvCornerOrder": [3, 1, 2, 0], "worldBounds": [-0.546875, -1.359375, 0.40624985098838806, 0.5781249403953552], "pixelSize": [61, 124]},
+  {"sprite": "collect_dream_nail0003", "atlasRect": [2, 490, 126, 552], "uvCornerOrder": [3, 1, 2, 0], "worldBounds": [-0.5624999403953552, -1.359375, 0.40624985098838806, 0.5781249403953552], "pixelSize": [62, 124]},
+  {"sprite": "collect_dream_nail0004", "atlasRect": [616, 709, 687, 837], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-0.3593750298023224, -1.359375, 0.75, 0.6406250596046448], "pixelSize": [71, 128]},
+  {"sprite": "collect_dream_nail0005", "atlasRect": [2, 556, 128, 647], "uvCornerOrder": [3, 1, 2, 0], "worldBounds": [-0.6249999403953552, -1.359375, 0.7968750596046448, 0.6093749403953552], "pixelSize": [91, 126]},
+  {"sprite": "collect_dream_nail0006", "atlasRect": [683, 578, 810, 672], "uvCornerOrder": [3, 1, 2, 0], "worldBounds": [-0.6249999403953552, -1.390625, 0.8437498211860657, 0.5937499403953552], "pixelSize": [94, 127]},
+  {"sprite": "collect_dream_nail0007", "atlasRect": [233, 576, 327, 702], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-0.6249999403953552, -1.390625, 0.8437498211860657, 0.5781249403953552], "pixelSize": [94, 126]},
+  {"sprite": "collect_dream_nail0008", "atlasRect": [683, 480, 810, 574], "uvCornerOrder": [3, 1, 2, 0], "worldBounds": [-0.6249999403953552, -1.390625, 0.8437498211860657, 0.5937499403953552], "pixelSize": [94, 127]},
+  {"sprite": "collect_dream_nail0009", "atlasRect": [233, 706, 327, 832], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-0.6249999403953552, -1.390625, 0.8437498211860657, 0.5781249403953552], "pixelSize": [94, 126]},
+  {"sprite": "collect_dream_nail0010", "atlasRect": [693, 676, 849, 1022], "uvCornerOrder": [3, 1, 2, 0], "worldBounds": [-2.671875, -1.390625, 2.734375, 1.046875], "pixelSize": [346, 156]},
+  {"sprite": "collect_dream_nail0011", "atlasRect": [2, 836, 351, 1022], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-2.71875, -1.453125, 2.734375, 1.453125], "pixelSize": [349, 186]},
+  {"sprite": "collect_dream_nail0012", "atlasRect": [355, 841, 689, 1022], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-2.65625, -1.390625, 2.5625, 1.4375], "pixelSize": [334, 181]},
+  {"sprite": "collect_dream_nail0013", "atlasRect": [814, 396, 992, 654], "uvCornerOrder": [3, 1, 2, 0], "worldBounds": [-2.359375, -1.390625, 1.671875, 1.390625], "pixelSize": [258, 178]},
+  {"sprite": "collect_dream_nail0014", "atlasRect": [853, 840, 991, 1022], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-1.3125001192092896, -1.390625, 0.8437498211860657, 1.453125], "pixelSize": [138, 182]},
+  {"sprite": "collect_dream_nail0015", "atlasRect": [2, 651, 229, 832], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-2.390625, -1.390625, 1.1562501192092896, 1.4375], "pixelSize": [227, 181]},
+  {"sprite": "collect_dream_nail0016", "atlasRect": [853, 658, 985, 836], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-1.2187501192092896, -1.390625, 0.8437498211860657, 1.390625], "pixelSize": [132, 178]},
+  {"sprite": "collect_dream_nail0017", "atlasRect": [355, 658, 612, 837], "uvCornerOrder": [0, 1, 2, 3], "worldBounds": [-2.390625, -1.390625, 1.625, 1.40625], "pixelSize": [257, 179]}
+]

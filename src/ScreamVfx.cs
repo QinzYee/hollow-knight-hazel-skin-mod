@@ -16,9 +16,106 @@ namespace HazelKnight
         private readonly Dictionary<Renderer, MaterialPropertyBlock> originalBlocks =
             new Dictionary<Renderer, MaterialPropertyBlock>();
         private readonly Texture2D atlas, shriekAtlas;
+        // Ordinary scream uses LinearDodge for the stock white ghosts. A fully
+        // painted cel needs alpha blending, including its dark ink outline.
+        private Material jelly;
+        private Renderer owner, orbs;
+        private bool hiddenOrbs, oldOrbVisibility;
+        private readonly Renderer[] normal = new Renderer[2];
+        private readonly Material[] previous = new Material[2];
+        private readonly int[] layers = new int[2], orders = new int[2];
 
-        internal ScreamVfx(string directory)
+        private static Renderer Child(Transform parent, string path)
         {
+            var child = parent.Find(path);
+            return child == null ? null : child.GetComponent<Renderer>();
+        }
+
+        internal void UpdateNormal(Renderer player)
+        {
+            if (player == null) return;
+            if (owner != player)
+            {
+                UnbindNormal();
+                owner = player;
+                normal[0] = Child(player.transform, "Spells/Scr Heads");
+                normal[1] = Child(player.transform, "Spells/Scr Base");
+                orbs = Child(player.transform, "Spells/Scr Orbs");
+                if (jelly == null)
+                {
+                    var shader = Shader.Find("tk2d/BlendVertexColor") ?? Shader.Find("Sprites/Default");
+                    if (shader == null) shader = player.sharedMaterial.shader;
+                    jelly = new Material(shader) { name = "Hazel mint jelly", mainTexture = atlas };
+                }
+            }
+            bool allow = preserve == null || !preserve(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
+            for (int i = 0; i < normal.Length; ++i)
+            {
+                Renderer r = normal[i];
+                if (r == null) continue;
+                if (!allow || !r.gameObject.activeInHierarchy || !r.enabled)
+                {
+                    RestoreNormal(i);
+                    continue;
+                }
+                if (r.sharedMaterial != jelly)
+                {
+                    if (r.sharedMaterial == null) continue;
+                    if (previous[i] == null)
+                    {
+                        layers[i] = r.sortingLayerID;
+                        orders[i] = r.sortingOrder;
+                    }
+                    previous[i] = r.sharedMaterial;
+                    r.sharedMaterial = jelly;
+                }
+                r.sortingLayerID = player.sortingLayerID;
+                r.sortingOrder = player.sortingOrder - 1 - i;
+            }
+            // New sprite frames already carry their own droplets. Keep the
+            // white orb emitter running but suppress its renderer only.
+            if (orbs != null && allow && !hiddenOrbs)
+            {
+                oldOrbVisibility = orbs.forceRenderingOff;
+                orbs.forceRenderingOff = true;
+                hiddenOrbs = true;
+            }
+            else if (!allow) RestoreOrbs();
+        }
+
+        private void RestoreOrbs()
+        {
+            if (hiddenOrbs && orbs != null) orbs.forceRenderingOff = oldOrbVisibility;
+            hiddenOrbs = false;
+        }
+
+        private void RestoreNormal(int i)
+        {
+            Renderer r = normal[i];
+            if (r != null && previous[i] != null)
+            {
+                if (r.sharedMaterial == jelly) r.sharedMaterial = previous[i];
+                r.sortingLayerID = layers[i];
+                r.sortingOrder = orders[i];
+            }
+            previous[i] = null;
+        }
+
+        internal void UnbindNormal()
+        {
+            RestoreOrbs();
+            for (int i = 0; i < normal.Length; ++i)
+            {
+                RestoreNormal(i);
+                normal[i] = null;
+            }
+            owner = orbs = null;
+        }
+
+        private readonly Func<string, bool> preserve;
+        internal ScreamVfx(string directory, Func<string, bool> preserve = null)
+        {
+            this.preserve = preserve;
             try
             {
                 atlas = Load(directory, "GreenJellyScream.png");
@@ -66,6 +163,11 @@ namespace HazelKnight
             }
             var renderer = __instance.GetComponent<Renderer>();
             if (renderer == null) return;
+            if (active.preserve != null && active.preserve(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name))
+            {
+                active.RestoreTexture(renderer);
+                return;
+            }
             var definition = __instance.CurrentSprite;
             if (__instance.Collection != null &&
                 __instance.Collection.spriteCollectionName == (upgraded ? "Spell Effects Neutral" : "Spell Effects 2") &&
@@ -102,6 +204,8 @@ namespace HazelKnight
 
         public void Dispose()
         {
+            UnbindNormal();
+            if (jelly != null) UnityEngine.Object.Destroy(jelly);
             if (active == this) active = null;
             harmony.UnpatchSelf();
             foreach (var renderer in originalBlocks.Keys) RestoreTexture(renderer);

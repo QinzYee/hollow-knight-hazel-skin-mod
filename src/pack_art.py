@@ -33,22 +33,32 @@ def extract_sprite(sheet, bounds):
     return clean.crop((left, top, right, bottom)), bounds[0] + left, bounds[1] + top
 
 
-def write_atlas(output, poses, width=ATLAS_WIDTH, max_height=2048):
+def write_atlas(output, poses, width=ATLAS_WIDTH, max_height=2048, spacing=5):
     """Pack taller frames first so a wide action pose cannot waste a whole row."""
     rows = {}
-    x = y = spacing = 5
-    row_height = 0
-    for name, pose, anchor_x, anchor_y in sorted(poses, key=lambda item: item[1].height, reverse=True):
+    shelves = []
+    tiles = {}
+    bottom = spacing
+    for name, pose, anchor_x, anchor_y in sorted(poses, key=lambda item: -item[1].height):
         if pose.width + spacing * 2 > width:
             raise ValueError(f'Pose is wider than the texture: {name}')
-        if x + pose.width + spacing > width:
-            x = spacing
-            y += row_height + spacing
-            row_height = 0
-        rows[name] = (x, y, pose.width, pose.height, anchor_x, anchor_y)
-        row_height = max(row_height, pose.height)
-        x += pose.width + spacing
-    height = ((y + row_height + spacing + 3) // 4) * 4
+        if name in rows:
+            raise ValueError(f'Duplicate pose: {name}')
+        # Identical drawings may have different pivots. Pack their pixels once.
+        key = (pose.size, pose.tobytes())
+        if key not in tiles:
+            # Fill gaps on earlier shelves with narrower frames.
+            for shelf in shelves:
+                if shelf[0] + pose.width + spacing <= width:
+                    break
+            else:
+                shelf = [spacing, bottom]
+                shelves.append(shelf)
+                bottom += pose.height + spacing
+            tiles[key] = tuple(shelf)
+            shelf[0] += pose.width + spacing
+        rows[name] = (*tiles[key], pose.width, pose.height, anchor_x, anchor_y)
+    height = (bottom + 3) // 4 * 4
     if height > max_height:
         raise ValueError('Gameplay poses exceed the supported texture size')
     atlas = Image.new('RGBA', (width, height))

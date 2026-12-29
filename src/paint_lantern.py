@@ -19,7 +19,7 @@ LANTERN_STRIDE = (
 )
 
 
-def lantern_in_hand(pose, wrist_x, wrist_y, swing):
+def lantern_in_hand(pose, wrist_x, wrist_y, swing, *, casing_only=False):
     sprite, ax, ay = pose
     pad = 24
     size = sprite.width + 2 * pad, sprite.height
@@ -37,8 +37,9 @@ def lantern_in_hand(pose, wrist_x, wrist_y, swing):
     brass = '#796045'
     # The loop sits inside the mitt. Both casing and window swing from it.
     handle = [(-3, -8), (3, -5), (6, 2), (3, 11), (-8, 11), (-11, 4), (-8, -4), (-3, -8)]
-    draw.line(points(handle), fill=ink, width=13, joint='curve')
-    draw.line(points(handle), fill=brass, width=5, joint='curve')
+    if not casing_only:
+        draw.line(points(handle), fill=ink, width=13, joint='curve')
+        draw.line(points(handle), fill=brass, width=5, joint='curve')
     draw.polygon(points([(-18, 15), (-14, 10), (1, 6), (9, 13), (9, 39), (4, 44),
                          (-16, 43), (-19, 38)]), fill='#48352d', outline=ink, width=8)
     draw.polygon(points([(-15, 17), (-2, 14), (-2, 37), (-15, 38)]), fill='#a87e52', outline=ink, width=5)
@@ -48,6 +49,8 @@ def lantern_in_hand(pose, wrist_x, wrist_y, swing):
     draw.line(points([(-16, 39), (-2, 39), (7, 37)]), fill='#9a7955', width=5)
     draw.line(points([(-15, 14), (-2, 11), (5, 12)]), fill='#ae895c', width=5)
 
+    if casing_only:
+        return layer.crop(layer.getbbox())
     art.alpha_composite(sprite, (pad, 0))
     metal = layer.resize(size, Image.Resampling.LANCZOS)
     art.alpha_composite(metal)

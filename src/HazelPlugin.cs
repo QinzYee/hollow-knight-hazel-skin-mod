@@ -9,7 +9,7 @@ using UnitySceneManager = UnityEngine.SceneManagement.SceneManager;
 
 namespace HazelKnight
 {
-    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "0.5.46")]
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "0.5.58")]
     [BepInProcess("hollow_knight.exe")]
     [DefaultExecutionOrder(10000)]
     public sealed class HazelPlugin : BaseUnityPlugin
@@ -46,6 +46,7 @@ namespace HazelKnight
         private string lastPose;
         private int lastFrame = -1;
         private float idleClock;
+        private float dashExitTime;
         private float screamAirTime;
         private Color lastColor;
 
@@ -179,6 +180,7 @@ namespace HazelKnight
                 !PoseSelection.SupportsCollection(collection.spriteCollectionName, clip.name))
             {
                 idleClock = 0;
+                dashExitTime = 0;
                 screamAirTime = 0;
                 wallOnLeft = null;
                 recovery.Reset();
@@ -187,7 +189,7 @@ namespace HazelKnight
             }
 
             var frame = Mathf.Clamp(animator.CurrentFrame, 0, Math.Max(0, clip.frames.Length - 1));
-            bool breathing = clip.name == "Idle" || clip.name == "Idle Wind" || clip.name == "Lantern Idle";
+            bool breathing = clip.name == "Idle" || clip.name == "Lantern Idle";
             idleClock = breathing && clip.name == lastClip
                 ? (idleClock + Time.deltaTime) % PoseSelection.BreathPeriod : 0;
             var motion = SelectMotion(clip, frame, definition.name, breathing);
@@ -317,6 +319,23 @@ namespace HazelKnight
             bool walk = name == "Walk";
             bool gaitClip = walk || name == "Run" || name == "Sprint";
             bool walking;
+            if (name == "Dash To Idle")
+            {
+                dashExitTime = 0;
+                recovery.Reset();
+                return PoseSelection.DashExit(frame, !hero.cState.onGround, IsMovingOnGround(out walking));
+            }
+            // Some transitions skip Dash To Idle. Only bridge into locomotion,
+            // never hold the dash drawing over combat or a new jump.
+            if (lastClip == "Dash") dashExitTime = .075f;
+            if (dashExitTime > 0 && (gaitClip || name == "Fall"))
+            {
+                int beat = dashExitTime > .04f ? 0 : 1;
+                dashExitTime -= dt;
+                recovery.Reset();
+                return PoseSelection.DashExit(beat, !hero.cState.onGround, gaitClip);
+            }
+            dashExitTime = 0;
             if (gaitClip && (recovery.Continues(walk) ||
                 (PoseSelection.IsGroundStrike(lastClip) && IsMovingOnGround(out walking))))
                 return recovery.Resume(walk, clip.fps, dt);
@@ -325,7 +344,7 @@ namespace HazelKnight
 
             recovery.Reset();
             return breathing ? PoseSelection.Breathe(idleClock, name == "Lantern Idle")
-                : PoseSelection.Select(name, frame, clip.frames.Length, sprite, unnCrawlPhase);
+                : PoseSelection.Select(name, frame, clip.frames.Length, sprite, unnCrawlPhase, !hero.cState.onGround);
         }
 
         private bool IsMovingOnGround(out bool walking)
@@ -435,6 +454,7 @@ namespace HazelKnight
             mesh = null;
             material = null;
             lastClip = null;
+            dashExitTime = 0;
             lastPose = null;
             lastFrame = -1;
             mirroredPose = false;

@@ -1,0 +1,1488 @@
+slot	key	collection	resolved	actor
+0	Idle|0|idle_still_020000	Knight	Idle|0|idle_still_020000	
+0	Idle|1|idle_still_020001	Knight	Idle|1|idle_still_020001	
+0	Idle|2|idle_still_020002	Knight	Idle|2|idle_still_020002	
+0	Idle|3|idle_still_020003	Knight	Idle|3|idle_still_020003	
+0	Idle|4|idle_still_020004	Knight	Idle|4|idle_still_020004	
+0	Idle|5|idle_still_020005	Knight	Idle|5|idle_still_020005	
+0	Idle|6|idle_still_020006	Knight	Idle|6|idle_still_020006	
+0	Idle|7|idle_still_020007	Knight	Idle|7|idle_still_020007	
+0	Idle|8|idle_still_020008	Knight	Idle|8|idle_still_020008	
+1	Dash|0|dash_v020001	Knight	Dash|0|dash_v020001	
+1	Dash|1|dash_v020002	Knight	Dash|1|dash_v020002	
+1	Dash|2|dash_v020003	Knight	Dash|2|dash_v020003	
+1	Dash|3|dash_v020004	Knight	Dash|3|dash_v020004	
+1	Dash|4|dash_v020005	Knight	Dash|4|dash_v020005	
+1	Dash|5|dash_v020006	Knight	Dash|5|dash_v020006	
+1	Dash|6|dash_v020007	Knight	Dash|6|dash_v020007	
+1	Dash|7|dash_v020007	Knight	Dash|7|dash_v020007	
+1	Dash|8|dash_v020007	Knight	Dash|8|dash_v020007	
+1	Dash|9|dash_v020007	Knight	Dash|9|dash_v020007	
+1	Dash|10|dash_v020007	Knight	Dash|10|dash_v020007	
+1	Dash|11|dash_v020007	Knight	Dash|11|dash_v020007	
+2	Airborne|0|jump_01	Knight	Airborne|0|jump_01	
+2	Airborne|1|jump_02	Knight	Airborne|1|jump_02	
+2	Airborne|2|jump_03	Knight	Airborne|2|jump_03	
+2	Airborne|3|jump_04	Knight	Airborne|3|jump_04	
+2	Airborne|4|jump_05	Knight	Airborne|4|jump_05	
+2	Airborne|5|jump_06	Knight	Airborne|5|jump_06	
+2	Airborne|6|fall_01	Knight	Airborne|6|fall_01	
+2	Airborne|7|fall_02	Knight	Airborne|7|fall_02	
+2	Airborne|8|fall_03	Knight	Airborne|8|fall_03	
+2	Airborne|9|fall_04	Knight	Airborne|9|fall_04	
+2	Airborne|10|fall_05	Knight	Airborne|10|fall_05	
+2	Airborne|11|fall_06	Knight	Airborne|11|fall_06	
+3	SlashAlt|0|slash_left_longer0006	Knight	SlashAlt|0|slash_left_longer0006	
+3	SlashAlt|1|slash_left_longer0007	Knight	SlashAlt|1|slash_left_longer0007	
+3	SlashAlt|2|slash_left_longer0008	Knight	SlashAlt|2|slash_left_longer0008	
+3	SlashAlt|3|slash_left_longer0009	Knight	SlashAlt|3|slash_left_longer0009	
+3	SlashAlt|4|slash_left_longer0009	Knight	SlashAlt|4|slash_left_longer0009	
+3	SlashAlt|5|slash_left_longer0010	Knight	SlashAlt|5|slash_left_longer0010	
+3	SlashAlt|6|slash_left_longer0010	Knight	SlashAlt|6|slash_left_longer0010	
+3	SlashAlt|7|slash_left_longer0010	Knight	SlashAlt|7|slash_left_longer0010	
+3	SlashAlt|8|slash_left_longer0010	Knight	SlashAlt|8|slash_left_longer0010	
+3	SlashAlt|9|slash_left_longer0010	Knight	SlashAlt|9|slash_left_longer0010	
+3	SlashAlt|10|slash_left_longer0010	Knight	SlashAlt|10|slash_left_longer0010	
+3	SlashAlt|11|slash_left_longer0010	Knight	SlashAlt|11|slash_left_longer0010	
+3	SlashAlt|12|slash_left_longer0010	Knight	SlashAlt|12|slash_left_longer0010	
+3	SlashAlt|13|slash_left_longer0010	Knight	SlashAlt|13|slash_left_longer0010	
+3	SlashAlt|14|slash_left_longer0010	Knight	SlashAlt|14|slash_left_longer0010	
+4	Run|0|idle_to_run0000	Knight	Run|0|idle_to_run0000	
+4	Run|1|idle_to_run0001	Knight	Run|1|idle_to_run0001	
+4	Run|2|idle_to_run0002	Knight	Run|2|idle_to_run0002	
+4	Run|3|idle_to_run0003	Knight	Run|3|idle_to_run0003	
+4	Run|4|idle_to_run0004	Knight	Run|4|idle_to_run0004	
+4	Run|5|run0000	Knight	Run|5|run0000	
+4	Run|6|run0001	Knight	Run|6|run0001	
+4	Run|7|run0002	Knight	Run|7|run0002	
+4	Run|8|run0003	Knight	Run|8|run0003	
+4	Run|9|run0004	Knight	Run|9|run0004	
+4	Run|10|run0005	Knight	Run|10|run0005	
+4	Run|11|run0006	Knight	Run|11|run0006	
+4	Run|12|run0007	Knight	Run|12|run0007	
+5	Slash|0|slash_left_longer0000	Knight	Slash|0|slash_left_longer0000	
+5	Slash|1|slash_left_longer0002	Knight	Slash|1|slash_left_longer0002	
+5	Slash|2|slash_left_longer0003	Knight	Slash|2|slash_left_longer0003	
+5	Slash|3|slash_left_longer0004	Knight	Slash|3|slash_left_longer0004	
+5	Slash|4|slash_left_longer0004	Knight	Slash|4|slash_left_longer0004	
+5	Slash|5|slash_left_longer0005	Knight	Slash|5|slash_left_longer0005	
+5	Slash|6|slash_left_longer0005	Knight	Slash|6|slash_left_longer0005	
+5	Slash|7|slash_left_longer0005	Knight	Slash|7|slash_left_longer0005	
+5	Slash|8|slash_left_longer0005	Knight	Slash|8|slash_left_longer0005	
+5	Slash|9|slash_left_longer0005	Knight	Slash|9|slash_left_longer0005	
+5	Slash|10|slash_left_longer0005	Knight	Slash|10|slash_left_longer0005	
+5	Slash|11|slash_left_longer0005	Knight	Slash|11|slash_left_longer0005	
+5	Slash|12|slash_left_longer0005	Knight	Slash|12|slash_left_longer0005	
+5	Slash|13|slash_left_longer0005	Knight	Slash|13|slash_left_longer0005	
+5	Slash|14|slash_left_longer0005	Knight	Slash|14|slash_left_longer0005	
+6	SlashEffect|0|slashes_effect0000	Knight		
+6	SlashEffect|1|slashes_effect0003	Knight		
+6	SlashEffect|2|slashes_effect0001	Knight		
+6	SlashEffect|3|slashes_effect0001	Knight		
+6	SlashEffect|4|slashes_effect0002	Knight		
+6	SlashEffect|5|slashes_effect0002	Knight		
+7	SlashEffectAlt|0|slashes_effect0004	Knight		
+7	SlashEffectAlt|1|slashes_effect0007	Knight		
+7	SlashEffectAlt|2|slashes_effect0005	Knight		
+7	SlashEffectAlt|3|slashes_effect0005	Knight		
+7	SlashEffectAlt|4|slashes_effect0006	Knight		
+7	SlashEffectAlt|5|slashes_effect0006	Knight		
+8	UpSlash|0|up_slash0000	Knight	UpSlash|0|up_slash0000	
+8	UpSlash|1|up_slash0001	Knight	UpSlash|1|up_slash0001	
+8	UpSlash|2|up_slash0002	Knight	UpSlash|2|up_slash0002	
+8	UpSlash|3|up_slash0003	Knight	UpSlash|3|up_slash0003	
+8	UpSlash|4|up_slash0003	Knight	UpSlash|4|up_slash0003	
+8	UpSlash|5|up_slash0004	Knight	UpSlash|5|up_slash0004	
+8	UpSlash|6|up_slash0004	Knight	UpSlash|6|up_slash0004	
+8	UpSlash|7|up_slash0004	Knight	UpSlash|7|up_slash0004	
+8	UpSlash|8|up_slash0004	Knight	UpSlash|8|up_slash0004	
+8	UpSlash|9|up_slash0004	Knight	UpSlash|9|up_slash0004	
+8	UpSlash|10|up_slash0004	Knight	UpSlash|10|up_slash0004	
+8	UpSlash|11|up_slash0004	Knight	UpSlash|11|up_slash0004	
+8	UpSlash|12|up_slash0004	Knight	UpSlash|12|up_slash0004	
+8	UpSlash|13|up_slash0004	Knight	UpSlash|13|up_slash0004	
+8	UpSlash|14|up_slash0004	Knight	UpSlash|14|up_slash0004	
+9	DownSlash|0|down_slash_v02000	Knight	DownSlash|0|down_slash_v02000	
+9	DownSlash|1|down_slash_v02001	Knight	DownSlash|1|down_slash_v02001	
+9	DownSlash|2|down_slash_v02002	Knight	DownSlash|2|down_slash_v02002	
+9	DownSlash|3|down_slash_v02003	Knight	DownSlash|3|down_slash_v02003	
+9	DownSlash|4|down_slash_v02003	Knight	DownSlash|4|down_slash_v02003	
+9	DownSlash|5|down_slash_v02004	Knight	DownSlash|5|down_slash_v02004	
+9	DownSlash|6|down_slash_v02004	Knight	DownSlash|6|down_slash_v02004	
+9	DownSlash|7|down_slash_v02004	Knight	DownSlash|7|down_slash_v02004	
+9	DownSlash|8|down_slash_v02004	Knight	DownSlash|8|down_slash_v02004	
+9	DownSlash|9|down_slash_v02004	Knight	DownSlash|9|down_slash_v02004	
+9	DownSlash|10|down_slash_v02004	Knight	DownSlash|10|down_slash_v02004	
+9	DownSlash|11|down_slash_v02004	Knight	DownSlash|11|down_slash_v02004	
+9	DownSlash|12|down_slash_v02004	Knight	DownSlash|12|down_slash_v02004	
+9	DownSlash|13|down_slash_v02004	Knight	DownSlash|13|down_slash_v02004	
+9	DownSlash|14|down_slash_v02004	Knight	DownSlash|14|down_slash_v02004	
+10	Land|0|land0000	Knight	Land|0|land0000	
+10	Land|1|land0001	Knight	Land|1|land0001	
+10	Land|2|land0002	Knight	Land|2|land0002	
+11	HardLand|0|hard_land0000	Knight	HardLand|0|hard_land0000	
+11	HardLand|1|hard_land0000	Knight	HardLand|1|hard_land0000	
+11	HardLand|2|hard_land0001	Knight	HardLand|2|hard_land0001	
+11	HardLand|3|hard_land0001	Knight	HardLand|3|hard_land0001	
+11	HardLand|4|hard_land0002	Knight	HardLand|4|hard_land0002	
+11	HardLand|5|hard_land0002	Knight	HardLand|5|hard_land0002	
+11	HardLand|6|hard_land0002	Knight	HardLand|6|hard_land0002	
+11	HardLand|7|hard_land0003	Knight	HardLand|7|hard_land0003	
+11	HardLand|8|hard_land0003	Knight	HardLand|8|hard_land0003	
+11	HardLand|9|hard_land0004	Knight	HardLand|9|hard_land0004	
+12	LookDown|0|look_down0000	Knight	LookDown|0|look_down0000	
+12	LookDown|1|look_down0001	Knight	LookDown|1|look_down0001	
+12	LookDown|2|look_down0002	Knight	LookDown|2|look_down0002	
+12	LookDown|3|look_down0003	Knight	LookDown|3|look_down0003	
+12	LookDown|4|look_down0004	Knight	LookDown|4|look_down0004	
+12	LookDown|5|look_down0005	Knight	LookDown|5|look_down0005	
+13	LookUp|0|look_up0000	Knight	LookUp|0|look_up0000	
+13	LookUp|1|look_up0001	Knight	LookUp|1|look_up0001	
+13	LookUp|2|look_up0002	Knight	LookUp|2|look_up0002	
+13	LookUp|3|look_up0003	Knight	LookUp|3|look_up0003	
+13	LookUp|4|look_up0004	Knight	LookUp|4|look_up0004	
+13	LookUp|5|look_up0005	Knight	LookUp|5|look_up0005	
+14	UpSlashEffect|0|up_slash_effect0000_0	Knight		
+14	UpSlashEffect|1|up_slash_effect0002	Knight		
+14	UpSlashEffect|2|up_slash_effect0000	Knight		
+14	UpSlashEffect|3|up_slash_effect0000	Knight		
+14	UpSlashEffect|4|up_slash_effect0001	Knight		
+14	UpSlashEffect|5|up_slash_effect0001	Knight		
+15	DownSlashEffect|0|down_slash_effect0000	Knight		
+15	DownSlashEffect|1|down_slash_effect0003	Knight		
+15	DownSlashEffect|2|down_slash_effect0001	Knight		
+15	DownSlashEffect|3|down_slash_effect0001	Knight		
+15	DownSlashEffect|4|down_slash_effect0002	Knight		
+15	DownSlashEffect|5|down_slash_effect0002	Knight		
+16	Death|0|death_anim0001	Knight	Death|0|death_anim0001	Hero Death
+16	Death|1|death_anim0002	Knight	Death|1|death_anim0002	Hero Death
+16	Death|2|death_anim0003	Knight	Death|2|death_anim0003	Hero Death
+16	Death|3|death_anim0004	Knight	Death|3|death_anim0004	Hero Death
+16	Death|4|death_anim0005	Knight	Death|4|death_anim0005	Hero Death
+16	Death|5|death_anim0006	Knight	Death|5|death_anim0006	Hero Death
+16	Death|6|death_anim0007	Knight	Death|6|death_anim0007	Hero Death
+16	Death|7|death_anim0007	Knight	Death|7|death_anim0007	Hero Death
+16	Death|8|death_anim0008	Knight	Death|8|death_anim0008	Hero Death
+16	Death|9|death_anim0008	Knight	Death|9|death_anim0008	Hero Death
+16	Death|10|death_anim0009	Knight	Death|10|death_anim0009	Hero Death
+16	Death|11|death_anim0009	Knight	Death|11|death_anim0009	Hero Death
+16	Death|12|death_anim0010	Knight	Death|12|death_anim0010	Hero Death
+16	Death|13|death_anim0010	Knight	Death|13|death_anim0010	Hero Death
+16	Death|14|death_anim0011	Knight	Death|14|death_anim0011	Hero Death
+16	Death|15|death_anim0011	Knight	Death|15|death_anim0011	Hero Death
+16	Death|16|death_anim0012	Knight	Death|16|death_anim0012	Hero Death
+16	Death|17|death_anim0012	Knight	Death|17|death_anim0012	Hero Death
+17	SD Crys Grow|0|superdash_crystal0000	Knight		
+17	SD Crys Grow|1|superdash_crystal0001	Knight		
+17	SD Crys Grow|2|superdash_crystal0002	Knight		
+18	Death Head Normal|0|head_clean_option	Knight	Death Head Normal|0|head_clean_option	Corpse Head
+19	Death Head Cracked|0|head_cracked_option	Knight	Death Head Cracked|0|head_cracked_option	Corpse Head
+20	Recoil|0|stun0000	Knight	Recoil|0|stun0000	
+20	Recoil|1|stun0000	Knight	Recoil|1|stun0000	
+20	Recoil|2|stun0001	Knight	Recoil|2|stun0001	
+20	Recoil|3|stun0001	Knight	Recoil|3|stun0001	
+20	Recoil|4|stun0002	Knight	Recoil|4|stun0002	
+20	Recoil|5|stun0003	Knight	Recoil|5|stun0003	
+20	Recoil|6|stun0004	Knight	Recoil|6|stun0004	
+20	Recoil|7|stun0004	Knight	Recoil|7|stun0004	
+21	DN Charge|0|nail_slash0004	Knight	DN Charge|0|nail_slash0004	
+21	DN Charge|1|nail_slash0005	Knight	DN Charge|1|nail_slash0005	
+21	DN Charge|2|nail_slash0006	Knight	DN Charge|2|nail_slash0006	
+21	DN Charge|3|nail_slash0007	Knight	DN Charge|3|nail_slash0007	
+21	DN Charge|4|nail_slash0008	Knight	DN Charge|4|nail_slash0008	
+21	DN Charge|5|nail_slash0009	Knight	DN Charge|5|nail_slash0009	
+21	DN Charge|6|nail_slash0010	Knight	DN Charge|6|nail_slash0010	
+22	Lantern Idle|0|lantern_idle0000	Knight	Lantern Idle|0|lantern_idle0000	
+22	Lantern Idle|1|lantern_idle0001	Knight	Lantern Idle|1|lantern_idle0001	
+22	Lantern Idle|2|lantern_idle0002	Knight	Lantern Idle|2|lantern_idle0002	
+22	Lantern Idle|3|lantern_idle0003	Knight	Lantern Idle|3|lantern_idle0003	
+22	Lantern Idle|4|lantern_idle0004	Knight	Lantern Idle|4|lantern_idle0004	
+22	Lantern Idle|5|lantern_idle0005	Knight	Lantern Idle|5|lantern_idle0005	
+22	Lantern Idle|6|lantern_idle0006	Knight	Lantern Idle|6|lantern_idle0006	
+22	Lantern Idle|7|lantern_idle0007	Knight	Lantern Idle|7|lantern_idle0007	
+22	Lantern Idle|8|lantern_idle0008	Knight	Lantern Idle|8|lantern_idle0008	
+22	Lantern Idle|9|lantern_idle0009	Knight	Lantern Idle|9|lantern_idle0009	
+22	Lantern Idle|10|lantern_idle0010	Knight	Lantern Idle|10|lantern_idle0010	
+22	Lantern Idle|11|lantern_idle0011	Knight	Lantern Idle|11|lantern_idle0011	
+23	Acid Death|0|acid_death000	Knight	Acid Death|0|acid_death000	Knight Acid Death
+23	Acid Death|1|acid_death001	Knight	Acid Death|1|acid_death001	Knight Acid Death
+23	Acid Death|2|acid_death002	Knight	Acid Death|2|acid_death002	Knight Acid Death
+23	Acid Death|3|acid_death003	Knight	Acid Death|3|acid_death003	Knight Acid Death
+23	Acid Death|4|acid_death004	Knight	Acid Death|4|acid_death004	Knight Acid Death
+23	Acid Death|5|acid_death005	Knight	Acid Death|5|acid_death005	Knight Acid Death
+24	Spike Death|0|spike_death000	Knight	Spike Death|0|spike_death000	Knight Spike Death
+24	Spike Death|1|spike_death001	Knight	Spike Death|1|spike_death001	Knight Spike Death
+24	Spike Death|2|spike_death002	Knight	Spike Death|2|spike_death002	Knight Spike Death
+24	Spike Death|3|spike_death003	Knight	Spike Death|3|spike_death003	Knight Spike Death
+24	Spike Death|4|spike_death004	Knight	Spike Death|4|spike_death004	Knight Spike Death
+24	Spike Death|5|spike_death005	Knight	Spike Death|5|spike_death005	Knight Spike Death
+24	Spike Death|6|spike_death006	Knight	Spike Death|6|spike_death006	Knight Spike Death
+24	Spike Death|7|spike_death007	Knight	Spike Death|7|spike_death007	Knight Spike Death
+25	Hit Crack Appear|0|slash_left_longer0004	Knight		
+25	Hit Crack Appear|1|superdash_crystal0006	Knight		
+25	Hit Crack Appear|2|slash_left_longer0005	Knight		
+25	Hit Crack Appear|3|slash_left_longer0010	Knight		
+25	Hit Crack Appear|4|slash_left_longer0006	Knight		
+25	Hit Crack Appear|5|superdash_crystal0004	Knight		
+26	DN Cancel|0|dream_nail_cancel0000	Knight	DN Cancel|0|dream_nail_cancel0000	
+26	DN Cancel|1|dream_nail_cancel0001	Knight	DN Cancel|1|dream_nail_cancel0001	
+26	DN Cancel|2|dream_nail_cancel0002	Knight	DN Cancel|2|dream_nail_cancel0002	
+27	Collect Magical 1|0|collect_magical0000	Knight	Collect Magical 1|0|collect_magical0000	
+27	Collect Magical 1|1|collect_magical0001	Knight	Collect Magical 1|1|collect_magical0001	
+27	Collect Magical 1|2|collect_magical0002	Knight	Collect Magical 1|2|collect_magical0002	
+27	Collect Magical 1|3|collect_magical0003	Knight	Collect Magical 1|3|collect_magical0003	
+27	Collect Magical 1|4|collect_magical0004	Knight	Collect Magical 1|4|collect_magical0004	
+27	Collect Magical 1|5|collect_magical0005	Knight	Collect Magical 1|5|collect_magical0005	
+28	Collect Magical 2|0|v020006	Knight	Collect Magical 2|0|v020006	
+28	Collect Magical 2|1|v020007	Knight	Collect Magical 2|1|v020007	
+28	Collect Magical 2|2|v020008	Knight	Collect Magical 2|2|v020008	
+28	Collect Magical 2|3|v020009	Knight	Collect Magical 2|3|v020009	
+28	Collect Magical 2|4|v020010	Knight	Collect Magical 2|4|v020010	
+28	Collect Magical 2|5|v020011	Knight	Collect Magical 2|5|v020011	
+28	Collect Magical 2|6|v020012	Knight	Collect Magical 2|6|v020012	
+28	Collect Magical 2|7|v020013	Knight	Collect Magical 2|7|v020013	
+28	Collect Magical 2|8|v020014	Knight	Collect Magical 2|8|v020014	
+28	Collect Magical 2|9|v020015	Knight	Collect Magical 2|9|v020015	
+28	Collect Magical 2|10|v020016	Knight	Collect Magical 2|10|v020016	
+29	Collect Magical 3|0|v020018	Knight	Collect Magical 3|0|v020018	
+29	Collect Magical 3|1|v020019	Knight	Collect Magical 3|1|v020019	
+29	Collect Magical 3|2|v020020	Knight	Collect Magical 3|2|v020020	
+29	Collect Magical 3|3|v020021	Knight	Collect Magical 3|3|v020021	
+29	Collect Magical 3|4|v020022	Knight	Collect Magical 3|4|v020022	
+29	Collect Magical 3|5|v020023	Knight	Collect Magical 3|5|v020023	
+29	Collect Magical 3|6|v020024	Knight	Collect Magical 3|6|v020024	
+29	Collect Magical 3|7|v020025	Knight	Collect Magical 3|7|v020025	
+29	Collect Magical 3|8|v020026	Knight	Collect Magical 3|8|v020026	
+30	Collect Normal 1|0|collect_normal0000	Knight	Collect Normal 1|0|collect_normal0000	
+30	Collect Normal 1|1|collect_normal0001	Knight	Collect Normal 1|1|collect_normal0001	
+30	Collect Normal 1|2|collect_normal0002	Knight	Collect Normal 1|2|collect_normal0002	
+30	Collect Normal 1|3|collect_normal0003	Knight	Collect Normal 1|3|collect_normal0003	
+30	Collect Normal 1|4|collect_normal0004	Knight	Collect Normal 1|4|collect_normal0004	
+30	Collect Normal 1|5|collect_normal0005	Knight	Collect Normal 1|5|collect_normal0005	
+30	Collect Normal 1|6|collect_normal0006	Knight	Collect Normal 1|6|collect_normal0006	
+30	Collect Normal 1|7|collect_normal0007	Knight	Collect Normal 1|7|collect_normal0007	
+31	Collect Normal 2|0|collect_normal0011	Knight	Collect Normal 2|0|collect_normal0011	
+31	Collect Normal 2|1|collect_normal0012	Knight	Collect Normal 2|1|collect_normal0012	
+31	Collect Normal 2|2|collect_normal0013	Knight	Collect Normal 2|2|collect_normal0013	
+31	Collect Normal 2|3|collect_normal0007	Knight	Collect Normal 2|3|collect_normal0007	
+32	Collect Normal 3|0|collect_normal0021	Knight	Collect Normal 3|0|collect_normal0021	
+32	Collect Normal 3|1|collect_normal0022	Knight	Collect Normal 3|1|collect_normal0022	
+32	Collect Normal 3|2|collect_normal0023	Knight	Collect Normal 3|2|collect_normal0023	
+32	Collect Normal 3|3|collect_normal0024	Knight	Collect Normal 3|3|collect_normal0024	
+32	Collect Normal 3|4|collect_normal0025	Knight	Collect Normal 3|4|collect_normal0025	
+33	NA Charge|0|first_charge_effect0000	Knight		
+33	NA Charge|1|first_charge_effect0001	Knight		
+33	NA Charge|2|first_charge_effect0002	Knight		
+33	NA Charge|3|first_charge_effect0003	Knight		
+33	NA Charge|4|first_charge_effect0004	Knight		
+33	NA Charge|5|first_charge_effect0005	Knight		
+33	NA Charge|6|first_charge_effect0006	Knight		
+33	NA Charge|7|first_charge_effect0007	Knight		
+33	NA Charge|8|first_charge_effect0008	Knight		
+35	Idle Wind|0|hungry knight_side0000	Knight	Idle Wind|0|hungry knight_side0000	
+35	Idle Wind|1|hungry knight_side0001	Knight	Idle Wind|1|hungry knight_side0001	
+35	Idle Wind|2|hungry knight_side0002	Knight	Idle Wind|2|hungry knight_side0002	
+35	Idle Wind|3|hungry knight_side0003	Knight	Idle Wind|3|hungry knight_side0003	
+35	Idle Wind|4|hungry knight_side0004	Knight	Idle Wind|4|hungry knight_side0004	
+36	Enter|0|into_door0000	Knight	Enter|0|into_door0000	
+36	Enter|1|into_door0001	Knight	Enter|1|into_door0001	
+36	Enter|2|into_door0002	Knight	Enter|2|into_door0002	
+36	Enter|3|into_door0003	Knight	Enter|3|into_door0003	
+36	Enter|4|into_door0004	Knight	Enter|4|into_door0004	
+36	Enter|5|into_door0005	Knight	Enter|5|into_door0005	
+36	Enter|6|into_door0006	Knight	Enter|6|into_door0006	
+36	Enter|7|into_door0007	Knight	Enter|7|into_door0007	
+36	Enter|8|into_door0008	Knight	Enter|8|into_door0008	
+36	Enter|9|into_door0009	Knight	Enter|9|into_door0009	
+37	Roar Lock|0|roar_lock0003	Knight	Roar Lock|0|roar_lock0003	
+37	Roar Lock|1|roar_lock0004	Knight	Roar Lock|1|roar_lock0004	
+37	Roar Lock|2|roar_lock0005	Knight	Roar Lock|2|roar_lock0005	
+37	Roar Lock|3|roar_lock0006	Knight	Roar Lock|3|roar_lock0006	
+37	Roar Lock|4|roar_lock0007	Knight	Roar Lock|4|roar_lock0007	
+37	Roar Lock|5|roar_lock0008	Knight	Roar Lock|5|roar_lock0008	
+38	Sit|0|sit0000	Knight	Sit|0|sit0000	
+38	Sit|1|sit0001	Knight	Sit|1|sit0001	
+38	Sit|2|sit0002	Knight	Sit|2|sit0002	
+39	Sit Lean|0|sit_lean0000	Knight	Sit Lean|0|sit_lean0000	
+39	Sit Lean|1|sit_lean0001	Knight	Sit Lean|1|sit_lean0001	
+39	Sit Lean|2|sit_lean0002	Knight	Sit Lean|2|sit_lean0002	
+41	Wake|0|wake0001	Knight	Wake|0|wake0001	
+41	Wake|1|wake0002	Knight	Wake|1|wake0002	
+41	Wake|2|wake0003	Knight	Wake|2|wake0003	
+41	Wake|3|wake0004	Knight	Wake|3|wake0004	
+41	Wake|4|wake0004	Knight	Wake|4|wake0004	
+41	Wake|5|wake0004	Knight	Wake|5|wake0004	
+41	Wake|6|wake0004	Knight	Wake|6|wake0004	
+41	Wake|7|wake0004	Knight	Wake|7|wake0004	
+41	Wake|8|wake0004	Knight	Wake|8|wake0004	
+41	Wake|9|sit0003	Knight	Wake|9|sit0003	
+41	Wake|10|sit0004	Knight	Wake|10|sit0004	
+41	Wake|11|land0000	Knight	Wake|11|land0000	
+41	Wake|12|land0001	Knight	Wake|12|land0001	
+41	Wake|13|land0002	Knight	Wake|13|land0002	
+42	Get Off|0|sit0003	Knight	Get Off|0|sit0003	
+42	Get Off|1|sit0004	Knight	Get Off|1|sit0004	
+42	Get Off|2|land0000	Knight	Get Off|2|land0000	
+42	Get Off|3|land0001	Knight	Get Off|3|land0001	
+42	Get Off|4|land0002	Knight	Get Off|4|land0002	
+43	Sitting Asleep|0|wake0000	Knight	Sitting Asleep|0|wake0000	
+44	Prostrate|0|wake_up_ground0000	Knight	Prostrate|0|wake_up_ground0000	
+45	Prostrate Rise|0|wake_up_ground0003	Knight	Prostrate Rise|0|wake_up_ground0003	
+45	Prostrate Rise|1|wake_up_ground0004	Knight	Prostrate Rise|1|wake_up_ground0004	
+45	Prostrate Rise|2|wake_up_ground0005	Knight	Prostrate Rise|2|wake_up_ground0005	
+45	Prostrate Rise|3|wake_up_ground0006	Knight	Prostrate Rise|3|wake_up_ground0006	
+45	Prostrate Rise|4|wake_up_ground0007	Knight	Prostrate Rise|4|wake_up_ground0007	
+45	Prostrate Rise|5|wake_up_ground0008	Knight	Prostrate Rise|5|wake_up_ground0008	
+45	Prostrate Rise|6|wake_up_ground0009	Knight	Prostrate Rise|6|wake_up_ground0009	
+45	Prostrate Rise|7|wake_up_ground0010	Knight	Prostrate Rise|7|wake_up_ground0010	
+45	Prostrate Rise|8|wake_up_ground0011	Knight	Prostrate Rise|8|wake_up_ground0011	
+45	Prostrate Rise|9|wake_up_ground0011	Knight	Prostrate Rise|9|wake_up_ground0011	
+45	Prostrate Rise|10|wake_up_ground0011	Knight	Prostrate Rise|10|wake_up_ground0011	
+45	Prostrate Rise|11|wake_up_ground0011	Knight	Prostrate Rise|11|wake_up_ground0011	
+45	Prostrate Rise|12|wake_up_ground0012	Knight	Prostrate Rise|12|wake_up_ground0012	
+45	Prostrate Rise|13|wake_up_ground0013	Knight	Prostrate Rise|13|wake_up_ground0013	
+45	Prostrate Rise|14|wake_up_ground0014	Knight	Prostrate Rise|14|wake_up_ground0014	
+45	Prostrate Rise|15|wake_up_ground0015	Knight	Prostrate Rise|15|wake_up_ground0015	
+45	Prostrate Rise|16|wake_up_ground0016	Knight	Prostrate Rise|16|wake_up_ground0016	
+45	Prostrate Rise|17|wake_up_ground0017	Knight	Prostrate Rise|17|wake_up_ground0017	
+45	Prostrate Rise|18|wake_up_ground0018	Knight	Prostrate Rise|18|wake_up_ground0018	
+45	Prostrate Rise|19|wake_up_ground0019	Knight	Prostrate Rise|19|wake_up_ground0019	
+45	Prostrate Rise|20|wake_up_ground0020	Knight	Prostrate Rise|20|wake_up_ground0020	
+46	Stun|0|stun0000	Knight	Stun|0|stun0000	
+47	Turn|0|turn001	Knight	Turn|0|turn001	
+47	Turn|1|turn000	Knight	Turn|1|turn000	
+48	Run To Idle|0|run_to_idle000	Knight	Run To Idle|0|run_to_idle000	
+48	Run To Idle|1|run_to_idle001	Knight	Run To Idle|1|run_to_idle001	
+48	Run To Idle|2|run_to_idle002	Knight	Run To Idle|2|run_to_idle002	
+48	Run To Idle|3|run_to_idle003	Knight	Run To Idle|3|run_to_idle003	
+48	Run To Idle|4|run_to_idle004	Knight	Run To Idle|4|run_to_idle004	
+48	Run To Idle|5|run_to_idle005	Knight	Run To Idle|5|run_to_idle005	
+49	Focus|0|focus_v020000	Knight	Focus|0|focus_v020000	
+49	Focus|1|focus_v020001	Knight	Focus|1|focus_v020001	
+49	Focus|2|focus_v020002	Knight	Focus|2|focus_v020002	
+49	Focus|3|focus_v020003	Knight	Focus|3|focus_v020003	
+49	Focus|4|focus_v020004	Knight	Focus|4|focus_v020004	
+49	Focus|5|focus_v020005	Knight	Focus|5|focus_v020005	
+49	Focus|6|focus_v020006	Knight	Focus|6|focus_v020006	
+50	Focus Get|0|focus_v020007	Knight	Focus Get|0|focus_v020007	
+50	Focus Get|1|focus_v020007	Knight	Focus Get|1|focus_v020007	
+50	Focus Get|2|focus_v020008	Knight	Focus Get|2|focus_v020008	
+50	Focus Get|3|focus_v020009	Knight	Focus Get|3|focus_v020009	
+50	Focus Get|4|focus_v020010	Knight	Focus Get|4|focus_v020010	
+50	Focus Get|5|focus_v020011	Knight	Focus Get|5|focus_v020011	
+50	Focus Get|6|focus_v020002	Knight	Focus Get|6|focus_v020002	
+50	Focus Get|7|focus_v020003	Knight	Focus Get|7|focus_v020003	
+50	Focus Get|8|focus_v020004	Knight	Focus Get|8|focus_v020004	
+50	Focus Get|9|focus_v020005	Knight	Focus Get|9|focus_v020005	
+50	Focus Get|10|focus_v020006	Knight	Focus Get|10|focus_v020006	
+51	Focus End|0|focus_v020002	Knight	Focus End|0|focus_v020002	
+51	Focus End|1|focus_v020001	Knight	Focus End|1|focus_v020001	
+51	Focus End|2|focus_v020000	Knight	Focus End|2|focus_v020000	
+52	Wake Up Ground|0|wake_up_ground0000	Knight	Wake Up Ground|0|wake_up_ground0000	
+52	Wake Up Ground|1|wake_up_ground0000	Knight	Wake Up Ground|1|wake_up_ground0000	
+52	Wake Up Ground|2|wake_up_ground0000	Knight	Wake Up Ground|2|wake_up_ground0000	
+52	Wake Up Ground|3|wake_up_ground0000	Knight	Wake Up Ground|3|wake_up_ground0000	
+52	Wake Up Ground|4|wake_up_ground0000	Knight	Wake Up Ground|4|wake_up_ground0000	
+52	Wake Up Ground|5|wake_up_ground0000	Knight	Wake Up Ground|5|wake_up_ground0000	
+52	Wake Up Ground|6|wake_up_ground0000	Knight	Wake Up Ground|6|wake_up_ground0000	
+52	Wake Up Ground|7|wake_up_ground0000	Knight	Wake Up Ground|7|wake_up_ground0000	
+52	Wake Up Ground|8|wake_up_ground0000	Knight	Wake Up Ground|8|wake_up_ground0000	
+52	Wake Up Ground|9|wake_up_ground0000	Knight	Wake Up Ground|9|wake_up_ground0000	
+52	Wake Up Ground|10|wake_up_ground0000	Knight	Wake Up Ground|10|wake_up_ground0000	
+52	Wake Up Ground|11|wake_up_ground0000	Knight	Wake Up Ground|11|wake_up_ground0000	
+52	Wake Up Ground|12|wake_up_ground0000	Knight	Wake Up Ground|12|wake_up_ground0000	
+52	Wake Up Ground|13|wake_up_ground0000	Knight	Wake Up Ground|13|wake_up_ground0000	
+52	Wake Up Ground|14|wake_up_ground0000	Knight	Wake Up Ground|14|wake_up_ground0000	
+52	Wake Up Ground|15|wake_up_ground0000	Knight	Wake Up Ground|15|wake_up_ground0000	
+52	Wake Up Ground|16|wake_up_ground0000	Knight	Wake Up Ground|16|wake_up_ground0000	
+52	Wake Up Ground|17|wake_up_ground0000	Knight	Wake Up Ground|17|wake_up_ground0000	
+52	Wake Up Ground|18|wake_up_ground0000	Knight	Wake Up Ground|18|wake_up_ground0000	
+52	Wake Up Ground|19|wake_up_ground0000	Knight	Wake Up Ground|19|wake_up_ground0000	
+52	Wake Up Ground|20|wake_up_ground0000	Knight	Wake Up Ground|20|wake_up_ground0000	
+52	Wake Up Ground|21|wake_up_ground0000	Knight	Wake Up Ground|21|wake_up_ground0000	
+52	Wake Up Ground|22|wake_up_ground0000	Knight	Wake Up Ground|22|wake_up_ground0000	
+52	Wake Up Ground|23|wake_up_ground0000	Knight	Wake Up Ground|23|wake_up_ground0000	
+52	Wake Up Ground|24|wake_up_ground0000	Knight	Wake Up Ground|24|wake_up_ground0000	
+52	Wake Up Ground|25|wake_up_ground0001	Knight	Wake Up Ground|25|wake_up_ground0001	
+52	Wake Up Ground|26|wake_up_ground0002	Knight	Wake Up Ground|26|wake_up_ground0002	
+52	Wake Up Ground|27|wake_up_ground0003	Knight	Wake Up Ground|27|wake_up_ground0003	
+52	Wake Up Ground|28|wake_up_ground0004	Knight	Wake Up Ground|28|wake_up_ground0004	
+52	Wake Up Ground|29|wake_up_ground0005	Knight	Wake Up Ground|29|wake_up_ground0005	
+52	Wake Up Ground|30|wake_up_ground0006	Knight	Wake Up Ground|30|wake_up_ground0006	
+52	Wake Up Ground|31|wake_up_ground0007	Knight	Wake Up Ground|31|wake_up_ground0007	
+52	Wake Up Ground|32|wake_up_ground0008	Knight	Wake Up Ground|32|wake_up_ground0008	
+52	Wake Up Ground|33|wake_up_ground0009	Knight	Wake Up Ground|33|wake_up_ground0009	
+52	Wake Up Ground|34|wake_up_ground0009	Knight	Wake Up Ground|34|wake_up_ground0009	
+52	Wake Up Ground|35|wake_up_ground0009	Knight	Wake Up Ground|35|wake_up_ground0009	
+52	Wake Up Ground|36|wake_up_ground0009	Knight	Wake Up Ground|36|wake_up_ground0009	
+52	Wake Up Ground|37|wake_up_ground0009	Knight	Wake Up Ground|37|wake_up_ground0009	
+52	Wake Up Ground|38|wake_up_ground0013	Knight	Wake Up Ground|38|wake_up_ground0013	
+52	Wake Up Ground|39|wake_up_ground0014	Knight	Wake Up Ground|39|wake_up_ground0014	
+52	Wake Up Ground|40|wake_up_ground0015	Knight	Wake Up Ground|40|wake_up_ground0015	
+52	Wake Up Ground|41|wake_up_ground0016	Knight	Wake Up Ground|41|wake_up_ground0016	
+52	Wake Up Ground|42|wake_up_ground0017	Knight	Wake Up Ground|42|wake_up_ground0017	
+52	Wake Up Ground|43|wake_up_ground0018	Knight	Wake Up Ground|43|wake_up_ground0018	
+52	Wake Up Ground|44|wake_up_ground0019	Knight	Wake Up Ground|44|wake_up_ground0019	
+52	Wake Up Ground|45|idle_still_020000	Knight	Wake Up Ground|45|idle_still_020000	
+53	Focus Get Once|0|focus_v020007	Knight	Focus Get Once|0|focus_v020007	
+53	Focus Get Once|1|focus_v020008	Knight	Focus Get Once|1|focus_v020008	
+53	Focus Get Once|2|focus_v020009	Knight	Focus Get Once|2|focus_v020009	
+53	Focus Get Once|3|focus_v020010	Knight	Focus Get Once|3|focus_v020010	
+53	Focus Get Once|4|focus_v020011	Knight	Focus Get Once|4|focus_v020011	
+54	Hazard Respawn|0|wake_up_ground0009	Knight	Hazard Respawn|0|wake_up_ground0009	
+54	Hazard Respawn|1|wake_up_ground0009	Knight	Hazard Respawn|1|wake_up_ground0009	
+54	Hazard Respawn|2|wake_up_ground0009	Knight	Hazard Respawn|2|wake_up_ground0009	
+54	Hazard Respawn|3|wake_up_ground0009	Knight	Hazard Respawn|3|wake_up_ground0009	
+54	Hazard Respawn|4|wake_up_ground0009	Knight	Hazard Respawn|4|wake_up_ground0009	
+54	Hazard Respawn|5|wake_up_ground0009	Knight	Hazard Respawn|5|wake_up_ground0009	
+54	Hazard Respawn|6|wake_up_ground0009	Knight	Hazard Respawn|6|wake_up_ground0009	
+54	Hazard Respawn|7|wake_up_ground0009	Knight	Hazard Respawn|7|wake_up_ground0009	
+54	Hazard Respawn|8|wake_up_ground0009	Knight	Hazard Respawn|8|wake_up_ground0009	
+54	Hazard Respawn|9|wake_up_ground0009	Knight	Hazard Respawn|9|wake_up_ground0009	
+54	Hazard Respawn|10|wake_up_ground0009	Knight	Hazard Respawn|10|wake_up_ground0009	
+54	Hazard Respawn|11|wake_up_ground0009	Knight	Hazard Respawn|11|wake_up_ground0009	
+54	Hazard Respawn|12|wake_up_ground0013	Knight	Hazard Respawn|12|wake_up_ground0013	
+54	Hazard Respawn|13|wake_up_ground0014	Knight	Hazard Respawn|13|wake_up_ground0014	
+54	Hazard Respawn|14|wake_up_ground0015	Knight	Hazard Respawn|14|wake_up_ground0015	
+54	Hazard Respawn|15|wake_up_ground0016	Knight	Hazard Respawn|15|wake_up_ground0016	
+54	Hazard Respawn|16|wake_up_ground0017	Knight	Hazard Respawn|16|wake_up_ground0017	
+54	Hazard Respawn|17|wake_up_ground0018	Knight	Hazard Respawn|17|wake_up_ground0018	
+54	Hazard Respawn|18|wake_up_ground0019	Knight	Hazard Respawn|18|wake_up_ground0019	
+54	Hazard Respawn|19|idle_still_020000	Knight	Hazard Respawn|19|idle_still_020000	
+55	Walk|0|walk0001	Knight	Walk|0|walk0001	
+55	Walk|1|walk0002	Knight	Walk|1|walk0002	
+55	Walk|2|walk0003	Knight	Walk|2|walk0003	
+55	Walk|3|walk0004	Knight	Walk|3|walk0004	
+55	Walk|4|walk0005	Knight	Walk|4|walk0005	
+55	Walk|5|walk0006	Knight	Walk|5|walk0006	
+55	Walk|6|walk0007	Knight	Walk|6|walk0007	
+56	Respawn Wake|0|wake0000	Knight	Respawn Wake|0|wake0000	
+56	Respawn Wake|1|wake0000	Knight	Respawn Wake|1|wake0000	
+56	Respawn Wake|2|wake0000	Knight	Respawn Wake|2|wake0000	
+56	Respawn Wake|3|wake0000	Knight	Respawn Wake|3|wake0000	
+56	Respawn Wake|4|wake0000	Knight	Respawn Wake|4|wake0000	
+56	Respawn Wake|5|wake0000	Knight	Respawn Wake|5|wake0000	
+56	Respawn Wake|6|wake0000	Knight	Respawn Wake|6|wake0000	
+56	Respawn Wake|7|wake0000	Knight	Respawn Wake|7|wake0000	
+56	Respawn Wake|8|wake0000	Knight	Respawn Wake|8|wake0000	
+56	Respawn Wake|9|wake0000	Knight	Respawn Wake|9|wake0000	
+56	Respawn Wake|10|wake0001	Knight	Respawn Wake|10|wake0001	
+56	Respawn Wake|11|wake0002	Knight	Respawn Wake|11|wake0002	
+56	Respawn Wake|12|wake0003	Knight	Respawn Wake|12|wake0003	
+56	Respawn Wake|13|wake0004	Knight	Respawn Wake|13|wake0004	
+57	Sit Fall Asleep|0|wake0001	Knight	Sit Fall Asleep|0|wake0001	
+57	Sit Fall Asleep|1|wake0000	Knight	Sit Fall Asleep|1|wake0000	
+58	Map Idle|0|idle_map0003	Knight	Map Idle|0|idle_map0003	
+58	Map Idle|1|idle_map0004	Knight	Map Idle|1|idle_map0004	
+58	Map Idle|2|idle_map0005	Knight	Map Idle|2|idle_map0005	
+58	Map Idle|3|idle_map0006	Knight	Map Idle|3|idle_map0006	
+58	Map Idle|4|idle_map0007	Knight	Map Idle|4|idle_map0007	
+58	Map Idle|5|idle_map0008	Knight	Map Idle|5|idle_map0008	
+58	Map Idle|6|idle_map0002	Knight	Map Idle|6|idle_map0002	
+59	Map Away|0|idle_map0001	Knight	Map Away|0|idle_map0001	
+59	Map Away|1|idle_map0000	Knight	Map Away|1|idle_map0000	
+60	Fall|0|fall_01	Knight	Fall|0|fall_01	
+60	Fall|1|fall_02	Knight	Fall|1|fall_02	
+60	Fall|2|fall_03	Knight	Fall|2|fall_03	
+60	Fall|3|fall_04	Knight	Fall|3|fall_04	
+60	Fall|4|fall_05	Knight	Fall|4|fall_05	
+60	Fall|5|fall_06	Knight	Fall|5|fall_06	
+61	TurnToIdle|0|turn001	Knight	TurnToIdle|0|turn001	
+61	TurnToIdle|1|turn000	Knight	TurnToIdle|1|turn000	
+61	TurnToIdle|2|idle_still_020000	Knight	TurnToIdle|2|idle_still_020000	
+61	TurnToIdle|3|idle_still_020001	Knight	TurnToIdle|3|idle_still_020001	
+61	TurnToIdle|4|idle_still_020002	Knight	TurnToIdle|4|idle_still_020002	
+61	TurnToIdle|5|idle_still_020003	Knight	TurnToIdle|5|idle_still_020003	
+61	TurnToIdle|6|idle_still_020004	Knight	TurnToIdle|6|idle_still_020004	
+61	TurnToIdle|7|idle_still_020005	Knight	TurnToIdle|7|idle_still_020005	
+61	TurnToIdle|8|idle_still_020006	Knight	TurnToIdle|8|idle_still_020006	
+61	TurnToIdle|9|idle_still_020007	Knight	TurnToIdle|9|idle_still_020007	
+61	TurnToIdle|10|idle_still_020008	Knight	TurnToIdle|10|idle_still_020008	
+62	Collect Magical Fall|0|v020027	Knight	Collect Magical Fall|0|v020027	
+62	Collect Magical Fall|1|v020028	Knight	Collect Magical Fall|1|v020028	
+62	Collect Magical Fall|2|v020029	Knight	Collect Magical Fall|2|v020029	
+62	Collect Magical Fall|3|v020030	Knight	Collect Magical Fall|3|v020030	
+62	Collect Magical Fall|4|v020031	Knight	Collect Magical Fall|4|v020031	
+63	Collect Magical Land|0|v020032	Knight	Collect Magical Land|0|v020032	
+63	Collect Magical Land|1|v020033	Knight	Collect Magical Land|1|v020033	
+64	LookUpEnd|0|look_up0001	Knight	LookUpEnd|0|look_up0001	
+64	LookUpEnd|1|look_up0000	Knight	LookUpEnd|1|look_up0000	
+64	LookUpEnd|2|idle_still_020000	Knight	LookUpEnd|2|idle_still_020000	
+65	Idle Hurt|0|collect_normal0001	Knight	Idle Hurt|0|collect_normal0001	
+65	Idle Hurt|1|collect_normal0002	Knight	Idle Hurt|1|collect_normal0002	
+65	Idle Hurt|2|idle_low_health000	Knight	Idle Hurt|2|idle_low_health000	
+65	Idle Hurt|3|idle_low_health001	Knight	Idle Hurt|3|idle_low_health001	
+65	Idle Hurt|4|idle_low_health002	Knight	Idle Hurt|4|idle_low_health002	
+65	Idle Hurt|5|idle_low_health003	Knight	Idle Hurt|5|idle_low_health003	
+65	Idle Hurt|6|idle_low_health004	Knight	Idle Hurt|6|idle_low_health004	
+65	Idle Hurt|7|idle_low_health005	Knight	Idle Hurt|7|idle_low_health005	
+65	Idle Hurt|8|idle_low_health006	Knight	Idle Hurt|8|idle_low_health006	
+65	Idle Hurt|9|idle_low_health007	Knight	Idle Hurt|9|idle_low_health007	
+65	Idle Hurt|10|idle_low_health008	Knight	Idle Hurt|10|idle_low_health008	
+65	Idle Hurt|11|idle_low_health009	Knight	Idle Hurt|11|idle_low_health009	
+66	LookDownEnd|0|look_down0001	Knight	LookDownEnd|0|look_down0001	
+66	LookDownEnd|1|look_down0000	Knight	LookDownEnd|1|look_down0000	
+67	Collect Heart Piece|0|v020006	Knight	Collect Heart Piece|0|v020006	
+67	Collect Heart Piece|1|v020007	Knight	Collect Heart Piece|1|v020007	
+67	Collect Heart Piece|2|v020008	Knight	Collect Heart Piece|2|v020008	
+67	Collect Heart Piece|3|v020009	Knight	Collect Heart Piece|3|v020009	
+67	Collect Heart Piece|4|v020010	Knight	Collect Heart Piece|4|v020010	
+67	Collect Heart Piece|5|v020011	Knight	Collect Heart Piece|5|v020011	
+67	Collect Heart Piece|6|v020012	Knight	Collect Heart Piece|6|v020012	
+67	Collect Heart Piece|7|v020013	Knight	Collect Heart Piece|7|v020013	
+67	Collect Heart Piece|8|v020014	Knight	Collect Heart Piece|8|v020014	
+68	Collect Heart Piece End|0|collect_magical0017	Knight	Collect Heart Piece End|0|collect_magical0017	
+68	Collect Heart Piece End|1|collect_magical0007	Knight	Collect Heart Piece End|1|collect_magical0007	
+68	Collect Heart Piece End|2|collect_magical0006	Knight	Collect Heart Piece End|2|collect_magical0006	
+69	Fireball1 Cast|0|cast_v030005	Knight	Fireball1 Cast|0|cast_v030005	
+69	Fireball1 Cast|1|cast_v030006	Knight	Fireball1 Cast|1|cast_v030006	
+69	Fireball1 Cast|2|cast_v030007	Knight	Fireball1 Cast|2|cast_v030007	
+69	Fireball1 Cast|3|cast_v030008	Knight	Fireball1 Cast|3|cast_v030008	
+69	Fireball1 Cast|4|cast_v030009	Knight	Fireball1 Cast|4|cast_v030009	
+69	Fireball1 Cast|5|cast_v030013	Knight	Fireball1 Cast|5|cast_v030013	
+70	Fireball Antic|0|cast_v030001	Knight	Fireball Antic|0|cast_v030001	
+70	Fireball Antic|1|cast_v030003	Knight	Fireball Antic|1|cast_v030003	
+70	Fireball Antic|2|cast_v030004	Knight	Fireball Antic|2|cast_v030004	
+72	SD Crys Idle|0|superdash_crystal0002	Knight		
+73	Scream 2 Get|0|scream_cast_lvl_020001	Knight		
+73	Scream 2 Get|1|scream_cast_lvl_020002	Knight		
+73	Scream 2 Get|2|scream_cast_lvl_020003	Knight		
+73	Scream 2 Get|3|scream_cast_lvl_020004	Knight		
+73	Scream 2 Get|4|scream_cast_lvl_020005	Knight		
+73	Scream 2 Get|5|scream_cast_lvl_020006	Knight		
+73	Scream 2 Get|6|scream_cast_lvl_020007	Knight		
+73	Scream 2 Get|7|scream_cast_lvl_020005	Knight		
+73	Scream 2 Get|8|scream_cast_lvl_020006	Knight		
+73	Scream 2 Get|9|scream_cast_lvl_020007	Knight		
+73	Scream 2 Get|10|scream_cast_lvl_020008	Knight	Scream 2 Get|10|scream_cast_lvl_020008	
+75	Sit Map Open|0|sit_map_look0026	Knight	Sit Map Open|0|sit_map_look0026	
+75	Sit Map Open|1|sit_map_look0027	Knight	Sit Map Open|1|sit_map_look0027	
+75	Sit Map Open|2|sit_map_look0028	Knight	Sit Map Open|2|sit_map_look0028	
+75	Sit Map Open|3|sit_map_look0029	Knight	Sit Map Open|3|sit_map_look0029	
+76	Wake To Sit|0|wake0001	Knight	Wake To Sit|0|wake0001	
+76	Wake To Sit|1|wake0002	Knight	Wake To Sit|1|wake0002	
+76	Wake To Sit|2|wake0003	Knight	Wake To Sit|2|wake0003	
+76	Wake To Sit|3|wake0004	Knight	Wake To Sit|3|wake0004	
+76	Wake To Sit|4|wake0004	Knight	Wake To Sit|4|wake0004	
+76	Wake To Sit|5|wake0004	Knight	Wake To Sit|5|wake0004	
+76	Wake To Sit|6|wake0004	Knight	Wake To Sit|6|wake0004	
+76	Wake To Sit|7|wake0004	Knight	Wake To Sit|7|wake0004	
+76	Wake To Sit|8|wake0004	Knight	Wake To Sit|8|wake0004	
+77	Sit Map Close|0|sit_map_look0029	Knight	Sit Map Close|0|sit_map_look0029	
+77	Sit Map Close|1|sit_map_look0028	Knight	Sit Map Close|1|sit_map_look0028	
+77	Sit Map Close|2|sit_map_look0027	Knight	Sit Map Close|2|sit_map_look0027	
+77	Sit Map Close|3|sit_map_look0026	Knight	Sit Map Close|3|sit_map_look0026	
+77	Sit Map Close|4|sit0002	Knight	Sit Map Close|4|sit0002	
+78	Dash To Idle|0|dash_v020008	Knight	Dash To Idle|0|dash_v020008	
+78	Dash To Idle|1|dash_v020009	Knight	Dash To Idle|1|dash_v020009	
+78	Dash To Idle|2|dash_v020010	Knight	Dash To Idle|2|dash_v020010	
+78	Dash To Idle|3|dash_v020011	Knight	Dash To Idle|3|dash_v020011	
+79	Dash Down|0|dash_down0000	Knight		
+79	Dash Down|1|dash_down0001	Knight		
+79	Dash Down|2|dash_down0002	Knight		
+79	Dash Down|3|dash_down0003	Knight		
+79	Dash Down|4|dash_down0004	Knight		
+80	Dash Down Land|0|wake_up_ground0007	Knight	Dash Down Land|0|wake_up_ground0007	
+80	Dash Down Land|1|collect_normal0021	Knight	Dash Down Land|1|collect_normal0021	
+80	Dash Down Land|2|collect_normal0022	Knight	Dash Down Land|2|collect_normal0022	
+80	Dash Down Land|3|collect_normal0023	Knight	Dash Down Land|3|collect_normal0023	
+81	Dash Effect|0|dash_effect0000	Knight		
+81	Dash Effect|1|dash_effect0001	Knight		
+81	Dash Effect|2|dash_effect0002	Knight		
+81	Dash Effect|3|dash_effect0003	Knight		
+81	Dash Effect|4|dash_effect0004	Knight		
+81	Dash Effect|5|dash_effect0005	Knight		
+81	Dash Effect|6|dash_effect0006	Knight		
+81	Dash Effect|7|dash_effect0007	Knight		
+82	Lantern Run|0|lantern_run0000	Knight	Lantern Run|0|lantern_run0000	
+82	Lantern Run|1|lantern_run0001	Knight	Lantern Run|1|lantern_run0001	
+82	Lantern Run|2|lantern_run0002	Knight	Lantern Run|2|lantern_run0002	
+82	Lantern Run|3|lantern_run0003	Knight	Lantern Run|3|lantern_run0003	
+82	Lantern Run|4|lantern_run0004	Knight	Lantern Run|4|lantern_run0004	
+82	Lantern Run|5|lantern_run0005	Knight	Lantern Run|5|lantern_run0005	
+82	Lantern Run|6|lantern_run0006	Knight	Lantern Run|6|lantern_run0006	
+82	Lantern Run|7|lantern_run0007	Knight	Lantern Run|7|lantern_run0007	
+83	Wall Slide|0|wall_slide0000	Knight	Wall Slide|0|wall_slide0000	
+83	Wall Slide|1|wall_slide0001	Knight	Wall Slide|1|wall_slide0001	
+83	Wall Slide|2|wall_slide0002	Knight	Wall Slide|2|wall_slide0002	
+83	Wall Slide|3|wall_slide0003	Knight	Wall Slide|3|wall_slide0003	
+84	SD Charge Ground|0|superdash0000	Knight	SD Charge Ground|0|superdash0000	
+84	SD Charge Ground|1|superdash0001	Knight	SD Charge Ground|1|superdash0001	
+84	SD Charge Ground|2|superdash0002	Knight	SD Charge Ground|2|superdash0002	
+84	SD Charge Ground|3|superdash0003	Knight	SD Charge Ground|3|superdash0003	
+84	SD Charge Ground|4|superdash0004	Knight	SD Charge Ground|4|superdash0004	
+84	SD Charge Ground|5|superdash0005	Knight	SD Charge Ground|5|superdash0005	
+84	SD Charge Ground|6|superdash0006	Knight	SD Charge Ground|6|superdash0006	
+84	SD Charge Ground|7|superdash0007	Knight	SD Charge Ground|7|superdash0007	
+85	SD Dash|0|superdash0011	Knight	SD Dash|0|superdash0011	
+85	SD Dash|1|superdash0012	Knight	SD Dash|1|superdash0012	
+85	SD Dash|2|superdash0013	Knight	SD Dash|2|superdash0013	
+85	SD Dash|3|superdash0014	Knight	SD Dash|3|superdash0014	
+86	SD Fx Charge|0|charge_v010000	Knight		
+86	SD Fx Charge|1|charge_v010001	Knight		
+86	SD Fx Charge|2|charge_v010002	Knight		
+86	SD Fx Charge|3|charge_v010003	Knight		
+86	SD Fx Charge|4|charge_v010004	Knight		
+86	SD Fx Charge|5|charge_v010005	Knight		
+86	SD Fx Charge|6|charge_v010006	Knight		
+86	SD Fx Charge|7|charge_v010007	Knight		
+86	SD Fx Charge|8|charge_v010008	Knight		
+86	SD Fx Charge|9|charge_v010009	Knight		
+86	SD Fx Charge|10|charge_v010010	Knight		
+86	SD Fx Charge|11|charge_v010011	Knight		
+86	SD Fx Charge|12|charge_v010012	Knight		
+86	SD Fx Charge|13|charge_v010013	Knight		
+86	SD Fx Charge|14|charge_v010014	Knight		
+86	SD Fx Charge|15|charge_v010015	Knight		
+87	SD Charge Ground End|0|superdash0003	Knight	SD Charge Ground End|0|superdash0003	
+87	SD Charge Ground End|1|superdash0002	Knight	SD Charge Ground End|1|superdash0002	
+87	SD Charge Ground End|2|superdash0001	Knight	SD Charge Ground End|2|superdash0001	
+87	SD Charge Ground End|3|superdash0000	Knight	SD Charge Ground End|3|superdash0000	
+88	SD Fx Bling|0|bling0000	Knight		
+88	SD Fx Bling|1|bling0001	Knight		
+88	SD Fx Bling|2|bling0002	Knight		
+88	SD Fx Bling|3|bling0003	Knight		
+88	SD Fx Bling|4|bling0004	Knight		
+88	SD Fx Bling|5|bling0005	Knight		
+88	SD Fx Bling|6|bling0006	Knight		
+88	SD Fx Bling|7|bling0007	Knight		
+88	SD Fx Bling|8|bling0008	Knight		
+89	SD Fx Burst|0|dash_burst0000	Knight		
+89	SD Fx Burst|1|dash_burst0001	Knight		
+89	SD Fx Burst|2|dash_burst0002	Knight		
+89	SD Fx Burst|3|dash_burst0003	Knight		
+89	SD Fx Burst|4|dash_burst0004	Knight		
+89	SD Fx Burst|5|dash_burst0005	Knight		
+90	SD Hit Wall|0|wall_slide0000	Knight	SD Hit Wall|0|wall_slide0000	
+91	Quake Antic|0|quake0000	Knight	Quake Antic|0|quake0000	
+91	Quake Antic|1|quake0001	Knight	Quake Antic|1|quake0001	
+91	Quake Antic|2|quake0003	Knight	Quake Antic|2|quake0003	
+91	Quake Antic|3|quake0005	Knight	Quake Antic|3|quake0005	
+91	Quake Antic|4|quake0006	Knight	Quake Antic|4|quake0006	
+92	Quake Fall|0|quake0008	Knight	Quake Fall|0|quake0008	
+92	Quake Fall|1|quake0009	Knight	Quake Fall|1|quake0009	
+92	Quake Fall|2|quake0010	Knight	Quake Fall|2|quake0010	
+93	Quake Land|0|quake0011	Knight	Quake Land|0|quake0011	
+93	Quake Land|1|quake0012	Knight	Quake Land|1|quake0012	
+93	Quake Land|2|quake0012	Knight	Quake Land|2|quake0012	
+93	Quake Land|3|quake0012	Knight	Quake Land|3|quake0012	
+93	Quake Land|4|quake0012	Knight	Quake Land|4|quake0012	
+93	Quake Land|5|quake0012	Knight	Quake Land|5|quake0012	
+93	Quake Land|6|quake0012	Knight	Quake Land|6|quake0012	
+93	Quake Land|7|quake0013	Knight	Quake Land|7|quake0013	
+93	Quake Land|8|quake0014	Knight	Quake Land|8|quake0014	
+94	Map Walk|0|walk_map0002	Knight	Map Walk|0|walk_map0002	
+94	Map Walk|1|walk_map0003	Knight	Map Walk|1|walk_map0003	
+94	Map Walk|2|walk_map0004	Knight	Map Walk|2|walk_map0004	
+94	Map Walk|3|walk_map0005	Knight	Map Walk|3|walk_map0005	
+94	Map Walk|4|walk_map0006	Knight	Map Walk|4|walk_map0006	
+94	Map Walk|5|walk_map0007	Knight	Map Walk|5|walk_map0007	
+94	Map Walk|6|walk_map0008	Knight	Map Walk|6|walk_map0008	
+94	Map Walk|7|walk_map0009	Knight	Map Walk|7|walk_map0009	
+95	SD Air Brake|0|air_break0000	Knight	SD Air Brake|0|air_break0000	
+95	SD Air Brake|1|air_break0001	Knight	SD Air Brake|1|air_break0001	
+95	SD Air Brake|2|air_break0002	Knight	SD Air Brake|2|air_break0002	
+95	SD Air Brake|3|air_break0003	Knight	SD Air Brake|3|air_break0003	
+95	SD Air Brake|4|air_break0004	Knight	SD Air Brake|4|air_break0004	
+95	SD Air Brake|5|jump_04	Knight	SD Air Brake|5|jump_04	
+95	SD Air Brake|6|jump_05	Knight	SD Air Brake|6|jump_05	
+95	SD Air Brake|7|jump_06	Knight	SD Air Brake|7|jump_06	
+96	SD Wall Charge|0|wall_charge0000	Knight	SD Wall Charge|0|wall_charge0000	
+96	SD Wall Charge|1|wall_charge0001	Knight	SD Wall Charge|1|wall_charge0001	
+96	SD Wall Charge|2|wall_charge0002	Knight	SD Wall Charge|2|wall_charge0002	
+96	SD Wall Charge|3|wall_charge0003	Knight	SD Wall Charge|3|wall_charge0003	
+96	SD Wall Charge|4|wall_charge0004	Knight	SD Wall Charge|4|wall_charge0004	
+96	SD Wall Charge|5|wall_charge0005	Knight	SD Wall Charge|5|wall_charge0005	
+96	SD Wall Charge|6|wall_charge0007	Knight	SD Wall Charge|6|wall_charge0007	
+96	SD Wall Charge|7|wall_charge0008	Knight	SD Wall Charge|7|wall_charge0008	
+96	SD Wall Charge|8|wall_charge0009	Knight	SD Wall Charge|8|wall_charge0009	
+97	Double Jump|0|double_jump_v020000	Knight	Double Jump|0|double_jump_v020000	
+97	Double Jump|1|double_jump_v020001	Knight	Double Jump|1|double_jump_v020001	
+97	Double Jump|2|double_jump_v020002	Knight	Double Jump|2|double_jump_v020002	
+97	Double Jump|3|double_jump_v020003	Knight	Double Jump|3|double_jump_v020003	
+97	Double Jump|4|double_jump_v020004	Knight	Double Jump|4|double_jump_v020004	
+97	Double Jump|5|double_jump_v020005	Knight	Double Jump|5|double_jump_v020005	
+97	Double Jump|6|double_jump_v020006	Knight	Double Jump|6|double_jump_v020006	
+97	Double Jump|7|double_jump_v020007	Knight	Double Jump|7|double_jump_v020007	
+99	Double Jump Wings 2|0|double_jump_wings0000	Spell Effects 2		
+99	Double Jump Wings 2|1|double_jump_wings0001	Spell Effects 2		
+99	Double Jump Wings 2|2|double_jump_wings0002	Spell Effects 2		
+99	Double Jump Wings 2|3|double_jump_wings0003	Spell Effects 2		
+99	Double Jump Wings 2|4|double_jump_wings0004	Spell Effects 2		
+99	Double Jump Wings 2|5|double_jump_wings0005	Spell Effects 2		
+100	Fireball2 Cast|0|cast_level_020000	Knight	Fireball2 Cast|0|cast_level_020000	
+100	Fireball2 Cast|1|cast_level_020001	Knight		
+100	Fireball2 Cast|2|cast_level_020002	Knight		
+100	Fireball2 Cast|3|cast_level_020003	Knight		
+100	Fireball2 Cast|4|cast_level_020004	Knight		
+100	Fireball2 Cast|5|cast_level_020008	Knight	Fireball2 Cast|5|cast_level_020008	
+101	Map Open|0|idle_map0000	Knight	Map Open|0|idle_map0000	
+101	Map Open|1|idle_map0001	Knight	Map Open|1|idle_map0001	
+101	Map Open|2|idle_map0002	Knight	Map Open|2|idle_map0002	
+102	NA Big Slash|0|charge_slash0000	Knight	NA Big Slash|0|charge_slash0000	
+102	NA Big Slash|1|charge_slash0001	Knight	NA Big Slash|1|charge_slash0001	
+102	NA Big Slash|2|charge_slash0002	Knight	NA Big Slash|2|charge_slash0002	
+102	NA Big Slash|3|charge_slash0003	Knight	NA Big Slash|3|charge_slash0003	
+102	NA Big Slash|4|charge_slash0004	Knight	NA Big Slash|4|charge_slash0004	
+102	NA Big Slash|5|charge_slash0005	Knight	NA Big Slash|5|charge_slash0005	
+102	NA Big Slash|6|charge_slash0006	Knight	NA Big Slash|6|charge_slash0006	
+102	NA Big Slash|7|charge_slash0007	Knight	NA Big Slash|7|charge_slash0007	
+103	NA Big Slash Effect|0|charge_slash_effect0000	Knight		
+103	NA Big Slash Effect|1|charge_slash_effect0000	Knight		
+103	NA Big Slash Effect|2|charge_slash_effect0000	Knight		
+103	NA Big Slash Effect|3|charge_slash_effect0000	Knight		
+103	NA Big Slash Effect|4|charge_slash_effect0000	Knight		
+103	NA Big Slash Effect|5|charge_slash_effect0000	Knight		
+103	NA Big Slash Effect|6|charge_slash_effect0001	Knight		
+103	NA Big Slash Effect|7|charge_slash_effect0001	Knight		
+103	NA Big Slash Effect|8|charge_slash_effect0002	Knight		
+103	NA Big Slash Effect|9|charge_slash_effect0002	Knight		
+103	NA Big Slash Effect|10|charge_slash_effect0003	Knight		
+103	NA Big Slash Effect|11|charge_slash_effect0003	Knight		
+103	NA Big Slash Effect|12|charge_slash_effect0004	Knight		
+103	NA Big Slash Effect|13|charge_slash_effect0004	Knight		
+103	NA Big Slash Effect|14|charge_slash_effect0006	Knight		
+103	NA Big Slash Effect|15|charge_slash_effect0007	Knight		
+104	TurnToBG|0|into_door0000	Knight	TurnToBG|0|into_door0000	
+104	TurnToBG|1|into_door0001	Knight	TurnToBG|1|into_door0001	
+104	TurnToBG|2|into_door0004	Knight	TurnToBG|2|into_door0004	
+105	NA Charged Effect|0|nail_charge_effect0000	Knight		
+105	NA Charged Effect|1|nail_charge_effect0001	Knight		
+105	NA Charged Effect|2|nail_charge_effect0002	Knight		
+105	NA Charged Effect|3|nail_charge_effect0003	Knight		
+105	NA Charged Effect|4|nail_charge_effect0004	Knight		
+105	NA Charged Effect|5|nail_charge_effect0005	Knight		
+105	NA Charged Effect|6|nail_charge_effect0006	Knight		
+105	NA Charged Effect|7|nail_charge_effect0007	Knight		
+105	NA Charged Effect|8|nail_charge_effect0008	Knight		
+105	NA Charged Effect|9|nail_charge_effect0009	Knight		
+107	NA Cyclone|0|cyclone_slash0003	Knight	NA Cyclone|0|cyclone_slash0003	
+107	NA Cyclone|1|cyclone_slash0004	Knight	NA Cyclone|1|cyclone_slash0004	
+107	NA Cyclone|2|cyclone_slash0005	Knight	NA Cyclone|2|cyclone_slash0005	
+107	NA Cyclone|3|cyclone_slash0006	Knight	NA Cyclone|3|cyclone_slash0006	
+107	NA Cyclone|4|cyclone_slash0007	Knight	NA Cyclone|4|cyclone_slash0007	
+108	NA Cyclone End|0|cyclone_slash0008	Knight	NA Cyclone End|0|cyclone_slash0008	
+108	NA Cyclone End|1|cyclone_slash0009	Knight	NA Cyclone End|1|cyclone_slash0009	
+108	NA Cyclone End|2|cyclone_slash0010	Knight	NA Cyclone End|2|cyclone_slash0010	
+109	NA Cyclone Start|0|cyclone_slash0000	Knight	NA Cyclone Start|0|cyclone_slash0000	
+109	NA Cyclone Start|1|cyclone_slash0001	Knight	NA Cyclone Start|1|cyclone_slash0001	
+109	NA Cyclone Start|2|cyclone_slash0002	Knight	NA Cyclone Start|2|cyclone_slash0002	
+110	Quake Fall 2|0|quake_cast_level_02_shadow0001	Knight		
+110	Quake Fall 2|1|quake_cast_level_02_shadow0002	Knight		
+110	Quake Fall 2|2|quake_cast_level_02_shadow0003	Knight		
+111	Quake Land 2|0|quake_cast_level_02_shadow0005	Knight		
+111	Quake Land 2|1|quake_cast_level_02_shadow0006	Knight		
+111	Quake Land 2|2|quake_cast_level_02_shadow0007	Knight		
+111	Quake Land 2|3|quake_cast_level_02_shadow0008	Knight		
+111	Quake Land 2|4|quake_cast_level_02_shadow0009	Knight		
+111	Quake Land 2|5|quake_cast_level_02_shadow0010	Knight		
+111	Quake Land 2|6|quake_cast_level_02_shadow0011	Knight		
+111	Quake Land 2|7|quake_cast_level_02_shadow0012	Knight		
+111	Quake Land 2|8|quake_cast_level_02_shadow0013	Knight		
+111	Quake Land 2|9|quake_cast_level_02_shadow0014	Knight		
+111	Quake Land 2|10|quake_cast_level_02_shadow0015	Knight		
+111	Quake Land 2|11|quake_cast_level_02_shadow0016	Knight		
+111	Quake Land 2|12|quake_cast_level_02_shadow0017	Knight	Quake Land 2|12|quake_cast_level_02_shadow0017	
+111	Quake Land 2|13|quake_cast_level_02_shadow0018	Knight	Quake Land 2|13|quake_cast_level_02_shadow0018	
+112	Scream|0|cast0005	Knight	Scream|0|cast0005	
+112	Scream|1|cast0006	Knight	Scream|1|cast0006	
+112	Scream|2|cast0007	Knight	Scream|2|cast0007	
+112	Scream|3|cast0008	Knight	Scream|3|cast0008	
+112	Scream|4|cast0009	Knight	Scream|4|cast0009	
+112	Scream|5|cast0010	Knight	Scream|5|cast0010	
+112	Scream|6|cast0011	Knight	Scream|6|cast0011	
+113	Scream End 2|0|scream_cast_lvl_020008	Knight	Scream End 2|0|scream_cast_lvl_020008	
+114	Scream End|0|cast0012	Knight	Scream End|0|cast0012	
+115	Scream Start|0|cast0001	Knight	Scream Start|0|cast0001	
+115	Scream Start|1|cast0003	Knight	Scream Start|1|cast0003	
+116	Scream 2|0|scream_cast_lvl_020001	Knight		
+116	Scream 2|1|scream_cast_lvl_020002	Knight		
+116	Scream 2|2|scream_cast_lvl_020003	Knight		
+116	Scream 2|3|scream_cast_lvl_020004	Knight		
+116	Scream 2|4|scream_cast_lvl_020005	Knight		
+116	Scream 2|5|scream_cast_lvl_020006	Knight		
+116	Scream 2|6|scream_cast_lvl_020007	Knight		
+117	SD Break|0|superdash_break_effect0000	Knight		
+117	SD Break|1|superdash_break_effect0001	Knight		
+117	SD Break|2|superdash_break_effect0002	Knight		
+117	SD Break|3|superdash_break_effect0003	Knight		
+117	SD Break|4|superdash_break_effect0004	Knight		
+118	SD Trail|0|superdash_effect0000_appear	Knight		
+118	SD Trail|1|superdash_effect0001_appear	Knight		
+118	SD Trail|2|superdash_effect0002_appear	Knight		
+118	SD Trail|3|superdash_effect0003	Knight		
+118	SD Trail|4|superdash_effect0004	Knight		
+118	SD Trail|5|superdash_effect0005	Knight		
+118	SD Trail|6|superdash_effect0006	Knight		
+119	SD Trail End|0|superdash_effect0007_disipate	Knight		
+119	SD Trail End|1|superdash_effect0008_disipate	Knight		
+119	SD Trail End|2|superdash_effect0009_disipate	Knight		
+119	SD Trail End|3|bling0008	Knight		
+120	Shadow Dash|0|shadow_dash0001	Knight		
+120	Shadow Dash|1|shadow_dash0002	Knight		
+120	Shadow Dash|2|shadow_dash0003	Knight		
+120	Shadow Dash|3|shadow_dash0004	Knight		
+120	Shadow Dash|4|shadow_dash0005	Knight		
+120	Shadow Dash|5|shadow_dash0006	Knight		
+120	Shadow Dash|6|shadow_dash0007	Knight		
+120	Shadow Dash|7|shadow_dash0007	Knight		
+120	Shadow Dash|8|shadow_dash0007	Knight		
+120	Shadow Dash|9|shadow_dash0007	Knight		
+120	Shadow Dash|10|shadow_dash0007	Knight		
+121	Shadow Dash Burst|0|shadow_dash_trail0000	Knight		
+121	Shadow Dash Burst|1|shadow_dash_trail0001	Knight		
+121	Shadow Dash Burst|2|shadow_dash_trail0002	Knight		
+121	Shadow Dash Burst|3|shadow_dash_trail0003	Knight		
+121	Shadow Dash Burst|4|shadow_dash_trail0004	Knight		
+121	Shadow Dash Burst|5|shadow_dash_trail0005	Knight		
+121	Shadow Dash Burst|6|shadow_dash_trail0006	Knight		
+121	Shadow Dash Burst|7|shadow_dash_trail0007	Knight		
+121	Shadow Dash Burst|8|shadow_dash_trail0008	Knight		
+121	Shadow Dash Burst|9|shadow_dash_trail0009	Knight		
+121	Shadow Dash Burst|10|shadow_dash_trail0010	Knight		
+121	Shadow Dash Burst|11|shadow_dash_trail0011	Knight		
+121	Shadow Dash Burst|12|shadow_dash_trail0012	Knight		
+122	Shadow Dash Down|0|shadow_dash_down0000	Knight		
+122	Shadow Dash Down|1|shadow_dash_down0001	Knight		
+122	Shadow Dash Down|2|shadow_dash_down0002	Knight		
+122	Shadow Dash Down|3|shadow_dash_down0003	Knight		
+122	Shadow Dash Down|4|shadow_dash_down0004	Knight		
+122	Shadow Dash Down|5|shadow_dash_down0005	Knight		
+122	Shadow Dash Down|6|shadow_dash_down0006	Knight	Shadow Dash Down|6|shadow_dash_down0006	
+122	Shadow Dash Down|7|shadow_dash_down0006	Knight	Shadow Dash Down|7|shadow_dash_down0006	
+122	Shadow Dash Down|8|shadow_dash_down0006	Knight	Shadow Dash Down|8|shadow_dash_down0006	
+122	Shadow Dash Down|9|shadow_dash_down0006	Knight	Shadow Dash Down|9|shadow_dash_down0006	
+122	Shadow Dash Down|10|shadow_dash_down0006	Knight	Shadow Dash Down|10|shadow_dash_down0006	
+123	Shadow Recharge|0|shadow_recharge0000	Knight		
+123	Shadow Recharge|1|shadow_recharge0001	Knight		
+123	Shadow Recharge|2|shadow_recharge0002	Knight		
+123	Shadow Recharge|3|shadow_recharge0003	Knight		
+123	Shadow Recharge|4|shadow_recharge0004	Knight		
+123	Shadow Recharge|5|shadow_recharge0005	Knight		
+123	Shadow Recharge|6|shadow_recharge0006	Knight		
+123	Shadow Recharge|7|shadow_recharge0007	Knight		
+123	Shadow Recharge|8|shadow_recharge0008	Knight		
+123	Shadow Recharge|9|shadow_recharge0009	Knight		
+123	Shadow Recharge|10|shadow_recharge0010	Knight		
+123	Shadow Recharge|11|shadow_recharge0011	Knight		
+123	Shadow Recharge|12|shadow_recharge0012	Knight		
+123	Shadow Recharge|13|shadow_recharge0013	Knight		
+123	Shadow Recharge|14|shadow_recharge0014	Knight		
+123	Shadow Recharge|15|shadow_recharge0015	Knight		
+123	Shadow Recharge|16|shadow_recharge0016	Knight		
+123	Shadow Recharge|17|shadow_recharge0017	Knight		
+123	Shadow Recharge|18|shadow_recharge0018	Knight		
+123	Shadow Recharge|19|shadow_recharge0019	Knight		
+123	Shadow Recharge|20|shadow_recharge0020	Knight		
+124	Wall Slash|0|wall_slash0001	Knight	Wall Slash|0|wall_slash0001	
+124	Wall Slash|1|wall_slash0002	Knight	Wall Slash|1|wall_slash0002	
+124	Wall Slash|2|wall_slash0003	Knight	Wall Slash|2|wall_slash0003	
+124	Wall Slash|3|wall_slash0004	Knight	Wall Slash|3|wall_slash0004	
+124	Wall Slash|4|wall_slash0004	Knight	Wall Slash|4|wall_slash0004	
+124	Wall Slash|5|wall_slash0005	Knight	Wall Slash|5|wall_slash0005	
+124	Wall Slash|6|wall_slash0005	Knight	Wall Slash|6|wall_slash0005	
+125	DG Set Charge|0|Knight_Dream_Gate_Create0000	Knight Dream Gate Cln	DG Set Charge|0|Knight_Dream_Gate_Create0000	
+125	DG Set Charge|1|Knight_Dream_Gate_Create0001	Knight Dream Gate Cln	DG Set Charge|1|Knight_Dream_Gate_Create0001	
+125	DG Set Charge|2|Knight_Dream_Gate_Create0002	Knight Dream Gate Cln	DG Set Charge|2|Knight_Dream_Gate_Create0002	
+125	DG Set Charge|3|Knight_Dream_Gate_Create0003	Knight Dream Gate Cln	DG Set Charge|3|Knight_Dream_Gate_Create0003	
+125	DG Set Charge|4|Knight_Dream_Gate_Create0004	Knight Dream Gate Cln	DG Set Charge|4|Knight_Dream_Gate_Create0004	
+125	DG Set Charge|5|Knight_Dream_Gate_Create0005	Knight Dream Gate Cln	DG Set Charge|5|Knight_Dream_Gate_Create0005	
+125	DG Set Charge|6|Knight_Dream_Gate_Create0005_b	Knight Dream Gate Cln	DG Set Charge|6|Knight_Dream_Gate_Create0005_b	
+125	DG Set Charge|7|Knight_Dream_Gate_Create0005_c	Knight Dream Gate Cln	DG Set Charge|7|Knight_Dream_Gate_Create0005_c	
+126	Cyclone Effect|0|cyclone_slash_effect0003	Knight		
+126	Cyclone Effect|1|cyclone_slash_effect0004	Knight		
+126	Cyclone Effect|2|cyclone_slash_effect0005	Knight		
+126	Cyclone Effect|3|cyclone_slash_effect0006	Knight		
+126	Cyclone Effect|4|cyclone_slash_effect0007	Knight		
+127	Cyclone Effect End|0|cyclone_slash_effect0008	Knight		
+128	Surface Swim|0|water_surface_swim0000	Knight	Surface Swim|0|water_surface_swim0000	
+128	Surface Swim|1|water_surface_swim0001	Knight	Surface Swim|1|water_surface_swim0001	
+128	Surface Swim|2|water_surface_swim0002	Knight	Surface Swim|2|water_surface_swim0002	
+128	Surface Swim|3|water_surface_swim0003	Knight	Surface Swim|3|water_surface_swim0003	
+128	Surface Swim|4|water_surface_swim0004	Knight	Surface Swim|4|water_surface_swim0004	
+129	Surface Idle|0|water_enter_to_idle0006	Knight	Surface Idle|0|water_enter_to_idle0006	
+129	Surface Idle|1|water_surface_idle0000	Knight	Surface Idle|1|water_surface_idle0000	
+129	Surface Idle|2|water_surface_idle0001	Knight	Surface Idle|2|water_surface_idle0001	
+129	Surface Idle|3|water_surface_idle0002	Knight	Surface Idle|3|water_surface_idle0002	
+129	Surface Idle|4|water_surface_idle0003	Knight	Surface Idle|4|water_surface_idle0003	
+129	Surface Idle|5|water_surface_idle0004	Knight	Surface Idle|5|water_surface_idle0004	
+129	Surface Idle|6|water_surface_idle0005	Knight	Surface Idle|6|water_surface_idle0005	
+130	Surface In|0|water_enter_to_idle0000	Knight	Surface In|0|water_enter_to_idle0000	
+130	Surface In|1|water_enter_to_idle0001	Knight	Surface In|1|water_enter_to_idle0001	
+130	Surface In|2|water_enter_to_idle0002	Knight	Surface In|2|water_enter_to_idle0002	
+130	Surface In|3|water_enter_to_idle0003	Knight	Surface In|3|water_enter_to_idle0003	
+130	Surface In|4|water_enter_to_idle0004	Knight	Surface In|4|water_enter_to_idle0004	
+130	Surface In|5|water_enter_to_idle0005	Knight	Surface In|5|water_enter_to_idle0005	
+130	Surface In|6|water_enter_to_idle0006	Knight	Surface In|6|water_enter_to_idle0006	
+131	DG Set End|0|Knight_Dream_Gate_Create0006	Knight Dream Gate Cln	DG Set End|0|Knight_Dream_Gate_Create0006	
+131	DG Set End|1|Knight_Dream_Gate_Create0007	Knight Dream Gate Cln	DG Set End|1|Knight_Dream_Gate_Create0007	
+132	Walljump|0|wall_jump0000	Knight	Walljump|0|wall_jump0000	
+132	Walljump|1|wall_jump0001	Knight	Walljump|1|wall_jump0001	
+132	Walljump|2|wall_jump0002	Knight	Walljump|2|wall_jump0002	
+132	Walljump|3|jump_04	Knight	Walljump|3|jump_04	
+132	Walljump|4|jump_04	Knight	Walljump|4|jump_04	
+132	Walljump|5|jump_05	Knight	Walljump|5|jump_05	
+132	Walljump|6|jump_05	Knight	Walljump|6|jump_05	
+132	Walljump|7|jump_06	Knight	Walljump|7|jump_06	
+132	Walljump|8|jump_06	Knight	Walljump|8|jump_06	
+133	Walljump Puff|0|wall_puff0000	Knight		
+133	Walljump Puff|1|wall_puff0001	Knight		
+133	Walljump Puff|2|wall_puff0002	Knight		
+133	Walljump Puff|3|wall_puff0003	Knight		
+133	Walljump Puff|4|wall_puff0004	Knight		
+133	Walljump Puff|5|wall_puff0005	Knight		
+134	LookUpToIdle|0|look_up0000	Knight	LookUpToIdle|0|look_up0000	
+134	LookUpToIdle|1|idle_still_020000	Knight	LookUpToIdle|1|idle_still_020000	
+134	LookUpToIdle|2|idle_still_020001	Knight	LookUpToIdle|2|idle_still_020001	
+134	LookUpToIdle|3|idle_still_020002	Knight	LookUpToIdle|3|idle_still_020002	
+134	LookUpToIdle|4|idle_still_020003	Knight	LookUpToIdle|4|idle_still_020003	
+134	LookUpToIdle|5|idle_still_020004	Knight	LookUpToIdle|5|idle_still_020004	
+134	LookUpToIdle|6|idle_still_020005	Knight	LookUpToIdle|6|idle_still_020005	
+134	LookUpToIdle|7|idle_still_020006	Knight	LookUpToIdle|7|idle_still_020006	
+134	LookUpToIdle|8|idle_still_020007	Knight	LookUpToIdle|8|idle_still_020007	
+134	LookUpToIdle|9|idle_still_020008	Knight	LookUpToIdle|9|idle_still_020008	
+135	ToProne|0|collect_normal0003	Knight	ToProne|0|collect_normal0003	
+135	ToProne|1|collect_normal0004	Knight	ToProne|1|collect_normal0004	
+135	ToProne|2|collect_normal0005	Knight	ToProne|2|collect_normal0005	
+135	ToProne|3|collect_normal0006	Knight	ToProne|3|collect_normal0006	
+135	ToProne|4|collect_normal0007	Knight	ToProne|4|collect_normal0007	
+136	GetUpToIdle|0|collect_normal0021	Knight	GetUpToIdle|0|collect_normal0021	
+136	GetUpToIdle|1|collect_normal0022	Knight	GetUpToIdle|1|collect_normal0022	
+136	GetUpToIdle|2|collect_normal0023	Knight	GetUpToIdle|2|collect_normal0023	
+136	GetUpToIdle|3|collect_normal0024	Knight	GetUpToIdle|3|collect_normal0024	
+136	GetUpToIdle|4|collect_normal0025	Knight	GetUpToIdle|4|collect_normal0025	
+136	GetUpToIdle|5|idle_still_020000	Knight	GetUpToIdle|5|idle_still_020000	
+136	GetUpToIdle|6|idle_still_020001	Knight	GetUpToIdle|6|idle_still_020001	
+136	GetUpToIdle|7|idle_still_020002	Knight	GetUpToIdle|7|idle_still_020002	
+136	GetUpToIdle|8|idle_still_020003	Knight	GetUpToIdle|8|idle_still_020003	
+136	GetUpToIdle|9|idle_still_020004	Knight	GetUpToIdle|9|idle_still_020004	
+136	GetUpToIdle|10|idle_still_020005	Knight	GetUpToIdle|10|idle_still_020005	
+136	GetUpToIdle|11|idle_still_020006	Knight	GetUpToIdle|11|idle_still_020006	
+136	GetUpToIdle|12|idle_still_020007	Knight	GetUpToIdle|12|idle_still_020007	
+136	GetUpToIdle|13|idle_still_020008	Knight	GetUpToIdle|13|idle_still_020008	
+137	Challenge Start|0|knight_challenge0000	Knight	Challenge Start|0|knight_challenge0000	
+137	Challenge Start|1|knight_challenge0001	Knight	Challenge Start|1|knight_challenge0001	
+137	Challenge Start|2|knight_challenge0001	Knight	Challenge Start|2|knight_challenge0001	
+137	Challenge Start|3|knight_challenge0001	Knight	Challenge Start|3|knight_challenge0001	
+137	Challenge Start|4|knight_challenge0001	Knight	Challenge Start|4|knight_challenge0001	
+137	Challenge Start|5|knight_challenge0005	Knight	Challenge Start|5|knight_challenge0005	
+137	Challenge Start|6|knight_challenge0006	Knight	Challenge Start|6|knight_challenge0006	
+137	Challenge Start|7|knight_challenge0007	Knight	Challenge Start|7|knight_challenge0007	
+137	Challenge Start|8|knight_challenge0008	Knight	Challenge Start|8|knight_challenge0008	
+137	Challenge Start|9|knight_challenge0009	Knight	Challenge Start|9|knight_challenge0009	
+137	Challenge Start|10|knight_challenge0010	Knight	Challenge Start|10|knight_challenge0010	
+137	Challenge Start|11|knight_challenge0011	Knight	Challenge Start|11|knight_challenge0011	
+138	Collect Magical 3b|0|v020018	Knight	Collect Magical 3b|0|v020018	
+138	Collect Magical 3b|1|v020019	Knight	Collect Magical 3b|1|v020019	
+138	Collect Magical 3b|2|v020010	Knight	Collect Magical 3b|2|v020010	
+138	Collect Magical 3b|3|v020011	Knight	Collect Magical 3b|3|v020011	
+138	Collect Magical 3b|4|v020012	Knight	Collect Magical 3b|4|v020012	
+138	Collect Magical 3b|5|v020017	Knight	Collect Magical 3b|5|v020017	
+139	Challenge End|0|knight_challenge0016	Knight	Challenge End|0|knight_challenge0016	
+139	Challenge End|1|knight_challenge0017	Knight	Challenge End|1|knight_challenge0017	
+140	Collect SD 1|0|collect_superdash0000	Knight	Collect SD 1|0|collect_superdash0000	
+140	Collect SD 1|1|collect_superdash0001	Knight	Collect SD 1|1|collect_superdash0001	
+140	Collect SD 1|2|collect_superdash0002	Knight	Collect SD 1|2|collect_superdash0002	
+140	Collect SD 1|3|collect_superdash0003	Knight	Collect SD 1|3|collect_superdash0003	
+141	Collect SD 2|0|collect_superdash0004	Knight	Collect SD 2|0|collect_superdash0004	
+141	Collect SD 2|1|collect_superdash0005	Knight	Collect SD 2|1|collect_superdash0005	
+141	Collect SD 2|2|air_break0000	Knight	Collect SD 2|2|air_break0000	
+141	Collect SD 2|3|air_break0001	Knight	Collect SD 2|3|air_break0001	
+141	Collect SD 2|4|air_break0002	Knight	Collect SD 2|4|air_break0002	
+141	Collect SD 2|5|air_break0003	Knight	Collect SD 2|5|air_break0003	
+141	Collect SD 2|6|air_break0004	Knight	Collect SD 2|6|air_break0004	
+142	Collect SD 3|0|collect_superdash0006	Knight	Collect SD 3|0|collect_superdash0006	
+143	Collect SD 4|0|collect_normal0004	Knight	Collect SD 4|0|collect_normal0004	
+143	Collect SD 4|1|collect_normal0005	Knight	Collect SD 4|1|collect_normal0005	
+143	Collect SD 4|2|collect_normal0006	Knight	Collect SD 4|2|collect_normal0006	
+143	Collect SD 4|3|collect_normal0007	Knight	Collect SD 4|3|collect_normal0007	
+143	Collect SD 4|4|collect_normal0007	Knight	Collect SD 4|4|collect_normal0007	
+143	Collect SD 4|5|collect_normal0007	Knight	Collect SD 4|5|collect_normal0007	
+143	Collect SD 4|6|collect_normal0007	Knight	Collect SD 4|6|collect_normal0007	
+143	Collect SD 4|7|collect_normal0007	Knight	Collect SD 4|7|collect_normal0007	
+143	Collect SD 4|8|collect_normal0007	Knight	Collect SD 4|8|collect_normal0007	
+143	Collect SD 4|9|collect_normal0007	Knight	Collect SD 4|9|collect_normal0007	
+143	Collect SD 4|10|collect_normal0007	Knight	Collect SD 4|10|collect_normal0007	
+143	Collect SD 4|11|collect_normal0007	Knight	Collect SD 4|11|collect_normal0007	
+143	Collect SD 4|12|collect_normal0007	Knight	Collect SD 4|12|collect_normal0007	
+143	Collect SD 4|13|collect_normal0007	Knight	Collect SD 4|13|collect_normal0007	
+143	Collect SD 4|14|collect_normal0007	Knight	Collect SD 4|14|collect_normal0007	
+143	Collect SD 4|15|collect_normal0007	Knight	Collect SD 4|15|collect_normal0007	
+143	Collect SD 4|16|collect_normal0007	Knight	Collect SD 4|16|collect_normal0007	
+143	Collect SD 4|17|collect_normal0007	Knight	Collect SD 4|17|collect_normal0007	
+143	Collect SD 4|18|collect_normal0007	Knight	Collect SD 4|18|collect_normal0007	
+143	Collect SD 4|19|collect_normal0007	Knight	Collect SD 4|19|collect_normal0007	
+143	Collect SD 4|20|collect_normal0007	Knight	Collect SD 4|20|collect_normal0007	
+143	Collect SD 4|21|collect_normal0011	Knight	Collect SD 4|21|collect_normal0011	
+143	Collect SD 4|22|collect_normal0012	Knight	Collect SD 4|22|collect_normal0012	
+143	Collect SD 4|23|collect_normal0013	Knight	Collect SD 4|23|collect_normal0013	
+143	Collect SD 4|24|collect_normal0007	Knight	Collect SD 4|24|collect_normal0007	
+144	Thorn Attack|0|thorn_counter0000	Knight		
+144	Thorn Attack|1|thorn_counter0001	Knight		
+144	Thorn Attack|2|thorn_counter0002	Knight		
+144	Thorn Attack|3|thorn_counter0002	Knight		
+144	Thorn Attack|4|thorn_counter0003	Knight		
+144	Thorn Attack|5|thorn_counter0004	Knight		
+146	DN Slash Antic|0|nail_slash0011	Knight	DN Slash Antic|0|nail_slash0011	
+146	DN Slash Antic|1|nail_slash0012	Knight	DN Slash Antic|1|nail_slash0012	
+146	DN Slash Antic|2|nail_slash0013	Knight	DN Slash Antic|2|nail_slash0013	
+146	DN Slash Antic|3|nail_slash0014	Knight	DN Slash Antic|3|nail_slash0014	
+146	DN Slash Antic|4|nail_slash0015	Knight	DN Slash Antic|4|nail_slash0015	
+147	DN Slash|0|nail_slash0016	Knight	DN Slash|0|nail_slash0016	
+147	DN Slash|1|nail_slash0017	Knight	DN Slash|1|nail_slash0017	
+147	DN Slash|2|nail_slash0018	Knight	DN Slash|2|nail_slash0018	
+147	DN Slash|3|nail_slash0019	Knight	DN Slash|3|nail_slash0019	
+147	DN Slash|4|nail_slash0020	Knight	DN Slash|4|nail_slash0020	
+147	DN Slash|5|nail_slash0021	Knight	DN Slash|5|nail_slash0021	
+147	DN Slash|6|nail_slash0022	Knight	DN Slash|6|nail_slash0022	
+147	DN Slash|7|nail_slash0023	Knight	DN Slash|7|nail_slash0023	
+147	DN Slash|8|nail_slash0024	Knight	DN Slash|8|nail_slash0024	
+147	DN Slash|9|nail_slash0025	Knight	DN Slash|9|nail_slash0025	
+148	Collect Shadow|0|collect_shadow_dash025	Knight		
+148	Collect Shadow|1|collect_shadow_dash026	Knight		
+148	Collect Shadow|2|collect_shadow_dash027	Knight		
+148	Collect Shadow|3|collect_shadow_dash028	Knight		
+148	Collect Shadow|4|collect_shadow_dash029	Knight		
+148	Collect Shadow|5|collect_shadow_dash030	Knight		
+148	Collect Shadow|6|collect_normal0005	Knight	Collect Shadow|6|collect_normal0005	
+148	Collect Shadow|7|collect_normal0006	Knight	Collect Shadow|7|collect_normal0006	
+148	Collect Shadow|8|collect_normal0007	Knight	Collect Shadow|8|collect_normal0007	
+149	NA Dash Slash|0|dash_slash0002	Knight	NA Dash Slash|0|dash_slash0002	
+149	NA Dash Slash|1|dash_slash0003	Knight	NA Dash Slash|1|dash_slash0003	
+149	NA Dash Slash|2|dash_slash0004	Knight	NA Dash Slash|2|dash_slash0004	
+149	NA Dash Slash|3|dash_slash0005	Knight	NA Dash Slash|3|dash_slash0005	
+149	NA Dash Slash|4|dash_slash0006	Knight	NA Dash Slash|4|dash_slash0006	
+150	NA Dash Slash Effect|0|dash_slash_effect0002	Knight		
+150	NA Dash Slash Effect|1|dash_slash_effect0003	Knight		
+150	NA Dash Slash Effect|2|dash_slash_effect0004	Knight		
+150	NA Dash Slash Effect|3|dash_slash_effect0005	Knight		
+150	NA Dash Slash Effect|4|dash_slash_effect0006	Knight		
+150	NA Dash Slash Effect|5|dash_slash_effect0007	Knight		
+150	NA Dash Slash Effect|6|dash_slash_effect0008	Knight		
+151	Slug Idle|0|knight_slug_idle0000	Knight Slug Cln	Slug Idle|0|knight_slug_idle0000	
+151	Slug Idle|1|knight_slug_idle0001	Knight Slug Cln	Slug Idle|1|knight_slug_idle0001	
+151	Slug Idle|2|knight_slug_idle0002	Knight Slug Cln	Slug Idle|2|knight_slug_idle0002	
+151	Slug Idle|3|knight_slug_idle0003	Knight Slug Cln	Slug Idle|3|knight_slug_idle0003	
+151	Slug Idle|4|knight_slug_idle0004	Knight Slug Cln	Slug Idle|4|knight_slug_idle0004	
+152	UpSlashEffect M|0|up_slash_effect0000_0	Knight		
+152	UpSlashEffect M|1|up_slash_effect0002	Knight		
+152	UpSlashEffect M|2|mantis_up_slash0000	Knight		
+152	UpSlashEffect M|3|mantis_up_slash0000	Knight		
+152	UpSlashEffect M|4|mantis_up_slash0001	Knight		
+152	UpSlashEffect M|5|mantis_up_slash0001	Knight		
+153	DownSlashEffect M|0|down_slash_effect0000	Knight		
+153	DownSlashEffect M|1|down_slash_effect0003	Knight		
+153	DownSlashEffect M|2|mantis_down_slash0001	Knight		
+153	DownSlashEffect M|3|mantis_down_slash0001	Knight		
+153	DownSlashEffect M|4|mantis_down_slash0002	Knight		
+153	DownSlashEffect M|5|mantis_down_slash0002	Knight		
+154	SlashEffect M|0|slashes_effect0000	Knight		
+154	SlashEffect M|1|slashes_effect0003	Knight		
+154	SlashEffect M|2|mantis_slash_left0001	Knight		
+154	SlashEffect M|3|mantis_slash_left0001	Knight		
+154	SlashEffect M|4|mantis_slash_left0002	Knight		
+154	SlashEffect M|5|mantis_slash_left0002	Knight		
+155	Slug Walk Quick|0|knight_slug_walk0000	Knight Slug Cln	Slug Walk Quick|0|knight_slug_walk0000	
+155	Slug Walk Quick|1|knight_slug_walk0001	Knight Slug Cln	Slug Walk Quick|1|knight_slug_walk0001	
+155	Slug Walk Quick|2|knight_slug_walk0002	Knight Slug Cln	Slug Walk Quick|2|knight_slug_walk0002	
+155	Slug Walk Quick|3|knight_slug_walk0003	Knight Slug Cln	Slug Walk Quick|3|knight_slug_walk0003	
+155	Slug Walk Quick|4|knight_slug_walk0004	Knight Slug Cln	Slug Walk Quick|4|knight_slug_walk0004	
+155	Slug Walk Quick|5|knight_slug_walk0005	Knight Slug Cln	Slug Walk Quick|5|knight_slug_walk0005	
+156	Slug Turn|0|knight_slug_turn0000	Knight Slug Cln	Slug Turn|0|knight_slug_turn0000	
+156	Slug Turn|1|knight_slug_turn0001	Knight Slug Cln	Slug Turn|1|knight_slug_turn0001	
+156	Slug Turn|2|knight_slug_turn0002	Knight Slug Cln	Slug Turn|2|knight_slug_turn0002	
+156	Slug Turn|3|knight_slug_walk0000	Knight Slug Cln	Slug Turn|3|knight_slug_walk0000	
+156	Slug Turn|4|knight_slug_walk0001	Knight Slug Cln	Slug Turn|4|knight_slug_walk0001	
+156	Slug Turn|5|knight_slug_walk0002	Knight Slug Cln	Slug Turn|5|knight_slug_walk0002	
+156	Slug Turn|6|knight_slug_walk0003	Knight Slug Cln	Slug Turn|6|knight_slug_walk0003	
+156	Slug Turn|7|knight_slug_walk0004	Knight Slug Cln	Slug Turn|7|knight_slug_walk0004	
+156	Slug Turn|8|knight_slug_walk0005	Knight Slug Cln	Slug Turn|8|knight_slug_walk0005	
+157	SlashEffectAlt M|0|slashes_effect0004	Knight		
+157	SlashEffectAlt M|1|slashes_effect0007	Knight		
+157	SlashEffectAlt M|2|mantis_slash_left0005	Knight		
+157	SlashEffectAlt M|3|mantis_slash_left0005	Knight		
+157	SlashEffectAlt M|4|mantis_slash_left0006	Knight		
+157	SlashEffectAlt M|5|mantis_slash_left0006	Knight		
+158	SlashEffect F|0|slashes_effect0000	Knight		
+158	SlashEffect F|1|slashes_effect0003	Knight		
+158	SlashEffect F|2|rage_slash_left0001	Knight		
+158	SlashEffect F|3|rage_slash_left0001	Knight		
+158	SlashEffect F|4|rage_slash_left0002	Knight		
+158	SlashEffect F|5|rage_slash_left0002	Knight		
+158	SlashEffect F|6|rage_slash_left0003	Knight		
+159	SlashEffectAlt F|0|slashes_effect0004	Knight		
+159	SlashEffectAlt F|1|slashes_effect0007	Knight		
+159	SlashEffectAlt F|2|rage_slash_left0005	Knight		
+159	SlashEffectAlt F|3|rage_slash_left0005	Knight		
+159	SlashEffectAlt F|4|rage_slash_left0006	Knight		
+159	SlashEffectAlt F|5|rage_slash_left0006	Knight		
+159	SlashEffectAlt F|6|rage_slash_left0007	Knight		
+160	UpSlashEffect F|0|up_slash_effect0000_0	Knight		
+160	UpSlashEffect F|1|up_slash_effect0002	Knight		
+160	UpSlashEffect F|2|rage_slash_up0000	Knight		
+160	UpSlashEffect F|3|rage_slash_up0000	Knight		
+160	UpSlashEffect F|4|rage_slash_up0001	Knight		
+160	UpSlashEffect F|5|rage_slash_up0001	Knight		
+160	UpSlashEffect F|6|rage_slash_up0002	Knight		
+161	DownSlashEffect F|0|down_slash_effect0000	Knight		
+161	DownSlashEffect F|1|down_slash_effect0003	Knight		
+161	DownSlashEffect F|2|rage_slash_down0001	Knight		
+161	DownSlashEffect F|3|rage_slash_down0001	Knight		
+161	DownSlashEffect F|4|rage_slash_down0002	Knight		
+161	DownSlashEffect F|5|rage_slash_down0002	Knight		
+161	DownSlashEffect F|6|rage_slash_down0003	Knight		
+162	DN Start|0|nail_slash0000	Knight	DN Start|0|nail_slash0000	
+162	DN Start|1|nail_slash0001	Knight	DN Start|1|nail_slash0001	
+162	DN Start|2|nail_slash0002	Knight	DN Start|2|nail_slash0002	
+162	DN Start|3|nail_slash0003	Knight	DN Start|3|nail_slash0003	
+163	Death Dream|0|death_anim0001	Knight	Death Dream|0|death_anim0001	Hero Death
+163	Death Dream|1|death_anim0002	Knight	Death Dream|1|death_anim0002	Hero Death
+163	Death Dream|2|death_anim0003	Knight	Death Dream|2|death_anim0003	Hero Death
+163	Death Dream|3|death_anim0004	Knight	Death Dream|3|death_anim0004	Hero Death
+163	Death Dream|4|death_anim0005	Knight	Death Dream|4|death_anim0005	Hero Death
+163	Death Dream|5|v020014	Knight	Death Dream|5|v020014	Hero Death
+163	Death Dream|6|v020015	Knight	Death Dream|6|v020015	Hero Death
+163	Death Dream|7|v020016	Knight	Death Dream|7|v020016	Hero Death
+164	Dreamer Land|0|collect_normal0004	Knight		
+164	Dreamer Land|1|collect_normal0005	Knight		
+164	Dreamer Land|2|collect_normal0006	Knight		
+164	Dreamer Land|3|collect_normal0007	Knight		
+165	Dreamer Lift|0|v020020	Knight		
+165	Dreamer Lift|1|v020021	Knight		
+165	Dreamer Lift|2|v020022	Knight		
+165	Dreamer Lift|3|v020023	Knight		
+165	Dreamer Lift|4|v020024	Knight		
+165	Dreamer Lift|5|v020025	Knight		
+166	SD Crys Flash|0|superdash_crystal0003	Knight		
+166	SD Crys Flash|1|superdash_crystal0004	Knight		
+166	SD Crys Flash|2|superdash_crystal0005	Knight		
+166	SD Crys Flash|3|superdash_crystal0006	Knight		
+166	SD Crys Flash|4|superdash_crystal0007	Knight		
+167	SD Crys Shrink|0|superdash_crystal0001	Knight		
+167	SD Crys Shrink|1|superdash_crystal0000	Knight		
+168	DJ Get Land|0|collect_normal0004	Knight	DJ Get Land|0|collect_normal0004	
+168	DJ Get Land|1|collect_normal0005	Knight	DJ Get Land|1|collect_normal0005	
+168	DJ Get Land|2|collect_normal0006	Knight	DJ Get Land|2|collect_normal0006	
+168	DJ Get Land|3|collect_normal0007	Knight	DJ Get Land|3|collect_normal0007	
+168	DJ Get Land|4|collect_normal0007	Knight	DJ Get Land|4|collect_normal0007	
+168	DJ Get Land|5|collect_normal0007	Knight	DJ Get Land|5|collect_normal0007	
+168	DJ Get Land|6|collect_normal0007	Knight	DJ Get Land|6|collect_normal0007	
+169	Collect Acid|0|collect_superdash0003	Knight	Collect Acid|0|collect_superdash0003	
+169	Collect Acid|1|collect_superdash0003	Knight	Collect Acid|1|collect_superdash0003	
+169	Collect Acid|2|collect_superdash0003	Knight	Collect Acid|2|collect_superdash0003	
+169	Collect Acid|3|collect_superdash0003	Knight	Collect Acid|3|collect_superdash0003	
+169	Collect Acid|4|collect_superdash0003	Knight	Collect Acid|4|collect_superdash0003	
+169	Collect Acid|5|collect_superdash0002	Knight	Collect Acid|5|collect_superdash0002	
+169	Collect Acid|6|collect_superdash0001	Knight	Collect Acid|6|collect_superdash0001	
+169	Collect Acid|7|collect_superdash0000	Knight	Collect Acid|7|collect_superdash0000	
+169	Collect Acid|8|idle_still_020000	Knight	Collect Acid|8|idle_still_020000	
+169	Collect Acid|9|idle_still_020001	Knight	Collect Acid|9|idle_still_020001	
+169	Collect Acid|10|idle_still_020002	Knight	Collect Acid|10|idle_still_020002	
+169	Collect Acid|11|idle_still_020003	Knight	Collect Acid|11|idle_still_020003	
+169	Collect Acid|12|idle_still_020004	Knight	Collect Acid|12|idle_still_020004	
+169	Collect Acid|13|idle_still_020005	Knight	Collect Acid|13|idle_still_020005	
+169	Collect Acid|14|idle_still_020006	Knight	Collect Acid|14|idle_still_020006	
+169	Collect Acid|15|idle_still_020007	Knight	Collect Acid|15|idle_still_020007	
+169	Collect Acid|16|idle_still_020008	Knight	Collect Acid|16|idle_still_020008	
+170	Shadow Dash Sharp|0|shadow_dash0001	Knight		
+170	Shadow Dash Sharp|1|sharp_shade_dash_front0002	Knight		
+170	Shadow Dash Sharp|2|sharp_shade_dash_front0003	Knight		
+170	Shadow Dash Sharp|3|sharp_shade_dash_front0004	Knight		
+170	Shadow Dash Sharp|4|sharp_shade_dash_front0005	Knight		
+170	Shadow Dash Sharp|5|shadow_dash0006	Knight		
+170	Shadow Dash Sharp|6|shadow_dash0007	Knight		
+170	Shadow Dash Sharp|7|shadow_dash0007	Knight		
+170	Shadow Dash Sharp|8|shadow_dash0007	Knight		
+170	Shadow Dash Sharp|9|shadow_dash0007	Knight		
+170	Shadow Dash Sharp|10|shadow_dash0007	Knight		
+171	Shadow Dash Down Sharp|0|shadow_dash_down0000	Knight		
+171	Shadow Dash Down Sharp|1|sharp_shade_down_dash0001	Knight		
+171	Shadow Dash Down Sharp|2|sharp_shade_down_dash0002	Knight		
+171	Shadow Dash Down Sharp|3|sharp_shade_down_dash0003	Knight		
+171	Shadow Dash Down Sharp|4|sharp_shade_down_dash0004	Knight		
+171	Shadow Dash Down Sharp|5|shadow_dash_down0005	Knight		
+171	Shadow Dash Down Sharp|6|shadow_dash_down0006	Knight	Shadow Dash Down Sharp|6|shadow_dash_down0006	
+171	Shadow Dash Down Sharp|7|shadow_dash_down0006	Knight	Shadow Dash Down Sharp|7|shadow_dash_down0006	
+171	Shadow Dash Down Sharp|8|shadow_dash_down0006	Knight	Shadow Dash Down Sharp|8|shadow_dash_down0006	
+171	Shadow Dash Down Sharp|9|shadow_dash_down0006	Knight	Shadow Dash Down Sharp|9|shadow_dash_down0006	
+171	Shadow Dash Down Sharp|10|shadow_dash_down0006	Knight	Shadow Dash Down Sharp|10|shadow_dash_down0006	
+172	Slug Burst|0|knight_slug_focus_burst0000	Knight Slug Cln	Slug Burst|0|knight_slug_focus_burst0000	
+172	Slug Burst|1|knight_slug_focus_burst0001	Knight Slug Cln	Slug Burst|1|knight_slug_focus_burst0001	
+172	Slug Burst|2|knight_slug_focus_burst0002	Knight Slug Cln	Slug Burst|2|knight_slug_focus_burst0002	
+172	Slug Burst|3|knight_slug_idle0000	Knight Slug Cln	Slug Burst|3|knight_slug_idle0000	
+172	Slug Burst|4|knight_slug_idle0001	Knight Slug Cln	Slug Burst|4|knight_slug_idle0001	
+172	Slug Burst|5|knight_slug_idle0002	Knight Slug Cln	Slug Burst|5|knight_slug_idle0002	
+172	Slug Burst|6|knight_slug_idle0003	Knight Slug Cln	Slug Burst|6|knight_slug_idle0003	
+172	Slug Burst|7|knight_slug_idle0004	Knight Slug Cln	Slug Burst|7|knight_slug_idle0004	
+173	Slug Down|0|knight_slug_transform0000	Knight Slug Cln	Slug Down|0|knight_slug_transform0000	
+173	Slug Down|1|knight_slug_transform0001	Knight Slug Cln	Slug Down|1|knight_slug_transform0001	
+173	Slug Down|2|knight_slug_transform0002	Knight Slug Cln	Slug Down|2|knight_slug_transform0002	
+173	Slug Down|3|knight_slug_transform0003	Knight Slug Cln	Slug Down|3|knight_slug_transform0003	
+173	Slug Down|4|knight_slug_idle0000	Knight Slug Cln	Slug Down|4|knight_slug_idle0000	
+173	Slug Down|5|knight_slug_idle0001	Knight Slug Cln	Slug Down|5|knight_slug_idle0001	
+173	Slug Down|6|knight_slug_idle0002	Knight Slug Cln	Slug Down|6|knight_slug_idle0002	
+173	Slug Down|7|knight_slug_idle0003	Knight Slug Cln	Slug Down|7|knight_slug_idle0003	
+173	Slug Down|8|knight_slug_idle0004	Knight Slug Cln	Slug Down|8|knight_slug_idle0004	
+174	Slug Up|0|knight_slug_transform_back0000	Knight Slug Cln	Slug Up|0|knight_slug_transform_back0000	
+174	Slug Up|1|knight_slug_transform_back0001	Knight Slug Cln	Slug Up|1|knight_slug_transform_back0001	
+174	Slug Up|2|knight_slug_transform_back0002	Knight Slug Cln	Slug Up|2|knight_slug_transform_back0002	
+174	Slug Up|3|knight_slug_transform0000	Knight Slug Cln	Slug Up|3|knight_slug_transform0000	
+175	Slug Turn Quick|0|knight_slug_turn0000	Knight Slug Cln	Slug Turn Quick|0|knight_slug_turn0000	
+175	Slug Turn Quick|1|knight_slug_turn0001	Knight Slug Cln	Slug Turn Quick|1|knight_slug_turn0001	
+175	Slug Turn Quick|2|knight_slug_turn0002	Knight Slug Cln	Slug Turn Quick|2|knight_slug_turn0002	
+175	Slug Turn Quick|3|knight_slug_walk0000	Knight Slug Cln	Slug Turn Quick|3|knight_slug_walk0000	
+175	Slug Turn Quick|4|knight_slug_walk0001	Knight Slug Cln	Slug Turn Quick|4|knight_slug_walk0001	
+175	Slug Turn Quick|5|knight_slug_walk0002	Knight Slug Cln	Slug Turn Quick|5|knight_slug_walk0002	
+175	Slug Turn Quick|6|knight_slug_walk0003	Knight Slug Cln	Slug Turn Quick|6|knight_slug_walk0003	
+175	Slug Turn Quick|7|knight_slug_walk0004	Knight Slug Cln	Slug Turn Quick|7|knight_slug_walk0004	
+175	Slug Turn Quick|8|knight_slug_walk0005	Knight Slug Cln	Slug Turn Quick|8|knight_slug_walk0005	
+176	Slug Walk|0|knight_slug_walk0000	Knight Slug Cln	Slug Walk|0|knight_slug_walk0000	
+176	Slug Walk|1|knight_slug_walk0001	Knight Slug Cln	Slug Walk|1|knight_slug_walk0001	
+176	Slug Walk|2|knight_slug_walk0002	Knight Slug Cln	Slug Walk|2|knight_slug_walk0002	
+176	Slug Walk|3|knight_slug_walk0003	Knight Slug Cln	Slug Walk|3|knight_slug_walk0003	
+176	Slug Walk|4|knight_slug_walk0004	Knight Slug Cln	Slug Walk|4|knight_slug_walk0004	
+176	Slug Walk|5|knight_slug_walk0005	Knight Slug Cln	Slug Walk|5|knight_slug_walk0005	
+177	Slug Idle S|0|shroom_slug0000	Knight Slug Cln	Slug Idle S|0|shroom_slug0000	
+177	Slug Idle S|1|shroom_slug0001	Knight Slug Cln	Slug Idle S|1|shroom_slug0001	
+177	Slug Idle S|2|shroom_slug0002	Knight Slug Cln	Slug Idle S|2|shroom_slug0002	
+177	Slug Idle S|3|shroom_slug0003	Knight Slug Cln	Slug Idle S|3|shroom_slug0003	
+177	Slug Idle S|4|shroom_slug0004	Knight Slug Cln	Slug Idle S|4|shroom_slug0004	
+178	Slug Idle B|0|blocker_slug0000	Knight Slug Cln	Slug Idle B|0|blocker_slug0000	
+178	Slug Idle B|1|blocker_slug0001	Knight Slug Cln	Slug Idle B|1|blocker_slug0001	
+178	Slug Idle B|2|blocker_slug0002	Knight Slug Cln	Slug Idle B|2|blocker_slug0002	
+178	Slug Idle B|3|blocker_slug0003	Knight Slug Cln	Slug Idle B|3|blocker_slug0003	
+178	Slug Idle B|4|blocker_slug0004	Knight Slug Cln	Slug Idle B|4|blocker_slug0004	
+179	Slug Idle BS|0|combo_slug0000	Knight Slug Cln	Slug Idle BS|0|combo_slug0000	
+179	Slug Idle BS|1|combo_slug0001	Knight Slug Cln	Slug Idle BS|1|combo_slug0001	
+179	Slug Idle BS|2|combo_slug0002	Knight Slug Cln	Slug Idle BS|2|combo_slug0002	
+179	Slug Idle BS|3|combo_slug0003	Knight Slug Cln	Slug Idle BS|3|combo_slug0003	
+179	Slug Idle BS|4|combo_slug0004	Knight Slug Cln	Slug Idle BS|4|combo_slug0004	
+180	Slug Turn B|0|blocker_slug0012	Knight Slug Cln	Slug Turn B|0|blocker_slug0012	
+180	Slug Turn B|1|blocker_slug0011	Knight Slug Cln	Slug Turn B|1|blocker_slug0011	
+180	Slug Turn B|2|blocker_slug0010	Knight Slug Cln	Slug Turn B|2|blocker_slug0010	
+180	Slug Turn B|3|blocker_slug0005	Knight Slug Cln	Slug Turn B|3|blocker_slug0005	
+180	Slug Turn B|4|blocker_slug0006	Knight Slug Cln	Slug Turn B|4|blocker_slug0006	
+180	Slug Turn B|5|blocker_slug0007	Knight Slug Cln	Slug Turn B|5|blocker_slug0007	
+180	Slug Turn B|6|blocker_slug0008	Knight Slug Cln	Slug Turn B|6|blocker_slug0008	
+180	Slug Turn B|7|blocker_slug0009	Knight Slug Cln	Slug Turn B|7|blocker_slug0009	
+181	Slug Turn B Quick|0|blocker_slug0012	Knight Slug Cln	Slug Turn B Quick|0|blocker_slug0012	
+181	Slug Turn B Quick|1|blocker_slug0011	Knight Slug Cln	Slug Turn B Quick|1|blocker_slug0011	
+181	Slug Turn B Quick|2|blocker_slug0010	Knight Slug Cln	Slug Turn B Quick|2|blocker_slug0010	
+181	Slug Turn B Quick|3|blocker_slug0005	Knight Slug Cln	Slug Turn B Quick|3|blocker_slug0005	
+181	Slug Turn B Quick|4|blocker_slug0006	Knight Slug Cln	Slug Turn B Quick|4|blocker_slug0006	
+181	Slug Turn B Quick|5|blocker_slug0007	Knight Slug Cln	Slug Turn B Quick|5|blocker_slug0007	
+181	Slug Turn B Quick|6|blocker_slug0008	Knight Slug Cln	Slug Turn B Quick|6|blocker_slug0008	
+181	Slug Turn B Quick|7|blocker_slug0009	Knight Slug Cln	Slug Turn B Quick|7|blocker_slug0009	
+182	Slug Turn S|0|shroom_slug0011	Knight Slug Cln	Slug Turn S|0|shroom_slug0011	
+182	Slug Turn S|1|shroom_slug0012	Knight Slug Cln	Slug Turn S|1|shroom_slug0012	
+182	Slug Turn S|2|shroom_slug0013	Knight Slug Cln	Slug Turn S|2|shroom_slug0013	
+182	Slug Turn S|3|shroom_slug0005	Knight Slug Cln	Slug Turn S|3|shroom_slug0005	
+182	Slug Turn S|4|shroom_slug0006	Knight Slug Cln	Slug Turn S|4|shroom_slug0006	
+182	Slug Turn S|5|shroom_slug0007	Knight Slug Cln	Slug Turn S|5|shroom_slug0007	
+182	Slug Turn S|6|shroom_slug0008	Knight Slug Cln	Slug Turn S|6|shroom_slug0008	
+182	Slug Turn S|7|shroom_slug0009	Knight Slug Cln	Slug Turn S|7|shroom_slug0009	
+182	Slug Turn S|8|shroom_slug0010	Knight Slug Cln	Slug Turn S|8|shroom_slug0010	
+183	Slug Turn S Quick|0|shroom_slug0011	Knight Slug Cln	Slug Turn S Quick|0|shroom_slug0011	
+183	Slug Turn S Quick|1|shroom_slug0012	Knight Slug Cln	Slug Turn S Quick|1|shroom_slug0012	
+183	Slug Turn S Quick|2|shroom_slug0013	Knight Slug Cln	Slug Turn S Quick|2|shroom_slug0013	
+183	Slug Turn S Quick|3|shroom_slug0005	Knight Slug Cln	Slug Turn S Quick|3|shroom_slug0005	
+183	Slug Turn S Quick|4|shroom_slug0006	Knight Slug Cln	Slug Turn S Quick|4|shroom_slug0006	
+183	Slug Turn S Quick|5|shroom_slug0007	Knight Slug Cln	Slug Turn S Quick|5|shroom_slug0007	
+183	Slug Turn S Quick|6|shroom_slug0008	Knight Slug Cln	Slug Turn S Quick|6|shroom_slug0008	
+183	Slug Turn S Quick|7|shroom_slug0009	Knight Slug Cln	Slug Turn S Quick|7|shroom_slug0009	
+183	Slug Turn S Quick|8|shroom_slug0010	Knight Slug Cln	Slug Turn S Quick|8|shroom_slug0010	
+184	Slug Turn BS|0|combo_slug0012	Knight Slug Cln	Slug Turn BS|0|combo_slug0012	
+184	Slug Turn BS|1|combo_slug0011	Knight Slug Cln	Slug Turn BS|1|combo_slug0011	
+184	Slug Turn BS|2|combo_slug0010	Knight Slug Cln	Slug Turn BS|2|combo_slug0010	
+184	Slug Turn BS|3|combo_slug0005	Knight Slug Cln	Slug Turn BS|3|combo_slug0005	
+184	Slug Turn BS|4|combo_slug0006	Knight Slug Cln	Slug Turn BS|4|combo_slug0006	
+184	Slug Turn BS|5|combo_slug0007	Knight Slug Cln	Slug Turn BS|5|combo_slug0007	
+184	Slug Turn BS|6|combo_slug0008	Knight Slug Cln	Slug Turn BS|6|combo_slug0008	
+184	Slug Turn BS|7|combo_slug0009	Knight Slug Cln	Slug Turn BS|7|combo_slug0009	
+185	Map Update|0|sit_map_look0026	Knight	Map Update|0|sit_map_look0026	
+185	Map Update|1|sit_map_look0027	Knight	Map Update|1|sit_map_look0027	
+185	Map Update|2|sit_map_look0028	Knight	Map Update|2|sit_map_look0028	
+185	Map Update|3|sit_map_look0029	Knight	Map Update|3|sit_map_look0029	
+185	Map Update|4|sit_map_write0000	Knight	Map Update|4|sit_map_write0000	
+185	Map Update|5|sit_map_write0001	Knight	Map Update|5|sit_map_write0001	
+185	Map Update|6|sit_map_write0002	Knight	Map Update|6|sit_map_write0002	
+185	Map Update|7|sit_map_write0003	Knight	Map Update|7|sit_map_write0003	
+185	Map Update|8|sit_map_write0000	Knight	Map Update|8|sit_map_write0000	
+185	Map Update|9|sit_map_write0001	Knight	Map Update|9|sit_map_write0001	
+185	Map Update|10|sit_map_write0002	Knight	Map Update|10|sit_map_write0002	
+185	Map Update|11|sit_map_write0003	Knight	Map Update|11|sit_map_write0003	
+185	Map Update|12|sit_map_look0029	Knight	Map Update|12|sit_map_look0029	
+185	Map Update|13|sit_map_look0028	Knight	Map Update|13|sit_map_look0028	
+185	Map Update|14|sit_map_look0027	Knight	Map Update|14|sit_map_look0027	
+185	Map Update|15|sit_map_look0026	Knight	Map Update|15|sit_map_look0026	
+186	Slug Burst B|0|blocker_slug0013	Knight Slug Cln	Slug Burst B|0|blocker_slug0013	
+186	Slug Burst B|1|blocker_slug0014	Knight Slug Cln	Slug Burst B|1|blocker_slug0014	
+186	Slug Burst B|2|blocker_slug0015	Knight Slug Cln	Slug Burst B|2|blocker_slug0015	
+186	Slug Burst B|3|blocker_slug0000	Knight Slug Cln	Slug Burst B|3|blocker_slug0000	
+186	Slug Burst B|4|blocker_slug0001	Knight Slug Cln	Slug Burst B|4|blocker_slug0001	
+186	Slug Burst B|5|blocker_slug0002	Knight Slug Cln	Slug Burst B|5|blocker_slug0002	
+186	Slug Burst B|6|blocker_slug0003	Knight Slug Cln	Slug Burst B|6|blocker_slug0003	
+186	Slug Burst B|7|blocker_slug0004	Knight Slug Cln	Slug Burst B|7|blocker_slug0004	
+187	Slug Burst S|0|shroom_slug0014	Knight Slug Cln	Slug Burst S|0|shroom_slug0014	
+187	Slug Burst S|1|shroom_slug0015	Knight Slug Cln	Slug Burst S|1|shroom_slug0015	
+187	Slug Burst S|2|shroom_slug0016	Knight Slug Cln	Slug Burst S|2|shroom_slug0016	
+187	Slug Burst S|3|shroom_slug0000	Knight Slug Cln	Slug Burst S|3|shroom_slug0000	
+187	Slug Burst S|4|shroom_slug0001	Knight Slug Cln	Slug Burst S|4|shroom_slug0001	
+187	Slug Burst S|5|shroom_slug0002	Knight Slug Cln	Slug Burst S|5|shroom_slug0002	
+187	Slug Burst S|6|shroom_slug0003	Knight Slug Cln	Slug Burst S|6|shroom_slug0003	
+187	Slug Burst S|7|shroom_slug0004	Knight Slug Cln	Slug Burst S|7|shroom_slug0004	
+188	Slug Burst BS|0|combo_slug0013	Knight Slug Cln	Slug Burst BS|0|combo_slug0013	
+188	Slug Burst BS|1|combo_slug0014	Knight Slug Cln	Slug Burst BS|1|combo_slug0014	
+188	Slug Burst BS|2|combo_slug0015	Knight Slug Cln	Slug Burst BS|2|combo_slug0015	
+188	Slug Burst BS|3|combo_slug0000	Knight Slug Cln	Slug Burst BS|3|combo_slug0000	
+188	Slug Burst BS|4|combo_slug0001	Knight Slug Cln	Slug Burst BS|4|combo_slug0001	
+188	Slug Burst BS|5|combo_slug0002	Knight Slug Cln	Slug Burst BS|5|combo_slug0002	
+188	Slug Burst BS|6|combo_slug0003	Knight Slug Cln	Slug Burst BS|6|combo_slug0003	
+188	Slug Burst BS|7|combo_slug0004	Knight Slug Cln	Slug Burst BS|7|combo_slug0004	
+189	Slug Walk B|0|blocker_slug0005	Knight Slug Cln	Slug Walk B|0|blocker_slug0005	
+189	Slug Walk B|1|blocker_slug0006	Knight Slug Cln	Slug Walk B|1|blocker_slug0006	
+189	Slug Walk B|2|blocker_slug0007	Knight Slug Cln	Slug Walk B|2|blocker_slug0007	
+189	Slug Walk B|3|blocker_slug0008	Knight Slug Cln	Slug Walk B|3|blocker_slug0008	
+189	Slug Walk B|4|blocker_slug0009	Knight Slug Cln	Slug Walk B|4|blocker_slug0009	
+190	Slug Walk B Quick|0|blocker_slug0005	Knight Slug Cln	Slug Walk B Quick|0|blocker_slug0005	
+190	Slug Walk B Quick|1|blocker_slug0006	Knight Slug Cln	Slug Walk B Quick|1|blocker_slug0006	
+190	Slug Walk B Quick|2|blocker_slug0007	Knight Slug Cln	Slug Walk B Quick|2|blocker_slug0007	
+190	Slug Walk B Quick|3|blocker_slug0008	Knight Slug Cln	Slug Walk B Quick|3|blocker_slug0008	
+190	Slug Walk B Quick|4|blocker_slug0009	Knight Slug Cln	Slug Walk B Quick|4|blocker_slug0009	
+191	Slug Walk S|0|shroom_slug0005	Knight Slug Cln	Slug Walk S|0|shroom_slug0005	
+191	Slug Walk S|1|shroom_slug0006	Knight Slug Cln	Slug Walk S|1|shroom_slug0006	
+191	Slug Walk S|2|shroom_slug0007	Knight Slug Cln	Slug Walk S|2|shroom_slug0007	
+191	Slug Walk S|3|shroom_slug0008	Knight Slug Cln	Slug Walk S|3|shroom_slug0008	
+191	Slug Walk S|4|shroom_slug0009	Knight Slug Cln	Slug Walk S|4|shroom_slug0009	
+191	Slug Walk S|5|shroom_slug0010	Knight Slug Cln	Slug Walk S|5|shroom_slug0010	
+192	Slug Walk S Quick|0|shroom_slug0005	Knight Slug Cln	Slug Walk S Quick|0|shroom_slug0005	
+192	Slug Walk S Quick|1|shroom_slug0006	Knight Slug Cln	Slug Walk S Quick|1|shroom_slug0006	
+192	Slug Walk S Quick|2|shroom_slug0007	Knight Slug Cln	Slug Walk S Quick|2|shroom_slug0007	
+192	Slug Walk S Quick|3|shroom_slug0008	Knight Slug Cln	Slug Walk S Quick|3|shroom_slug0008	
+192	Slug Walk S Quick|4|shroom_slug0009	Knight Slug Cln	Slug Walk S Quick|4|shroom_slug0009	
+192	Slug Walk S Quick|5|shroom_slug0010	Knight Slug Cln	Slug Walk S Quick|5|shroom_slug0010	
+193	Sit Idle|0|sit0002	Knight	Sit Idle|0|sit0002	
+194	Slug Walk BS|0|combo_slug0005	Knight Slug Cln	Slug Walk BS|0|combo_slug0005	
+194	Slug Walk BS|1|combo_slug0006	Knight Slug Cln	Slug Walk BS|1|combo_slug0006	
+194	Slug Walk BS|2|combo_slug0007	Knight Slug Cln	Slug Walk BS|2|combo_slug0007	
+194	Slug Walk BS|3|combo_slug0008	Knight Slug Cln	Slug Walk BS|3|combo_slug0008	
+194	Slug Walk BS|4|combo_slug0009	Knight Slug Cln	Slug Walk BS|4|combo_slug0009	
+195	Slug Walk BS Quick|0|combo_slug0005	Knight Slug Cln	Slug Walk BS Quick|0|combo_slug0005	
+195	Slug Walk BS Quick|1|combo_slug0006	Knight Slug Cln	Slug Walk BS Quick|1|combo_slug0006	
+195	Slug Walk BS Quick|2|combo_slug0007	Knight Slug Cln	Slug Walk BS Quick|2|combo_slug0007	
+195	Slug Walk BS Quick|3|combo_slug0008	Knight Slug Cln	Slug Walk BS Quick|3|combo_slug0008	
+195	Slug Walk BS Quick|4|combo_slug0009	Knight Slug Cln	Slug Walk BS Quick|4|combo_slug0009	
+196	Slug Turn BS Quick|0|combo_slug0012	Knight Slug Cln	Slug Turn BS Quick|0|combo_slug0012	
+196	Slug Turn BS Quick|1|combo_slug0011	Knight Slug Cln	Slug Turn BS Quick|1|combo_slug0011	
+196	Slug Turn BS Quick|2|combo_slug0010	Knight Slug Cln	Slug Turn BS Quick|2|combo_slug0010	
+196	Slug Turn BS Quick|3|combo_slug0005	Knight Slug Cln	Slug Turn BS Quick|3|combo_slug0005	
+196	Slug Turn BS Quick|4|combo_slug0006	Knight Slug Cln	Slug Turn BS Quick|4|combo_slug0006	
+196	Slug Turn BS Quick|5|combo_slug0007	Knight Slug Cln	Slug Turn BS Quick|5|combo_slug0007	
+196	Slug Turn BS Quick|6|combo_slug0008	Knight Slug Cln	Slug Turn BS Quick|6|combo_slug0008	
+196	Slug Turn BS Quick|7|combo_slug0009	Knight Slug Cln	Slug Turn BS Quick|7|combo_slug0009	
+197	Collect SD 1 Back|0|collect_superdash0002	Knight	Collect SD 1 Back|0|collect_superdash0002	
+197	Collect SD 1 Back|1|collect_superdash0001	Knight	Collect SD 1 Back|1|collect_superdash0001	
+197	Collect SD 1 Back|2|collect_superdash0000	Knight	Collect SD 1 Back|2|collect_superdash0000	
+198	Collect StandToIdle|0|collect_superdash0002	Knight	Collect StandToIdle|0|collect_superdash0002	
+198	Collect StandToIdle|1|collect_superdash0001	Knight	Collect StandToIdle|1|collect_superdash0001	
+198	Collect StandToIdle|2|collect_superdash0000	Knight	Collect StandToIdle|2|collect_superdash0000	
+198	Collect StandToIdle|3|idle_still_020000	Knight	Collect StandToIdle|3|idle_still_020000	
+198	Collect StandToIdle|4|idle_still_020001	Knight	Collect StandToIdle|4|idle_still_020001	
+198	Collect StandToIdle|5|idle_still_020002	Knight	Collect StandToIdle|5|idle_still_020002	
+198	Collect StandToIdle|6|idle_still_020003	Knight	Collect StandToIdle|6|idle_still_020003	
+198	Collect StandToIdle|7|idle_still_020004	Knight	Collect StandToIdle|7|idle_still_020004	
+198	Collect StandToIdle|8|idle_still_020005	Knight	Collect StandToIdle|8|idle_still_020005	
+198	Collect StandToIdle|9|idle_still_020006	Knight	Collect StandToIdle|9|idle_still_020006	
+198	Collect StandToIdle|10|idle_still_020007	Knight	Collect StandToIdle|10|idle_still_020007	
+198	Collect StandToIdle|11|idle_still_020008	Knight	Collect StandToIdle|11|idle_still_020008	
+199	TurnFromBG|0|into_door0001	Knight	TurnFromBG|0|into_door0001	
+199	TurnFromBG|1|into_door0000	Knight	TurnFromBG|1|into_door0000	
+200	Map Turn|0|walk_map_turn0000	Knight	Map Turn|0|walk_map_turn0000	
+200	Map Turn|1|walk_map_turn0001	Knight	Map Turn|1|walk_map_turn0001	
+201	Exit|0|tram_leave0000	Knight	Exit|0|tram_leave0000	
+201	Exit|1|tram_leave0001	Knight	Exit|1|tram_leave0001	
+201	Exit|2|tram_leave0002	Knight	Exit|2|tram_leave0002	
+201	Exit|3|tram_leave0003	Knight	Exit|3|tram_leave0003	
+201	Exit|4|tram_leave0004	Knight	Exit|4|tram_leave0004	
+201	Exit|5|tram_leave0005	Knight	Exit|5|tram_leave0005	
+201	Exit|6|tram_leave0006	Knight	Exit|6|tram_leave0006	
+201	Exit|7|tram_leave0007	Knight	Exit|7|tram_leave0007	
+202	Exit Door To Idle|0|tram_leave0003	Knight	Exit Door To Idle|0|tram_leave0003	
+202	Exit Door To Idle|1|tram_leave0004	Knight	Exit Door To Idle|1|tram_leave0004	
+202	Exit Door To Idle|2|tram_leave0005	Knight	Exit Door To Idle|2|tram_leave0005	
+202	Exit Door To Idle|3|tram_leave0006	Knight	Exit Door To Idle|3|tram_leave0006	
+202	Exit Door To Idle|4|tram_leave0007	Knight	Exit Door To Idle|4|tram_leave0007	
+202	Exit Door To Idle|5|tram_leave0001	Knight	Exit Door To Idle|5|tram_leave0001	
+202	Exit Door To Idle|6|tram_leave0000	Knight	Exit Door To Idle|6|tram_leave0000	
+203	Super Hard Land|0|collect_normal0004	Knight	Super Hard Land|0|collect_normal0004	
+203	Super Hard Land|1|collect_normal0005	Knight	Super Hard Land|1|collect_normal0005	
+203	Super Hard Land|2|collect_normal0006	Knight	Super Hard Land|2|collect_normal0006	
+203	Super Hard Land|3|collect_normal0007	Knight	Super Hard Land|3|collect_normal0007	
+204	LookDownToIdle|0|look_down0000	Knight	LookDownToIdle|0|look_down0000	
+204	LookDownToIdle|1|idle_still_020000	Knight	LookDownToIdle|1|idle_still_020000	
+204	LookDownToIdle|2|idle_still_020001	Knight	LookDownToIdle|2|idle_still_020001	
+204	LookDownToIdle|3|idle_still_020002	Knight	LookDownToIdle|3|idle_still_020002	
+204	LookDownToIdle|4|idle_still_020003	Knight	LookDownToIdle|4|idle_still_020003	
+204	LookDownToIdle|5|idle_still_020004	Knight	LookDownToIdle|5|idle_still_020004	
+204	LookDownToIdle|6|idle_still_020005	Knight	LookDownToIdle|6|idle_still_020005	
+204	LookDownToIdle|7|idle_still_020006	Knight	LookDownToIdle|7|idle_still_020006	
+204	LookDownToIdle|8|idle_still_020007	Knight	LookDownToIdle|8|idle_still_020007	
+204	LookDownToIdle|9|idle_still_020008	Knight	LookDownToIdle|9|idle_still_020008	
+205	DG Warp Charge|0|Knight_dream_gate_enter0000	Knight Dream Gate Cln	DG Warp Charge|0|Knight_dream_gate_enter0000	
+205	DG Warp Charge|1|Knight_dream_gate_enter0001	Knight Dream Gate Cln	DG Warp Charge|1|Knight_dream_gate_enter0001	
+205	DG Warp Charge|2|Knight_dream_gate_enter0002	Knight Dream Gate Cln	DG Warp Charge|2|Knight_dream_gate_enter0002	
+205	DG Warp Charge|3|Knight_dream_gate_enter0003	Knight Dream Gate Cln	DG Warp Charge|3|Knight_dream_gate_enter0003	
+205	DG Warp Charge|4|Knight_dream_gate_enter0004	Knight Dream Gate Cln	DG Warp Charge|4|Knight_dream_gate_enter0004	
+205	DG Warp Charge|5|Knight_dream_gate_enter0005	Knight Dream Gate Cln	DG Warp Charge|5|Knight_dream_gate_enter0005	
+205	DG Warp Charge|6|Knight_dream_gate_enter0006	Knight Dream Gate Cln	DG Warp Charge|6|Knight_dream_gate_enter0006	
+205	DG Warp Charge|7|Knight_dream_gate_enter0007	Knight Dream Gate Cln	DG Warp Charge|7|Knight_dream_gate_enter0007	
+205	DG Warp Charge|8|Knight_dream_gate_enter0008	Knight Dream Gate Cln	DG Warp Charge|8|Knight_dream_gate_enter0008	
+206	DG Warp|0|Knight_dream_gate_enter0009	Knight Dream Gate Cln	DG Warp|0|Knight_dream_gate_enter0009	
+206	DG Warp|1|Knight_dream_gate_enter0010	Knight Dream Gate Cln	DG Warp|1|Knight_dream_gate_enter0010	
+206	DG Warp|2|Knight_dream_gate_enter0011	Knight Dream Gate Cln	DG Warp|2|Knight_dream_gate_enter0011	
+206	DG Warp|3|Knight_dream_gate_enter0012	Knight Dream Gate Cln		
+206	DG Warp|4|Knight_dream_gate_enter0013	Knight Dream Gate Cln		
+207	DG Warp Cancel|0|Knight_Dream_Gate_Create0002	Knight Dream Gate Cln	DG Warp Cancel|0|Knight_Dream_Gate_Create0002	
+207	DG Warp Cancel|1|Knight_Dream_Gate_Create0001	Knight Dream Gate Cln	DG Warp Cancel|1|Knight_Dream_Gate_Create0001	
+207	DG Warp Cancel|2|Knight_Dream_Gate_Create0000	Knight Dream Gate Cln	DG Warp Cancel|2|Knight_Dream_Gate_Create0000	
+208	DG Warp In|0|Knight_dream_gate_enter0013	Knight Dream Gate Cln		
+208	DG Warp In|1|Knight_dream_gate_enter0012	Knight Dream Gate Cln		
+208	DG Warp In|2|Knight_dream_gate_enter0011	Knight Dream Gate Cln	DG Warp In|2|Knight_dream_gate_enter0011	
+208	DG Warp In|3|Knight_dream_gate_enter0010	Knight Dream Gate Cln	DG Warp In|3|Knight_dream_gate_enter0010	
+208	DG Warp In|4|Knight_dream_gate_enter0009	Knight Dream Gate Cln	DG Warp In|4|Knight_dream_gate_enter0009	
+208	DG Warp In|5|Knight_dream_gate_enter0002	Knight Dream Gate Cln	DG Warp In|5|Knight_dream_gate_enter0002	
+209	Surface InToIdle|0|water_enter_to_idle0000	Knight	Surface InToIdle|0|water_enter_to_idle0000	
+209	Surface InToIdle|1|water_enter_to_idle0001	Knight	Surface InToIdle|1|water_enter_to_idle0001	
+209	Surface InToIdle|2|water_enter_to_idle0002	Knight	Surface InToIdle|2|water_enter_to_idle0002	
+209	Surface InToIdle|3|water_enter_to_idle0003	Knight	Surface InToIdle|3|water_enter_to_idle0003	
+209	Surface InToIdle|4|water_enter_to_idle0004	Knight	Surface InToIdle|4|water_enter_to_idle0004	
+209	Surface InToIdle|5|water_enter_to_idle0005	Knight	Surface InToIdle|5|water_enter_to_idle0005	
+209	Surface InToIdle|6|water_enter_to_idle0006	Knight	Surface InToIdle|6|water_enter_to_idle0006	
+209	Surface InToIdle|7|water_surface_idle0000	Knight	Surface InToIdle|7|water_surface_idle0000	
+209	Surface InToIdle|8|water_surface_idle0001	Knight	Surface InToIdle|8|water_surface_idle0001	
+209	Surface InToIdle|9|water_surface_idle0002	Knight	Surface InToIdle|9|water_surface_idle0002	
+209	Surface InToIdle|10|water_surface_idle0003	Knight	Surface InToIdle|10|water_surface_idle0003	
+209	Surface InToIdle|11|water_surface_idle0004	Knight	Surface InToIdle|11|water_surface_idle0004	
+209	Surface InToIdle|12|water_surface_idle0005	Knight	Surface InToIdle|12|water_surface_idle0005	
+210	Surface InToSwim|0|water_enter_to_idle0002	Knight	Surface InToSwim|0|water_enter_to_idle0002	
+210	Surface InToSwim|1|water_enter_to_idle0003	Knight	Surface InToSwim|1|water_enter_to_idle0003	
+210	Surface InToSwim|2|water_enter_to_idle0004	Knight	Surface InToSwim|2|water_enter_to_idle0004	
+210	Surface InToSwim|3|water_enter_to_idle0005	Knight	Surface InToSwim|3|water_enter_to_idle0005	
+210	Surface InToSwim|4|water_surface_swim0000	Knight	Surface InToSwim|4|water_surface_swim0000	
+210	Surface InToSwim|5|water_surface_swim0001	Knight	Surface InToSwim|5|water_surface_swim0001	
+210	Surface InToSwim|6|water_surface_swim0002	Knight	Surface InToSwim|6|water_surface_swim0002	
+210	Surface InToSwim|7|water_surface_swim0003	Knight	Surface InToSwim|7|water_surface_swim0003	
+210	Surface InToSwim|8|water_surface_swim0004	Knight	Surface InToSwim|8|water_surface_swim0004	
+211	Sprint|0|Knight_idle_to_sprint0000	Knight Dream Gate Cln	Sprint|0|Knight_idle_to_sprint0000	
+211	Sprint|1|Knight_idle_to_sprint0001	Knight Dream Gate Cln	Sprint|1|Knight_idle_to_sprint0001	
+211	Sprint|2|Knight_idle_to_sprint0002	Knight Dream Gate Cln	Sprint|2|Knight_idle_to_sprint0002	
+211	Sprint|3|Knight_idle_to_sprint0003	Knight Dream Gate Cln	Sprint|3|Knight_idle_to_sprint0003	
+211	Sprint|4|knight_sprint0000	Knight Dream Gate Cln	Sprint|4|knight_sprint0000	
+211	Sprint|5|knight_sprint0001	Knight Dream Gate Cln	Sprint|5|knight_sprint0001	
+211	Sprint|6|knight_sprint0002	Knight Dream Gate Cln	Sprint|6|knight_sprint0002	
+211	Sprint|7|knight_sprint0003	Knight Dream Gate Cln	Sprint|7|knight_sprint0003	
+211	Sprint|8|knight_sprint0004	Knight Dream Gate Cln	Sprint|8|knight_sprint0004	
+211	Sprint|9|knight_sprint0005	Knight Dream Gate Cln	Sprint|9|knight_sprint0005	
+212	Look At King|0|knight_challenge0000	Knight		
+212	Look At King|1|knight_challenge0001	Knight		
+213	Spike Death Antic|0|spike_death000	Knight	Spike Death Antic|0|spike_death000	

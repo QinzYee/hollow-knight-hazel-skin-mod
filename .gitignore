@@ -14,3 +14,10 @@ result_show/
 # Python 缓存
 __pycache__/
 *.pyc
+
+# 本机助手、存档恢复与离线检查的临时程序
+.workbuddy/
+herrah_recovery_*/
+*.exe
+*.pdb
+*.log

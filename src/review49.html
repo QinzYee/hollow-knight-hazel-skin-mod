@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><title>灰泽满 · Test 49</title>
+<style>body{background:#111a2b;color:#eef4fc;font:16px "Microsoft YaHei";max-width:800px;margin:24px auto}header,section{display:flex;align-items:center;justify-content:space-between}b{font-size:22px}button{font:inherit;color:inherit;background:#25354e;border:1px solid #556981;padding:6px 11px;border-radius:6px;cursor:pointer}canvas{margin:18px 0}small{color:#abc1da}</style>
+<header><b>奶油樱桃绿冻　<small>Test 49</small></b><div><button onclick="play=!play;this.textContent=play?'暂停':'播放'">暂停</button> <button onclick="slow=!slow;this.textContent=slow?'恢复原速':'慢放'">慢放</button> <button onclick="flip=!flip">反向</button> <button onclick="bg=(bg+1)%3">背景</button></div></header>
+<canvas width="800" height="488"></canvas>
+<section><small>左侧为原版，右侧读取实装图集　·　每帧 50 毫秒</small><button onclick="play=false;document.querySelector('button').textContent='播放';n++">下一帧 →</button></section>
+<script>
+let clips=DATA,play=true,slow=false,flip=false,bg=0,n=0,last=0;
+const g=document.querySelector('canvas').getContext('2d');
+function picture(src){let im=new Image;im.src=src;return im}
+const atlas=picture('PACKED'),original=clips.map(c=>c.frames.map(f=>picture('../../../art/original-vfx/'+f.file)));
+function tick(t){
+ if(play&&t-last>=(slow?200:50)){n++;last=t-(t-last)%(slow?200:50)}
+ g.fillStyle=['#465670','#151c33','#a1b2bd'][bg];g.fillRect(0,0,800,488);
+ g.fillStyle='#24324a';g.fillRect(0,0,800,48);g.fillRect(0,268,800,2);g.fillRect(0,0,68,488);
+ g.font='bold 17px Microsoft YaHei';g.textAlign='center';g.fillStyle='#eee';g.fillText('原版',251,30);g.fillStyle='#acead9';g.fillText('灰泽满',617,30);
+ clips.forEach((c,k)=>{
+ let i=n%c.frames.length,j=i+4*k,y=48+k*220;
+ let [l,b,r,u]=c.frames[i].worldBounds;
+ g.fillStyle='white';g.fillText(k?'黑波':'白波',34,y+96);g.fillText('0'+i,34,y+126);
+ for(let a=0;a<2;a++){
+ g.save();g.translate(251+366*a,y+122);g.scale(flip?-1:1,1);
+ if(a)g.drawImage(atlas,j%5*360,Math.floor(j/5)*200,360,200,-180,-112,360,200);
+ else g.drawImage(original[k][i],l*64,-u*64,(r-l)*64,(u-b)*64);
+ g.restore()
+ }
+ });requestAnimationFrame(tick)
+}
+Promise.all([atlas,...original.flat()].map(im=>im.decode())).then(()=>requestAnimationFrame(tick))
+</script>

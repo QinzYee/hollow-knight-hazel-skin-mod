@@ -17,10 +17,12 @@ namespace HazelKnight
         private readonly List<Renderer> destroyed = new List<Renderer>();
         private Texture2D mintAtlas, neutralAtlas, shadowAtlas;
 
-        internal QuakeVfx(string directory)
+        private readonly Func<string, bool> preserve;
+        internal QuakeVfx(string directory, Func<string, bool> preserve = null)
         {
             try
             {
+                this.preserve = preserve;
                 mintAtlas = Load(directory, "GreenJellyQuake.png");
                 neutralAtlas = Load(directory, "GreenJellyQuakeNeutral.png");
                 shadowAtlas = Load(directory, "GreenJellyQuakeShadow.png");
@@ -77,6 +79,7 @@ namespace HazelKnight
                 case "Q1 Pillar": neutral = true; prefix = "quake_impact_02"; break;
                 case "Q Pillar": neutral = true; prefix = "quake_lvl2_short_blast"; break;
                 case "Impact 1": case "Impact 2":
+                    if (active.preserve != null) return; // 1.0 leaves Sharp Shadow alone.
                     var parent = target.transform.parent;
                     if (parent == null || (parent.name != "Sharp Shadow Impact" &&
                         parent.name != "Sharp Shadow Impact(Clone)")) return;
@@ -88,6 +91,11 @@ namespace HazelKnight
 
             var renderer = __instance.GetComponent<Renderer>();
             if (renderer == null) return;
+            if (active.preserve != null && active.preserve(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name))
+            {
+                active.RestoreTexture(renderer);
+                return;
+            }
             var collection = __instance.Collection;
             var definition = __instance.CurrentSprite;
             var name = definition == null ? null : definition.name;
