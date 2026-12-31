@@ -21,3 +21,5 @@ herrah_recovery_*/
 *.exe
 *.pdb
 *.log
+
+dist_integrated/

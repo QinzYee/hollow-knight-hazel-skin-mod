@@ -34,7 +34,11 @@ namespace HazelKnight
 #endif
             var bytes = File.ReadAllBytes(Path.Combine(directory,cloak ? "ShadeCloak.png" : "Arrival.png"));
             atlas = new Texture2D(2,2,TextureFormat.RGBA32,false);
-            if (!ImageConversion.LoadImage(atlas,bytes,true) || atlas.width != columns*(width+4) || atlas.height != 5*(height+4))
+            int rows=5;
+#if SHADE81
+            if(cloak) rows=6;
+#endif
+            if (!ImageConversion.LoadImage(atlas,bytes,true) || atlas.width != columns*(width+4) || atlas.height != rows*(height+4))
             {
                 UnityEngine.Object.Destroy(atlas);
                 throw new InvalidDataException("Bad arrival atlas");

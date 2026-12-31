@@ -78,7 +78,16 @@ namespace HazelKnight
             private string last;
             private readonly MaterialPropertyBlock block=new MaterialPropertyBlock();
             private readonly Color32[] colors=new Color32[4];
-            internal void Display(Texture2D texture,string key,Pose p)
+#if ENCOUNTERS
+            internal void DisplayOriginalMesh(Texture2D texture,string key)
+            {
+                var filter=source.GetComponent<MeshFilter>();
+                if(filter==null || filter.sharedMesh==null) { Restore(); return; }
+                Display(texture,key,default(Pose),true);
+                visual.GetComponent<MeshFilter>().sharedMesh=filter.sharedMesh;
+            }
+#endif
+            internal void Display(Texture2D texture,string key,Pose p,bool originalMesh=false)
             {
                 if(visual==null)
                 {
@@ -92,8 +101,10 @@ namespace HazelKnight
                     visual.receiveShadows=false;
                     last=null;
                 }
-                if(last!=key)
+                if(originalMesh) last=null;
+                else if(last!=key)
                 {
+                    visual.GetComponent<MeshFilter>().sharedMesh=quad;
                     float l=-p.AnchorX/64f,r=(p.Width-p.AnchorX)/64f;
                     float t=p.AnchorY/64f,b=(p.AnchorY-p.Height)/64f;
                     quad.vertices=new[]{new Vector3(l,b,0),new Vector3(r,b,0),new Vector3(r,t,0),new Vector3(l,t,0)};
@@ -112,7 +123,7 @@ namespace HazelKnight
                 block.SetTexture("_MainTex",texture);
                 visual.SetPropertyBlock(block);
                 for(int i=0;i<4;i++)colors[i]=sprite.color;
-                quad.colors32=colors;
+                if(!originalMesh)quad.colors32=colors;
                 visual.enabled=true;
                 source.forceRenderingOff=true;
                 hiding=true;

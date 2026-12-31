@@ -42,6 +42,21 @@ class CheckMagic46 {
             if(parts[0]!="Look At King")lift++;
         }
     }
+    int seated=0;
+    foreach(var line in File.ReadAllLines("docs/v1.0/audit62/live.csv")){
+        var f=line.Split(',');
+        if(f[0]!="sharedassets13.assets" || f[1]!="119" || (f[2]!="21" && f[2]!="22"))continue;
+        foreach(var scene in new[]{"Room_nailmaster","Crossroads_50","Ruins_Bathhouse"}){
+            var a=FrameRule.CutsceneActor(scene);
+            Check(FrameRule.SitSlot(scene,a,"Quirrel",f[7])==seated,line);
+            Check(FrameRule.SitSlot(scene,"Quirrel","Quirrel",f[7])<0 && FrameRule.SitSlot("Town",a,"Quirrel",f[7])<0 &&
+              FrameRule.SitSlot(scene,a,"Knight",f[7])<0 && FrameRule.SitSlot(scene,a,"Quirrel","knight_sit014")<0 &&
+              FrameRule.SitSlot(scene,a,"Quirrel","quirrel_idle000")<0,line);
+        }
+        seated++;
+    }
+    Check(seated==14,"sit");
+    Console.WriteLine("Special sit: 14 frames x 3 scenes, negative cases passed.");
     Check(lift==30,"lift coverage");
     Check(count==39,"magic count");
     File.WriteAllLines(args[1],lines);

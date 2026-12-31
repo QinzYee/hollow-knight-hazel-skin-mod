@@ -30,6 +30,12 @@ namespace HazelKnight {
                 string[] f=line.Split(',');
                 int id=int.Parse(f[7].Substring(f[7].Length-3)), pos=int.Parse(f[3]);
                 int slot=ArrivalRule.CloakSlot("Abyss_10","Knight Dummy",f[2],f[5],f[7],pos,false);
+#if SHADE81
+                if(id==25 || id==30){
+                    Require(slot==(id==25?25:26));cloakFrames++;
+                    Require(ArrivalRule.CloakSlot("Abyss_10","Knight Dummy",f[2],f[5],f[7],pos+1,false)<0);
+                } else
+#endif
                 if(id>=19 && id<=30){ Require(slot<0);kept++; }
                 else { Require(slot==(id<=5 ? id-1 : id<=18 ? id-4 : id-16));cloakFrames++; }
                 Require(ArrivalRule.CloakSlot("Dream_Abyss","Knight Dummy",f[2],f[5],f[7],pos,false)<0);
@@ -37,7 +43,11 @@ namespace HazelKnight {
                 Require(ArrivalRule.CloakSlot("Abyss_10","Knight Dummy","Other",f[5],f[7],pos,false)<0);
                 Require(ArrivalRule.CloakSlot("Abyss_10","Knight Dummy",f[2],f[5],"other",pos,false)<0);
             }
+#if SHADE81
+            Require(cloakFrames==28 && kept==10);
+#else
             Require(cloakFrames==26 && kept==12);
+#endif
             int shriek=0, native=0;
             foreach(string line in frames) {
                 if(!line.StartsWith("15,"))continue;
@@ -53,7 +63,7 @@ namespace HazelKnight {
             }
             Require(shriek==3 && native==23);
             Console.WriteLine("Shriek: 3 custom, 23 native, scene/actor/frame guards OK.");
-            Console.WriteLine("Cloak: 26 custom, 12 native, other scenes and protected actors excluded.");
+            Console.WriteLine("Cloak: {0} custom, {1} native, other scenes and protected actors excluded.",cloakFrames,kept);
             Console.WriteLine("Arrival: 26 frame indices, 24 character slots, two flashes. Blocked, interrupted and unrelated clips rejected.");
         }
     }

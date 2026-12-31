@@ -23,7 +23,6 @@ namespace HazelKnight
         private bool hiddenOrbs, oldOrbVisibility;
         private readonly Renderer[] normal = new Renderer[2];
         private readonly Material[] previous = new Material[2];
-        private readonly int[] layers = new int[2], orders = new int[2];
 
         private static Renderer Child(Transform parent, string path)
         {
@@ -61,16 +60,11 @@ namespace HazelKnight
                 if (r.sharedMaterial != jelly)
                 {
                     if (r.sharedMaterial == null) continue;
-                    if (previous[i] == null)
-                    {
-                        layers[i] = r.sortingLayerID;
-                        orders[i] = r.sortingOrder;
-                    }
+                    // Scr Heads uses the native spell layer, Scr Base the world
+                    // layer. Negative hero-relative orders put both behind props.
                     previous[i] = r.sharedMaterial;
                     r.sharedMaterial = jelly;
                 }
-                r.sortingLayerID = player.sortingLayerID;
-                r.sortingOrder = player.sortingOrder - 1 - i;
             }
             // New sprite frames already carry their own droplets. Keep the
             // white orb emitter running but suppress its renderer only.
@@ -82,6 +76,26 @@ namespace HazelKnight
             }
             else if (!allow) RestoreOrbs();
         }
+
+#if ORDER88
+        // Keep both emitters at their native scene depth. Only the painted
+        // white column intersects the player. The caller resets the visual
+        // from the native renderer every frame before applying this override.
+        internal void OrderHero(Renderer visual)
+        {
+            Renderer head = normal[0];
+            if (head == null || jelly == null || !head.enabled || head.forceRenderingOff ||
+                !head.gameObject.activeInHierarchy || head.sharedMaterial != jelly) return;
+            int headLayer = head.sortingLayerID;
+            int heroLayer = visual.sortingLayerID;
+            int heroPriority = SortingLayer.GetLayerValueFromID(heroLayer);
+            int headPriority = SortingLayer.GetLayerValueFromID(headLayer);
+            if (heroPriority > headPriority ||
+                (heroPriority == headPriority && visual.sortingOrder > head.sortingOrder)) return;
+            visual.sortingLayerID = headLayer;
+            visual.sortingOrder = head.sortingOrder + 1;
+        }
+#endif
 
         private void RestoreOrbs()
         {
@@ -95,8 +109,6 @@ namespace HazelKnight
             if (r != null && previous[i] != null)
             {
                 if (r.sharedMaterial == jelly) r.sharedMaterial = previous[i];
-                r.sortingLayerID = layers[i];
-                r.sortingOrder = orders[i];
             }
             previous[i] = null;
         }

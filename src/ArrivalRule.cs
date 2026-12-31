@@ -17,6 +17,10 @@ namespace HazelKnight
         {
             if (protect || scene!="Abyss_10" || actor!="Knight Dummy" ||
                 collection!="Shadow Dash Collect Cln" || frame<0) return -1;
+#if SHADE81
+            if(clip=="Emerge 2" && frame==3 && sprite=="collect_shadow_dash025")return 25;
+            if(clip=="Emerge 2" && frame==8 && sprite=="collect_shadow_dash030")return 26;
+#endif
             int id;
             switch(clip)
             {

@@ -14,8 +14,8 @@ class CheckAll45 {
   var seen=new HashSet<string>();
   var report=new List<string>{"slot\tkey\tcollection\tresolved\tactor"};
   int held=0,death=0,extra=0;
-  foreach(var line in File.ReadAllLines("docs/v1.0/frames.csv")){
-   var f=line.Split(',');if(f[0]!="20600")continue;
+  foreach(var line in File.ReadAllLines(args.Length>2 ? args[2] : "docs/v1.0/frames.csv")){
+   var f=line.Split(',');if(f[0]!=(args.Length>2 ? "19580" : "20600"))continue;
    string n=f[2],s=f[7],c=f[5],key=n+"|"+f[3]+"|"+s,actor;
    int i=int.Parse(f[3]);
    string hit=rule.Resolve(poses,c,n,i,0,false,s,false);
@@ -25,7 +25,13 @@ class CheckAll45 {
     Check(rule.Resolve(poses,c,n,i+1,i+1,true,s,false)==key,"end "+key);
     if(n!="Walljump"){
      var delayed=rule.Resolve(poses,c,n,-1,0,false,s,false);
-     Check(delayed!=null && poses[delayed]==poses[key],"delay "+key);held++;
+     // The five recovery frames share one tk2d sprite. Without a valid
+     // frame index the last held pose is the only stable fallback.
+     if((n=="Shadow Dash Down" || n=="Shadow Dash Down Sharp") && i>=6 && poses[n+"|6|"+s]!=poses[n+"|10|"+s]){
+      Check(delayed==n+"|10|shadow_dash_down0006","hold "+key);
+      Check(rule.Resolve(poses,c,n,11,11,true,s,false)==delayed,"once "+key);
+     }else Check(delayed!=null && poses[delayed]==poses[key],"delay "+key);
+     held++;
     }
    }else if(hit!=null){Console.WriteLine("fallback "+key);extra++;}
    if(actors.TryGetValue(n,out actor)){

@@ -9,7 +9,55 @@ using UnitySceneManager = UnityEngine.SceneManagement.SceneManager;
 
 namespace HazelKnight
 {
-#if STORY63
+#if ORDER88
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.88")]
+#elif WINGS87
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.87")]
+#elif WINGS86
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.86")]
+#elif DOTS85
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.85")]
+#elif WAKE84
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.84")]
+#elif SCREAM83
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.83")]
+#elif DASH82
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.82")]
+#elif SHADE81
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.81")]
+#elif SEAM80
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.80")]
+#elif FINAL79
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.79")]
+#elif MORPH78
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.78")]
+#elif ENCOUNTERS
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.77")]
+#elif DASH76
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.76")]
+#elif DASH74
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.74")]
+#elif DASH73
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.73")]
+#elif HAIR72
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.72")]
+#elif CLIP71
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.71")]
+#elif CLIP70
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.70")]
+#elif DEPTH69
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.69")]
+#elif BIRTH68
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.68")]
+#elif INK67
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.67")]
+#elif WEB66
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.66")]
+#elif SIT65
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.65")]
+#elif SIT64
+    [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.64")]
+#elif STORY63
     [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.63")]
 #elif ROAR62
     [BepInPlugin("hazel.knight.skin", "Hazel Knight", "1.0.0.62")]
@@ -86,6 +134,12 @@ namespace HazelKnight
             try { scream = new ScreamVfx(Path.GetDirectoryName(Info.Location), PreserveScene); }
             catch (Exception error) { Logger.LogError(error); }
         }
+#if DOTS85
+        private readonly DashDots dots = new DashDots();
+#if WINGS86 || WINGS87
+        private readonly JumpWings jumpWings = new JumpWings();
+#endif
+#endif
         private HeroController hero;
         private tk2dSprite originalSprite;
         private tk2dSpriteAnimator animator;
@@ -131,6 +185,10 @@ namespace HazelKnight
 
         private void LateUpdate()
         {
+#if ENCOUNTERS
+            try { UpdateEncounters(); }
+            catch (Exception error) { ReleaseEncounters(); Logger.LogError(error); }
+#endif
 #if BOLT49
             if (bolts != null)
             {
@@ -146,6 +204,14 @@ namespace HazelKnight
             catch(Exception error) { ReleaseAcquire(); Logger.LogError(error); }
 #endif
 #if MAGIC46
+#if WEB66
+#if BIRTH68
+            try { UpdateBirth(); }
+            catch(Exception error) { ReleaseBirth(); Logger.LogError(error); }
+#endif
+            try { UpdateWeb(); }
+            catch(Exception error) { ReleaseWeb(); Logger.LogError(error); }
+#endif
             try { UpdateMagic(); }
             catch(Exception error) { ReleaseMagic(); Logger.LogError(error); }
 #endif
@@ -187,6 +253,12 @@ namespace HazelKnight
                 if (currentHero != null) Attach(currentHero);
             }
             if (replacement == null) return;
+#if DOTS85
+            dots.Tick(!PreserveScene(UnitySceneManager.GetActiveScene().name));
+#if WINGS86 || WINGS87
+            jumpWings.Tick(!PreserveScene(UnitySceneManager.GetActiveScene().name));
+#endif
+#endif
             if (scream != null) scream.UpdateNormal(originalRenderer);
 
             var clip = animator.CurrentClip;
@@ -207,6 +279,18 @@ namespace HazelKnight
                 valid ? animator.CurrentFrame : -1, valid ? clip.frames.Length : 0,
                 valid && clip.wrapMode == tk2dSpriteAnimationClip.WrapMode.Once, definition.name, false);
             Pose pose;
+#if WAKE84
+            // Keep the current silhouette and its native pivots, including motion blur.
+            // Only the white streaks of unmapped void cels take the mint tint.
+            if (key == null && valid && !PreserveScene(scene) && collection.spriteCollectionName=="Knight" &&
+                IsVoidDash(clip.name,definition.name) && ShowVoidDash(sourceMaterial,definition.name)) return;
+            if (showingVoid) {
+                showingVoid=false;
+                replacement.sharedMaterial=material;
+                mesh.triangles=new[]{0,3,1,2,3,0};
+                lastKey=null;
+            }
+#endif
             if (key == null ||
                 !poses.TryGetValue(key, out pose))
             {
@@ -228,6 +312,9 @@ namespace HazelKnight
             if (key != lastKey) { SetGeometry(pose); lastKey = key; }
             replacement.sortingLayerID = originalRenderer.sortingLayerID;
             replacement.sortingOrder = originalRenderer.sortingOrder;
+#if ORDER88
+            if (scream != null) scream.OrderHero(replacement);
+#endif
             replacement.gameObject.layer = originalRenderer.gameObject.layer;
             originalRenderer.GetPropertyBlock(properties);
             properties.SetTexture("_MainTex", atlas);
@@ -242,9 +329,59 @@ namespace HazelKnight
             }
             SetVisible(true);
         }
+#if WAKE84
+        private bool showingVoid;
+        private static bool IsVoidDash(string clip,string sprite)
+        {
+            if (String.IsNullOrEmpty(sprite)) return false;
+            if (clip=="Shadow Dash" || clip=="Shadow Dash Sharp")
+                return sprite.StartsWith("shadow_dash0",StringComparison.Ordinal) ||
+                       sprite.StartsWith("sharp_shade_dash_front",StringComparison.Ordinal);
+            if (clip=="Shadow Dash Down" || clip=="Shadow Dash Down Sharp")
+                return (sprite.StartsWith("shadow_dash_down",StringComparison.Ordinal) && sprite!="shadow_dash_down0006") ||
+                       sprite.StartsWith("sharp_shade_down_dash",StringComparison.Ordinal);
+            return false;
+        }
+        private bool ShowVoidDash(Material source,string sprite)
+        {
+            if (!showingVoid || lastKey!=sprite) {
+                var filter=originalRenderer.GetComponent<MeshFilter>();
+                var native=filter==null ? null : filter.sharedMesh;
+                if (native==null || !native.isReadable || native.vertexCount!=4) return false;
+                mesh.vertices=native.vertices;
+                mesh.uv=native.uv;
+                mesh.triangles=native.triangles;
+                mesh.bounds=native.bounds;
+                lastKey=sprite;
+            }
+            showingVoid=true;
+            replacement.sharedMaterial=source;
+            replacement.sortingLayerID=originalRenderer.sortingLayerID;
+            replacement.sortingOrder=originalRenderer.sortingOrder;
+#if ORDER88
+            if (scream != null) scream.OrderHero(replacement);
+#endif
+            replacement.gameObject.layer=originalRenderer.gameObject.layer;
+            originalRenderer.GetPropertyBlock(properties);
+            replacement.SetPropertyBlock(properties);
+            lastColor=originalSprite.color * new Color(0.65f,1f,0.84f,1f);
+            for(int i=0;i<colors.Length;i++) colors[i]=lastColor;
+            mesh.colors32=colors;
+            SetVisible(true);
+            return true;
+        }
+#endif
         private void Attach(HeroController currentHero)
         {
             hero = currentHero;
+#if DOTS85
+            try { dots.Bind(hero.transform); }
+            catch(Exception ex) { dots.Dispose(); Logger.LogWarning(ex); }
+#if WINGS86 || WINGS87
+            try { jumpWings.Bind(hero); }
+            catch(Exception ex) { jumpWings.Dispose(); Logger.LogWarning(ex); }
+#endif
+#endif
 #if SLASH50
             if (bolts!=null) bolts.WatchAttacks(hero);
 #endif
@@ -302,6 +439,15 @@ namespace HazelKnight
 
         private void ReleaseHero()
         {
+#if WAKE84
+            showingVoid=false;
+#endif
+#if DOTS85
+            dots.Dispose();
+#if WINGS86 || WINGS87
+            jumpWings.Dispose();
+#endif
+#endif
             if (scream != null) scream.UnbindNormal();
             if (hidingOriginal && originalRenderer != null) originalRenderer.forceRenderingOff = false;
             hidingOriginal = false;
@@ -320,6 +466,10 @@ namespace HazelKnight
         }
         private void OnDisable()
         {
+#if ENCOUNTERS
+            ReleaseEncounters();
+            encounterScene = -1;
+#endif
 #if BOLT49
             if (bolts != null) bolts.Dispose();
             bolts=null;
@@ -335,6 +485,14 @@ namespace HazelKnight
 #if MAGIC46
             ReleaseMagic();
             magicHandle=-1;
+#if WEB66
+            ReleaseWeb();
+            webHandle=-1;
+#if BIRTH68
+            ReleaseBirth();
+            birthHandle=-1;
+#endif
+#endif
 #endif
 #if DEATH45
             StopDeaths();
@@ -368,6 +526,9 @@ namespace HazelKnight
         }
     }
 }
+
+
+
 
 
 

@@ -16,6 +16,9 @@ namespace HazelKnight
             new Dictionary<Renderer, MaterialPropertyBlock>();
         private readonly List<Renderer> destroyed = new List<Renderer>();
         private Texture2D mintAtlas, neutralAtlas, shadowAtlas;
+#if WAKE84
+        private Texture2D wakeAtlas;
+#endif
 
         private readonly Func<string, bool> preserve;
         internal QuakeVfx(string directory, Func<string, bool> preserve = null)
@@ -26,6 +29,9 @@ namespace HazelKnight
                 mintAtlas = Load(directory, "GreenJellyQuake.png");
                 neutralAtlas = Load(directory, "GreenJellyQuakeNeutral.png");
                 shadowAtlas = Load(directory, "GreenJellyQuakeShadow.png");
+#if WAKE84
+                wakeAtlas = Load(directory, "ShadowWake.png",4096);
+#endif
                 harmony.Patch(AccessTools.DeclaredMethod(typeof(tk2dSprite), "UpdateMaterial"),
                     postfix: new HarmonyMethod(AccessTools.DeclaredMethod(typeof(QuakeVfx), "AfterMaterial")));
                 active = this;
@@ -37,11 +43,11 @@ namespace HazelKnight
             }
         }
 
-        private static Texture2D Load(string directory, string filename)
+        private static Texture2D Load(string directory, string filename, int size = 2048)
         {
             var contents = File.ReadAllBytes(Path.Combine(directory, filename));
             var texture = new Texture2D(2, 2, TextureFormat.RGBA32, false) { name = filename };
-            if (!ImageConversion.LoadImage(texture, contents, true) || texture.width != 2048 || texture.height != 2048)
+            if (!ImageConversion.LoadImage(texture, contents, true) || texture.width != size || texture.height != size)
             {
                 UnityEngine.Object.Destroy(texture);
                 throw new InvalidDataException("Invalid " + filename);
@@ -60,6 +66,7 @@ namespace HazelKnight
                 objectName = objectName.Substring(0, objectName.Length - 7);
             string prefix;
             bool neutral = false;
+            bool wake = false;
             var atlas = active.mintAtlas;
             // The player pillars temporarily detach when they strike a surface.
             // Their object names, sprite collections and prefixes differ from Shade effects.
@@ -78,8 +85,17 @@ namespace HazelKnight
                 case "Q Mega": neutral = true; prefix = "quake_lvl2_blast_02"; break;
                 case "Q1 Pillar": neutral = true; prefix = "quake_impact_02"; break;
                 case "Q Pillar": neutral = true; prefix = "quake_lvl2_short_blast"; break;
+#if WAKE84
+                case "Shadow Burst": case "Shadow Burst Down":
+                    wake = true;
+                    atlas = active.wakeAtlas;
+                    prefix = "shadow_dash_trail";
+                    break;
+#endif
                 case "Impact 1": case "Impact 2":
-                    if (active.preserve != null) return; // 1.0 leaves Sharp Shadow alone.
+#if !WAKE84
+                    if (active.preserve != null) return;
+#endif
                     var parent = target.transform.parent;
                     if (parent == null || (parent.name != "Sharp Shadow Impact" &&
                         parent.name != "Sharp Shadow Impact(Clone)")) return;
@@ -100,7 +116,7 @@ namespace HazelKnight
             var definition = __instance.CurrentSprite;
             var name = definition == null ? null : definition.name;
             if (collection != null && name != null &&
-                collection.spriteCollectionName == (neutral ? "Spell Effects Neutral" : "Spell Effects") &&
+                collection.spriteCollectionName == (wake ? "Knight" : neutral ? "Spell Effects Neutral" : "Spell Effects") &&
                 name.StartsWith(prefix, StringComparison.Ordinal))
                 active.SetTexture(renderer, neutral ? active.neutralAtlas : atlas);
             else
@@ -134,7 +150,11 @@ namespace HazelKnight
             if (renderer == null || !originals.TryGetValue(renderer, out original)) return;
             renderer.GetPropertyBlock(properties);
             var current = properties.GetTexture(MainTex);
-            if (current == mintAtlas || current == neutralAtlas || current == shadowAtlas)
+            if (current == mintAtlas || current == neutralAtlas || current == shadowAtlas
+#if WAKE84
+                || current == wakeAtlas
+#endif
+                )
                 renderer.SetPropertyBlock(original.isEmpty ? null : original);
         }
 
@@ -144,6 +164,9 @@ namespace HazelKnight
             harmony.UnpatchSelf();
             foreach (var renderer in originals.Keys) RestoreTexture(renderer);
             originals.Clear();
+#if WAKE84
+            if (wakeAtlas != null) UnityEngine.Object.Destroy(wakeAtlas);
+#endif
             if (mintAtlas != null) UnityEngine.Object.Destroy(mintAtlas);
             if (neutralAtlas != null) UnityEngine.Object.Destroy(neutralAtlas);
             if (shadowAtlas != null) UnityEngine.Object.Destroy(shadowAtlas);

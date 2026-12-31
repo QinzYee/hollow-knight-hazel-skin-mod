@@ -302,6 +302,9 @@ def draw_head(im,pose,lag,depth=1,yaw=None):
             theta=math.radians(40+yaw)
             root=24.8*math.cos(theta)
             height=-7+4*(math.sin(theta)-.643)
+        if view=='dive':
+            # Looking down exposes the tie above the near horn.
+            root,height=17,-24
         rig.bone(im,hair,(642,722),loc(root,height),(ca,sa),(-sa,ca))
     if view not in ('side','rear','tumble','roll_far','roll_front'):lock()
     # Grips emerge from under the coat. Keep the chest and hair clear.
@@ -329,7 +332,11 @@ def draw_head(im,pose,lag,depth=1,yaw=None):
              (-1,-45.4),(-4,-51),(2,-49),(7,-42),(9,-33),(8,-26),(4,-17),(1,-13)]
         return [(base+bend*u,-16+(v+16)*depth) for u,v in pts]
     paths=[face(21)]
-    if view=='roll_far':
+    if view=='dive':
+        # Foreshortened from above, the tips project outside the temples.
+        paths.append([(-18,-14),(-26,-16),(-29,-23),(-34,-20),(-35,-11),(-31,-6),(-22,-3)])
+        paths.append([(17,-15),(23,-20),(23,-25),(29,-21),(30,-12),(24,-6),(18,-6)])
+    elif view=='roll_far':
         paths.append(antler(1))
     elif view=='sky':
         # Screen-left horn recedes behind the top of the skull.

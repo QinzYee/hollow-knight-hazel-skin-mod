@@ -60,9 +60,14 @@ namespace HazelKnight
                 (byte)(light + blue / 15), color.a);
         }
 
-        private static Texture2D RecolorAtlas(Texture2D source)
+        internal static Texture2D RecolorAtlas(Texture2D source)
         {
-            var copy = new Texture2D(source.width, source.height, TextureFormat.RGBA32, false, !source.isDataSRGB)
+#if HK_LEGACY
+            bool srgb = UnityEngine.Experimental.Rendering.GraphicsFormatUtility.IsSRGBFormat(source.graphicsFormat);
+#else
+            bool srgb = source.isDataSRGB;
+#endif
+            var copy = new Texture2D(source.width, source.height, TextureFormat.RGBA32, false, !srgb)
             {
                 name = "Hazel Monarch Wings",
                 filterMode = source.filterMode,
@@ -75,14 +80,18 @@ namespace HazelKnight
             {
                 // The game atlas is GPU-only. Read it once when binding the hero.
                 buffer = RenderTexture.GetTemporary(source.width, source.height, 0, RenderTextureFormat.ARGB32,
-                    source.isDataSRGB ? RenderTextureReadWrite.sRGB : RenderTextureReadWrite.Linear);
+                    srgb ? RenderTextureReadWrite.sRGB : RenderTextureReadWrite.Linear);
                 GL.sRGBWrite = buffer.sRGB;
                 Graphics.Blit(source, buffer);
                 RenderTexture.active = buffer;
                 copy.ReadPixels(new Rect(0, 0, source.width, source.height), 0, 0, false);
                 var pixels = copy.GetPixels32();
+#if WINGS86
+                JumpWings.Recolor(pixels,source.width,source.height);
+#else
                 for (int i = 0; i < pixels.Length; i++)
                     pixels[i] = GreenEdge(pixels[i]);
+#endif
                 copy.SetPixels32(pixels);
                 copy.Apply(false, true);
                 return copy;

@@ -15,14 +15,28 @@ namespace HazelKnight
         private readonly Dictionary<string,string> heldCombat = new Dictionary<string,string>();
         private readonly Dictionary<string,string> enteringCombat = new Dictionary<string,string>();
         private readonly Dictionary<string,string> bySprite = new Dictionary<string,string>();
+        internal string RegisteredSprite(string clip, string sprite)
+        {
+            string key;
+            return bySprite.TryGetValue(clip+"|"+sprite, out key) ? key : null;
+        }
         private readonly Dictionary<string,string> death = new Dictionary<string,string>();
         private readonly Dictionary<string,string> magic = new Dictionary<string,string>();
         private readonly Dictionary<string,string> lift = new Dictionary<string,string>();
         private readonly Dictionary<string,string> story = new Dictionary<string,string>();
         internal static string CutsceneActor(string scene)
         {
+            if(scene=="Room_nailmaster" || scene=="Crossroads_50" || scene=="Ruins_Bathhouse")return "Knight Sit";
             if(scene=="Fungus1_04_boss" || scene=="RestingGrounds_04" || scene=="GG_Hornet_1")return "Knight Lift";
             return MagicScene(scene) ? "Knight Cutscene Animator" : null;
+        }
+        internal static int SitSlot(string scene,string actor,string collection,string sprite)
+        {
+            if(actor!="Knight Sit" || actor!=CutsceneActor(scene) || collection!="Quirrel" ||
+               sprite==null || sprite.Length!=13 || !sprite.StartsWith("knight_sit",StringComparison.Ordinal))return -1;
+            int n;
+            return int.TryParse(sprite.Substring(10),System.Globalization.NumberStyles.None,
+                System.Globalization.CultureInfo.InvariantCulture,out n) && n>=0 && n<14 ? n : -1;
         }
         internal static bool MagicScene(string scene)
         {
